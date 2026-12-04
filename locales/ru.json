@@ -1,0 +1,21 @@
+{
+  "home": {
+    "greeting": "Здравствуйте",
+    "greetingWithName": "Здравствуйте, {{name}}",
+    "defaultHome": "Мой дом",
+    "actions": {
+      "invoice": "Счёт",
+      "document": "Документ",
+      "appliance": "Бытовая техника",
+      "task": "Задача",
+      "expense": "Расход",
+      "reminder": "Напоминание"
+    },
+    "monthSummary": "Итоги месяца",
+    "registeredExpenses": "учтённых расходов",
+    "pendingHeading": "Что осталось сделать",
+    "allUpToDate": "Всё выполнено",
+    "noPending": "Нет незавершённых задач или платежей.",
+    "pending": "Ожидает выполнения"
+  }
+}

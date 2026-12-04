@@ -1,0 +1,21 @@
+{
+  "home": {
+    "greeting": "Bonjour",
+    "greetingWithName": "Bonjour, {{name}}",
+    "defaultHome": "Mon logement",
+    "actions": {
+      "invoice": "Facture",
+      "document": "Document",
+      "appliance": "Appareil électroménager",
+      "task": "Tâche",
+      "expense": "Dépense",
+      "reminder": "Rappel"
+    },
+    "monthSummary": "Résumé du mois",
+    "registeredExpenses": "dépenses enregistrées",
+    "pendingHeading": "À faire",
+    "allUpToDate": "Tout est à jour",
+    "noPending": "Vous n'avez aucune tâche ni aucun paiement en attente.",
+    "pending": "En attente"
+  }
+}

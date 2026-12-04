@@ -1,0 +1,21 @@
+{
+  "home": {
+    "greeting": "你好",
+    "greetingWithName": "你好，{{name}}",
+    "defaultHome": "我的家",
+    "actions": {
+      "invoice": "账单",
+      "document": "文件",
+      "appliance": "家用电器",
+      "task": "任务",
+      "expense": "支出",
+      "reminder": "提醒"
+    },
+    "monthSummary": "本月摘要",
+    "registeredExpenses": "笔已记录支出",
+    "pendingHeading": "待办事项",
+    "allUpToDate": "一切已处理完毕",
+    "noPending": "没有待处理的任务或付款。",
+    "pending": "待处理"
+  }
+}

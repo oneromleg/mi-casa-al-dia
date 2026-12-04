@@ -1,0 +1,21 @@
+{
+  "home": {
+    "greeting": "Ciao",
+    "greetingWithName": "Ciao, {{name}}",
+    "defaultHome": "La mia casa",
+    "actions": {
+      "invoice": "Fattura",
+      "document": "Documento",
+      "appliance": "Elettrodomestico",
+      "task": "Attività",
+      "expense": "Spesa",
+      "reminder": "Promemoria"
+    },
+    "monthSummary": "Riepilogo del mese",
+    "registeredExpenses": "spese registrate",
+    "pendingHeading": "Cosa resta da fare",
+    "allUpToDate": "Tutto aggiornato",
+    "noPending": "Non hai attività o pagamenti in sospeso.",
+    "pending": "In sospeso"
+  }
+}

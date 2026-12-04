@@ -1,0 +1,21 @@
+{
+  "home": {
+    "greeting": "こんにちは",
+    "greetingWithName": "こんにちは、{{name}}",
+    "defaultHome": "わが家",
+    "actions": {
+      "invoice": "請求書",
+      "document": "書類",
+      "appliance": "家電",
+      "task": "タスク",
+      "expense": "支出",
+      "reminder": "リマインダー"
+    },
+    "monthSummary": "今月の概要",
+    "registeredExpenses": "件の登録済み支出",
+    "pendingHeading": "未完了の項目",
+    "allUpToDate": "すべて完了しています",
+    "noPending": "未完了のタスクや支払いはありません。",
+    "pending": "未完了"
+  }
+}

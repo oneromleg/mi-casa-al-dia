@@ -1,0 +1,21 @@
+{
+  "home": {
+    "greeting": "Hallo",
+    "greetingWithName": "Hallo, {{name}}",
+    "defaultHome": "Mein Zuhause",
+    "actions": {
+      "invoice": "Rechnung",
+      "document": "Dokument",
+      "appliance": "Haushaltsgerät",
+      "task": "Aufgabe",
+      "expense": "Ausgabe",
+      "reminder": "Erinnerung"
+    },
+    "monthSummary": "Monatsübersicht",
+    "registeredExpenses": "erfasste Ausgaben",
+    "pendingHeading": "Noch zu erledigen",
+    "allUpToDate": "Alles erledigt",
+    "noPending": "Du hast keine offenen Aufgaben oder Zahlungen.",
+    "pending": "Ausstehend"
+  }
+}

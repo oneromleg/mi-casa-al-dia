@@ -1,0 +1,21 @@
+{
+  "home": {
+    "greeting": "مرحبًا",
+    "greetingWithName": "مرحبًا، {{name}}",
+    "defaultHome": "منزلي",
+    "actions": {
+      "invoice": "فاتورة",
+      "document": "مستند",
+      "appliance": "جهاز منزلي",
+      "task": "مهمة",
+      "expense": "مصروف",
+      "reminder": "تذكير"
+    },
+    "monthSummary": "ملخص الشهر",
+    "registeredExpenses": "مصروفات مسجلة",
+    "pendingHeading": "ما تبقى عليك",
+    "allUpToDate": "كل شيء محدّث",
+    "noPending": "ليس لديك مهام أو مدفوعات معلّقة.",
+    "pending": "معلّق"
+  }
+}

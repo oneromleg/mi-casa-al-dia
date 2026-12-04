@@ -1,0 +1,21 @@
+{
+  "home": {
+    "greeting": "Hola",
+    "greetingWithName": "Hola, {{name}}",
+    "defaultHome": "Mi hogar",
+    "actions": {
+      "invoice": "Factura",
+      "document": "Documento",
+      "appliance": "Electrodoméstico",
+      "task": "Tarea",
+      "expense": "Gasto",
+      "reminder": "Recordatorio"
+    },
+    "monthSummary": "Resumen del mes",
+    "registeredExpenses": "gastos registrados",
+    "pendingHeading": "Lo que tienes pendiente",
+    "allUpToDate": "Todo al día",
+    "noPending": "No tienes tareas o pagos pendientes.",
+    "pending": "Pendiente"
+  }
+}

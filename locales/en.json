@@ -1,0 +1,21 @@
+{
+  "home": {
+    "greeting": "Hello",
+    "greetingWithName": "Hello, {{name}}",
+    "defaultHome": "My home",
+    "actions": {
+      "invoice": "Invoice",
+      "document": "Document",
+      "appliance": "Appliance",
+      "task": "Task",
+      "expense": "Expense",
+      "reminder": "Reminder"
+    },
+    "monthSummary": "Monthly summary",
+    "registeredExpenses": "recorded expenses",
+    "pendingHeading": "What's pending",
+    "allUpToDate": "All caught up",
+    "noPending": "You have no pending tasks or payments.",
+    "pending": "Pending"
+  }
+}

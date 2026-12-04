@@ -1,0 +1,21 @@
+{
+  "home": {
+    "greeting": "Olá",
+    "greetingWithName": "Olá, {{name}}",
+    "defaultHome": "A minha casa",
+    "actions": {
+      "invoice": "Fatura",
+      "document": "Documento",
+      "appliance": "Eletrodoméstico",
+      "task": "Tarefa",
+      "expense": "Despesa",
+      "reminder": "Lembrete"
+    },
+    "monthSummary": "Resumo do mês",
+    "registeredExpenses": "despesas registadas",
+    "pendingHeading": "O que está pendente",
+    "allUpToDate": "Tudo em dia",
+    "noPending": "Não tem tarefas ou pagamentos pendentes.",
+    "pending": "Pendente"
+  }
+}

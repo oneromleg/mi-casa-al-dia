@@ -1,0 +1,133 @@
+import AsyncStorage from '@react-native-async-storage/async-storage';
+import React, { createContext, useContext, useEffect, useMemo, useState } from 'react';
+
+export type CollectionName =
+  | 'homes' | 'rooms' | 'appliances' | 'invoices' | 'documents'
+  | 'expenses' | 'tasks' | 'repairs' | 'shopping' | 'guarantees'
+  | 'events';
+
+export type Item = {
+  id: string;
+  title: string;
+  category?: string;
+  amount?: number;
+  date?: string;
+  description?: string;
+  status?: string;
+  priority?: string;
+  completed?: boolean;
+  photoUri?: string;
+};
+
+type AppState = Record<CollectionName, Item[]>;
+type StoreContextValue = {
+  state: AppState;
+  ready: boolean;
+  theme: 'light' | 'dark';
+  setTheme: (theme: 'light' | 'dark') => void;
+  notificacionesActivas: boolean;
+  setNotificacionesActivas: (value: boolean) => Promise<void>;
+  profileName: string;
+  setProfileName: (name: string) => void;
+  homeName: string;
+  setHomeName: (name: string) => void;
+  add: (collection: CollectionName, item: Omit<Item, 'id'>) => Promise<void>;
+  update: (collection: CollectionName, id: string, patch: Partial<Item>) => Promise<void>;
+  remove: (collection: CollectionName, id: string) => Promise<void>;
+  clearAll: () => Promise<void>;
+};
+
+const emptyState: AppState = {
+  homes: [], rooms: [], appliances: [], invoices: [], documents: [],
+  expenses: [], tasks: [], repairs: [], shopping: [], guarantees: [], events: [],
+};
+
+const StoreContext = createContext<StoreContextValue | null>(null);
+
+export function AppStoreProvider({ children }: { children: React.ReactNode }) {
+  const [state, setState] = useState<AppState>(emptyState);
+  const [ready, setReady] = useState(false);
+  const [theme, setThemeState] = useState<'light' | 'dark'>('light');
+  const [notificacionesActivas, setNotificacionesActivasState] = useState(true);
+  const [profileName, setProfileNameState] = useState('');
+  const [homeName, setHomeNameState] = useState('');
+
+  useEffect(() => {
+    (async () => {
+      try {
+        const raw = await AsyncStorage.getItem('@micasaaldia/data');
+        if (raw) setState({ ...emptyState, ...JSON.parse(raw).state });
+        const saved = await AsyncStorage.getItem('@micasaaldia/preferences');
+        if (saved) {
+          const preferences = JSON.parse(saved);
+          setThemeState(preferences.theme === 'dark' ? 'dark' : 'light');
+          setNotificacionesActivasState(preferences.notificacionesActivas !== false);
+          setProfileNameState(preferences.profileName || '');
+          setHomeNameState(preferences.homeName || '');
+        }
+      } finally {
+        setReady(true);
+      }
+    })();
+  }, []);
+
+  const persist = async (next: AppState) => {
+    setState(next);
+    await AsyncStorage.setItem('@micasaaldia/data', JSON.stringify({ state: next }));
+  };
+
+  const persistPreferences = async (preferences: Record<string, string | boolean>) => {
+    await AsyncStorage.setItem('@micasaaldia/preferences', JSON.stringify(preferences));
+  };
+
+  const add = async (collection: CollectionName, item: Omit<Item, 'id'>) => {
+    const next = { ...state, [collection]: [{ ...item, id: `${Date.now()}-${Math.random().toString(36).slice(2)}` }, ...state[collection]] };
+    await persist(next);
+  };
+  const update = async (collection: CollectionName, id: string, patch: Partial<Item>) => {
+    const next = { ...state, [collection]: state[collection].map((item) => item.id === id ? { ...item, ...patch } : item) };
+    await persist(next);
+  };
+  const remove = async (collection: CollectionName, id: string) => {
+    const next = { ...state, [collection]: state[collection].filter((item) => item.id !== id) };
+    await persist(next);
+  };
+  const clearAll = async () => {
+    await AsyncStorage.removeItem('@micasaaldia/data');
+    await AsyncStorage.removeItem('@micasaaldia/preferences');
+    setState(emptyState);
+    setThemeState('light');
+    setNotificacionesActivasState(true);
+    setProfileNameState('');
+    setHomeNameState('');
+  };
+  const setTheme = (value: 'light' | 'dark') => {
+    setThemeState(value);
+    void persistPreferences({ theme: value, notificacionesActivas, profileName, homeName });
+  };
+  const setProfileName = (value: string) => {
+    setProfileNameState(value);
+    void persistPreferences({ theme, notificacionesActivas, profileName: value, homeName });
+  };
+  const setHomeName = (value: string) => {
+    setHomeNameState(value);
+    void persistPreferences({ theme, notificacionesActivas, profileName, homeName: value });
+  };
+  const setNotificacionesActivas = async (value: boolean) => {
+    await persistPreferences({ theme, notificacionesActivas: value, profileName, homeName });
+    setNotificacionesActivasState(value);
+  };
+
+  const value = useMemo(() => ({
+    state, ready, theme, setTheme, notificacionesActivas, setNotificacionesActivas,
+    profileName, setProfileName, homeName, setHomeName, add, update, remove, clearAll,
+  }), [state, ready, theme, notificacionesActivas, profileName, homeName]);
+
+  return <StoreContext.Provider value={value}>{children}</StoreContext.Provider>;
+}
+
+export function useAppStore() {
+  const context = useContext(StoreContext);
+  if (!context) throw new Error('useAppStore must be used inside AppStoreProvider');
+  return context;
+}
