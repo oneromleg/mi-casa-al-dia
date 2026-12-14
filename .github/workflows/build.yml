@@ -1,14 +1,9 @@
-onerom:
-build.yml
-
-onerom:
 name: Build Android App
 
 on:
   push:
     branches: [ main ]
   workflow_dispatch:
-
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -19,9 +14,17 @@ jobs:
           node-version: 20
       - run: npm install --legacy-peer-deps
       - run: npx expo prebuild --platform android
+      - name: Decode Keystore
+        run: |
+          echo "${{ secrets.ANDROID_KEYSTORE_BASE64 }}" | base64 --decode > android/app/release.keystore
+      - name: Set Keystore Path Env
+        run: echo "ANDROID_KEYSTORE_PATH=release.keystore" >> $GITHUB_ENV
       - name: Build AAB
         env:
           NODE_OPTIONS: "--max-old-space-size=4096"
+          KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
+          KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
+          KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
         run: |
           cd android
           chmod +x gradlew
