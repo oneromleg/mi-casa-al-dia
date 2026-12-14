@@ -1,4 +1,53 @@
 {
+  "tabs": {
+    "inicio": "Inizio",
+    "miHogar": "La mia casa",
+    "calendario": "Calendario",
+    "gastos": "Spese",
+    "mas": "Altro"
+  },
+  "hogar": {
+    "title": "La mia casa",
+    "subtitle": "Organizza la tua casa e i suoi ambienti",
+    "rooms": "Stanze",
+    "appliances": "Elettrodomestici",
+    "repairs": "Riparazioni",
+    "itemsCount": "{{count}} elementi",
+    "emptyTitle": "Aggiungi la tua casa",
+    "emptyText": "Configura il nome e l'indirizzo della tua casa."
+  },
+  "calendario": {
+    "title": "Calendario",
+    "subtitle": "Le prossime scadenze e gli eventi",
+    "addEvent": "Aggiungi evento",
+    "emptyTitle": "Nessun evento",
+    "emptyText": "Programma pagamenti, controlli, attività o appuntamenti.",
+    "noDate": "Senza data",
+    "personal": "Personale"
+  },
+  "gastos": {
+    "title": "Spese",
+    "subtitle": "Gestione mensile della casa",
+    "spentThisMonth": "Speso questo mese",
+    "registerMovement": "Registra movimento",
+    "emptyTitle": "Nessuna spesa questo mese",
+    "emptyText": "Aggiungi una spesa per iniziare a vedere le statistiche."
+  },
+  "mas": {
+    "title": "Altro",
+    "subtitle": "Tutti gli strumenti per la casa",
+    "invoices": "Fatture",
+    "documents": "Documenti",
+    "appliances": "Elettrodomestici",
+    "tasks": "Attività",
+    "shopping": "Acquisti",
+    "guarantees": "Garanzie",
+    "repairs": "Riparazioni",
+    "statistics": "Statistiche",
+    "search": "Cerca",
+    "homeAssistant": "Assistente domestico",
+    "settings": "Impostazioni"
+  },
   "home": {
     "greeting": "Ciao",
     "greetingWithName": "Ciao, {{name}}",

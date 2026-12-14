@@ -1,4 +1,53 @@
 {
+  "tabs": {
+    "inicio": "Home",
+    "miHogar": "My Home",
+    "calendario": "Calendar",
+    "gastos": "Expenses",
+    "mas": "More"
+  },
+  "hogar": {
+    "title": "My Home",
+    "subtitle": "Organize your home and its contents",
+    "rooms": "Rooms",
+    "appliances": "Appliances",
+    "repairs": "Repairs",
+    "itemsCount": "{{count}} items",
+    "emptyTitle": "Add your home",
+    "emptyText": "Set up your home's name and address."
+  },
+  "calendario": {
+    "title": "Calendar",
+    "subtitle": "Your upcoming due dates and events",
+    "addEvent": "Add event",
+    "emptyTitle": "No events",
+    "emptyText": "Schedule payments, inspections, tasks, or appointments.",
+    "noDate": "No date",
+    "personal": "Personal"
+  },
+  "gastos": {
+    "title": "Expenses",
+    "subtitle": "Monthly household spending",
+    "spentThisMonth": "Spent this month",
+    "registerMovement": "Record transaction",
+    "emptyTitle": "No expenses this month",
+    "emptyText": "Add an expense to start seeing your statistics."
+  },
+  "mas": {
+    "title": "More",
+    "subtitle": "All your home tools",
+    "invoices": "Invoices",
+    "documents": "Documents",
+    "appliances": "Appliances",
+    "tasks": "Tasks",
+    "shopping": "Shopping",
+    "guarantees": "Warranties",
+    "repairs": "Repairs",
+    "statistics": "Statistics",
+    "search": "Search",
+    "homeAssistant": "Home Assistant",
+    "settings": "Settings"
+  },
   "home": {
     "greeting": "Hello",
     "greetingWithName": "Hello, {{name}}",

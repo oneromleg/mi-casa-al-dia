@@ -14,7 +14,8 @@
     "android": {
       "package": "com.micasaaldia.app",
       "permissions": [
-        "NOTIFICATIONS"
+        "NOTIFICATIONS",
+        "com.google.android.gms.permission.AD_ID"
       ],
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",

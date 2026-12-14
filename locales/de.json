@@ -1,4 +1,53 @@
 {
+  "tabs": {
+    "inicio": "Start",
+    "miHogar": "Mein Zuhause",
+    "calendario": "Kalender",
+    "gastos": "Ausgaben",
+    "mas": "Mehr"
+  },
+  "hogar": {
+    "title": "Mein Zuhause",
+    "subtitle": "Verwalte dein Zuhause und seine Bereiche",
+    "rooms": "Räume",
+    "appliances": "Haushaltsgeräte",
+    "repairs": "Reparaturen",
+    "itemsCount": "{{count}} Elemente",
+    "emptyTitle": "Füge dein Zuhause hinzu",
+    "emptyText": "Lege den Namen und die Adresse deines Zuhauses fest."
+  },
+  "calendario": {
+    "title": "Kalender",
+    "subtitle": "Deine nächsten Fälligkeiten und Termine",
+    "addEvent": "Termin hinzufügen",
+    "emptyTitle": "Keine Termine",
+    "emptyText": "Plane Zahlungen, Prüfungen, Aufgaben oder Verabredungen.",
+    "noDate": "Kein Datum",
+    "personal": "Persönlich"
+  },
+  "gastos": {
+    "title": "Ausgaben",
+    "subtitle": "Monatliche Haushaltsausgaben",
+    "spentThisMonth": "Diesen Monat ausgegeben",
+    "registerMovement": "Buchung erfassen",
+    "emptyTitle": "Keine Ausgaben in diesem Monat",
+    "emptyText": "Füge eine Ausgabe hinzu, um deine Statistiken zu sehen."
+  },
+  "mas": {
+    "title": "Mehr",
+    "subtitle": "Alle Haushaltswerkzeuge",
+    "invoices": "Rechnungen",
+    "documents": "Dokumente",
+    "appliances": "Haushaltsgeräte",
+    "tasks": "Aufgaben",
+    "shopping": "Einkäufe",
+    "guarantees": "Garantien",
+    "repairs": "Reparaturen",
+    "statistics": "Statistiken",
+    "search": "Suche",
+    "homeAssistant": "Haushaltsassistent",
+    "settings": "Einstellungen"
+  },
   "home": {
     "greeting": "Hallo",
     "greetingWithName": "Hallo, {{name}}",

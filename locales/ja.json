@@ -1,4 +1,53 @@
 {
+  "tabs": {
+    "inicio": "ホーム",
+    "miHogar": "わが家",
+    "calendario": "カレンダー",
+    "gastos": "支出",
+    "mas": "その他"
+  },
+  "hogar": {
+    "title": "わが家",
+    "subtitle": "住まいと各スペースを管理します",
+    "rooms": "部屋",
+    "appliances": "家電",
+    "repairs": "修理",
+    "itemsCount": "{{count}}件",
+    "emptyTitle": "住まいを追加",
+    "emptyText": "住まいの名前と住所を設定してください。"
+  },
+  "calendario": {
+    "title": "カレンダー",
+    "subtitle": "今後の期限と予定",
+    "addEvent": "予定を追加",
+    "emptyTitle": "予定はありません",
+    "emptyText": "支払い、点検、タスク、予約を登録しましょう。",
+    "noDate": "日付なし",
+    "personal": "個人"
+  },
+  "gastos": {
+    "title": "支出",
+    "subtitle": "毎月の家計管理",
+    "spentThisMonth": "今月の支出",
+    "registerMovement": "取引を登録",
+    "emptyTitle": "今月の支出はありません",
+    "emptyText": "支出を追加すると統計を確認できます。"
+  },
+  "mas": {
+    "title": "その他",
+    "subtitle": "住まいのすべてのツール",
+    "invoices": "請求書",
+    "documents": "書類",
+    "appliances": "家電",
+    "tasks": "タスク",
+    "shopping": "買い物",
+    "guarantees": "保証",
+    "repairs": "修理",
+    "statistics": "統計",
+    "search": "検索",
+    "homeAssistant": "ホームアシスタント",
+    "settings": "設定"
+  },
   "home": {
     "greeting": "こんにちは",
     "greetingWithName": "こんにちは、{{name}}",

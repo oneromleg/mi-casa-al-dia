@@ -1,4 +1,53 @@
 {
+  "tabs": {
+    "inicio": "Início",
+    "miHogar": "A minha casa",
+    "calendario": "Calendário",
+    "gastos": "Despesas",
+    "mas": "Mais"
+  },
+  "hogar": {
+    "title": "A minha casa",
+    "subtitle": "Organize a sua casa e os respetivos espaços",
+    "rooms": "Divisões",
+    "appliances": "Eletrodomésticos",
+    "repairs": "Reparações",
+    "itemsCount": "{{count}} elementos",
+    "emptyTitle": "Adicione a sua casa",
+    "emptyText": "Configure o nome e a morada da sua casa."
+  },
+  "calendario": {
+    "title": "Calendário",
+    "subtitle": "Próximos prazos e eventos",
+    "addEvent": "Adicionar evento",
+    "emptyTitle": "Sem eventos",
+    "emptyText": "Agende pagamentos, revisões, tarefas ou compromissos.",
+    "noDate": "Sem data",
+    "personal": "Pessoal"
+  },
+  "gastos": {
+    "title": "Despesas",
+    "subtitle": "Controlo mensal da casa",
+    "spentThisMonth": "Gasto este mês",
+    "registerMovement": "Registar movimento",
+    "emptyTitle": "Sem despesas este mês",
+    "emptyText": "Adicione uma despesa para começar a ver as suas estatísticas."
+  },
+  "mas": {
+    "title": "Mais",
+    "subtitle": "Todas as ferramentas da casa",
+    "invoices": "Faturas",
+    "documents": "Documentos",
+    "appliances": "Eletrodomésticos",
+    "tasks": "Tarefas",
+    "shopping": "Compras",
+    "guarantees": "Garantias",
+    "repairs": "Reparações",
+    "statistics": "Estatísticas",
+    "search": "Pesquisar",
+    "homeAssistant": "Assistente doméstico",
+    "settings": "Definições"
+  },
   "home": {
     "greeting": "Olá",
     "greetingWithName": "Olá, {{name}}",

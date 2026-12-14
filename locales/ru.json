@@ -1,4 +1,53 @@
 {
+  "tabs": {
+    "inicio": "Главная",
+    "miHogar": "Мой дом",
+    "calendario": "Календарь",
+    "gastos": "Расходы",
+    "mas": "Ещё"
+  },
+  "hogar": {
+    "title": "Мой дом",
+    "subtitle": "Управляйте домом и его помещениями",
+    "rooms": "Комнаты",
+    "appliances": "Бытовая техника",
+    "repairs": "Ремонт",
+    "itemsCount": "Элементов: {{count}}",
+    "emptyTitle": "Добавьте свой дом",
+    "emptyText": "Укажите название и адрес вашего дома."
+  },
+  "calendario": {
+    "title": "Календарь",
+    "subtitle": "Ближайшие сроки и события",
+    "addEvent": "Добавить событие",
+    "emptyTitle": "Нет событий",
+    "emptyText": "Запланируйте платежи, проверки, задачи или встречи.",
+    "noDate": "Без даты",
+    "personal": "Личное"
+  },
+  "gastos": {
+    "title": "Расходы",
+    "subtitle": "Ежемесячные расходы по дому",
+    "spentThisMonth": "Потрачено в этом месяце",
+    "registerMovement": "Добавить операцию",
+    "emptyTitle": "В этом месяце расходов нет",
+    "emptyText": "Добавьте расход, чтобы просматривать статистику."
+  },
+  "mas": {
+    "title": "Ещё",
+    "subtitle": "Все инструменты для дома",
+    "invoices": "Счета",
+    "documents": "Документы",
+    "appliances": "Бытовая техника",
+    "tasks": "Задачи",
+    "shopping": "Покупки",
+    "guarantees": "Гарантии",
+    "repairs": "Ремонт",
+    "statistics": "Статистика",
+    "search": "Поиск",
+    "homeAssistant": "Домашний помощник",
+    "settings": "Настройки"
+  },
   "home": {
     "greeting": "Здравствуйте",
     "greetingWithName": "Здравствуйте, {{name}}",

@@ -1,4 +1,53 @@
 {
+  "tabs": {
+    "inicio": "الرئيسية",
+    "miHogar": "منزلي",
+    "calendario": "التقويم",
+    "gastos": "المصروفات",
+    "mas": "المزيد"
+  },
+  "hogar": {
+    "title": "منزلي",
+    "subtitle": "نظّم منزلك ومساحاته",
+    "rooms": "الغرف",
+    "appliances": "الأجهزة المنزلية",
+    "repairs": "الإصلاحات",
+    "itemsCount": "{{count}} عناصر",
+    "emptyTitle": "أضف منزلك",
+    "emptyText": "أدخل اسم المنزل وعنوانه."
+  },
+  "calendario": {
+    "title": "التقويم",
+    "subtitle": "المواعيد والأحداث القادمة",
+    "addEvent": "إضافة حدث",
+    "emptyTitle": "لا توجد أحداث",
+    "emptyText": "جدول المدفوعات والفحوصات والمهام والمواعيد.",
+    "noDate": "بلا تاريخ",
+    "personal": "شخصي"
+  },
+  "gastos": {
+    "title": "المصروفات",
+    "subtitle": "إدارة مصروفات المنزل الشهرية",
+    "spentThisMonth": "المبلغ المصروف هذا الشهر",
+    "registerMovement": "تسجيل معاملة",
+    "emptyTitle": "لا توجد مصروفات هذا الشهر",
+    "emptyText": "أضف مصروفًا لبدء عرض الإحصاءات."
+  },
+  "mas": {
+    "title": "المزيد",
+    "subtitle": "جميع أدوات المنزل",
+    "invoices": "الفواتير",
+    "documents": "المستندات",
+    "appliances": "الأجهزة المنزلية",
+    "tasks": "المهام",
+    "shopping": "المشتريات",
+    "guarantees": "الضمانات",
+    "repairs": "الإصلاحات",
+    "statistics": "الإحصاءات",
+    "search": "البحث",
+    "homeAssistant": "مساعد المنزل",
+    "settings": "الإعدادات"
+  },
   "home": {
     "greeting": "مرحبًا",
     "greetingWithName": "مرحبًا، {{name}}",

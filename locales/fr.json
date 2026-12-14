@@ -1,4 +1,53 @@
 {
+  "tabs": {
+    "inicio": "Accueil",
+    "miHogar": "Mon foyer",
+    "calendario": "Calendrier",
+    "gastos": "Dépenses",
+    "mas": "Plus"
+  },
+  "hogar": {
+    "title": "Mon foyer",
+    "subtitle": "Organisez votre logement et ses éléments",
+    "rooms": "Pièces",
+    "appliances": "Appareils électroménagers",
+    "repairs": "Réparations",
+    "itemsCount": "{{count}} éléments",
+    "emptyTitle": "Ajoutez votre logement",
+    "emptyText": "Configurez le nom et l'adresse de votre logement."
+  },
+  "calendario": {
+    "title": "Calendrier",
+    "subtitle": "Vos prochaines échéances et événements",
+    "addEvent": "Ajouter un événement",
+    "emptyTitle": "Aucun événement",
+    "emptyText": "Planifiez des paiements, des révisions, des tâches ou des rendez-vous.",
+    "noDate": "Sans date",
+    "personal": "Personnel"
+  },
+  "gastos": {
+    "title": "Dépenses",
+    "subtitle": "Suivi mensuel du foyer",
+    "spentThisMonth": "Dépensé ce mois-ci",
+    "registerMovement": "Enregistrer une opération",
+    "emptyTitle": "Aucune dépense ce mois-ci",
+    "emptyText": "Ajoutez une dépense pour commencer à consulter vos statistiques."
+  },
+  "mas": {
+    "title": "Plus",
+    "subtitle": "Tous les outils du foyer",
+    "invoices": "Factures",
+    "documents": "Documents",
+    "appliances": "Électroménager",
+    "tasks": "Tâches",
+    "shopping": "Achats",
+    "guarantees": "Garanties",
+    "repairs": "Réparations",
+    "statistics": "Statistiques",
+    "search": "Recherche",
+    "homeAssistant": "Assistant domestique",
+    "settings": "Paramètres"
+  },
   "home": {
     "greeting": "Bonjour",
     "greetingWithName": "Bonjour, {{name}}",

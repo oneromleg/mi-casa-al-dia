@@ -1,4 +1,53 @@
 {
+  "tabs": {
+    "inicio": "首页",
+    "miHogar": "我的家",
+    "calendario": "日历",
+    "gastos": "支出",
+    "mas": "更多"
+  },
+  "hogar": {
+    "title": "我的家",
+    "subtitle": "管理您的住宅和各个空间",
+    "rooms": "房间",
+    "appliances": "家用电器",
+    "repairs": "维修",
+    "itemsCount": "{{count}}项",
+    "emptyTitle": "添加您的住宅",
+    "emptyText": "设置住宅名称和地址。"
+  },
+  "calendario": {
+    "title": "日历",
+    "subtitle": "即将到期事项和日程",
+    "addEvent": "添加日程",
+    "emptyTitle": "暂无日程",
+    "emptyText": "安排付款、检查、任务或预约。",
+    "noDate": "无日期",
+    "personal": "个人"
+  },
+  "gastos": {
+    "title": "支出",
+    "subtitle": "家庭月度支出管理",
+    "spentThisMonth": "本月支出",
+    "registerMovement": "记录交易",
+    "emptyTitle": "本月暂无支出",
+    "emptyText": "添加支出即可查看统计数据。"
+  },
+  "mas": {
+    "title": "更多",
+    "subtitle": "所有家庭管理工具",
+    "invoices": "账单",
+    "documents": "文件",
+    "appliances": "家用电器",
+    "tasks": "任务",
+    "shopping": "购物",
+    "guarantees": "保修",
+    "repairs": "维修",
+    "statistics": "统计",
+    "search": "搜索",
+    "homeAssistant": "家庭助手",
+    "settings": "设置"
+  },
   "home": {
     "greeting": "你好",
     "greetingWithName": "你好，{{name}}",
