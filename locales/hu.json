@@ -1,0 +1,95 @@
+{
+  "tabs": {
+    "inicio": "Kezdőlap",
+    "miHogar": "Otthonom",
+    "calendario": "Naptár",
+    "gastos": "Kiadások",
+    "asistente": "Asszisztens",
+    "mas": "Több"
+  },
+  "hogar": {
+    "title": "Otthonom",
+    "subtitle": "Rendszerezze otthonát és a benne lévő dolgokat",
+    "rooms": "Helyiségek",
+    "appliances": "Háztartási gépek",
+    "repairs": "Javítások",
+    "itemsCount": "{{count}} tétel",
+    "emptyTitle": "Adja hozzá otthonát",
+    "emptyText": "Állítsa be otthona nevét és címét."
+  },
+  "calendario": {
+    "title": "Naptár",
+    "subtitle": "Közelgő határidők és események",
+    "addEvent": "Esemény hozzáadása",
+    "emptyTitle": "Nincsenek események",
+    "emptyText": "Ütemezze a befizetéseket, ellenőrzéseket, feladatokat vagy találkozókat.",
+    "noDate": "Nincs dátum",
+    "personal": "Személyes"
+  },
+  "gastos": {
+    "title": "Kiadások",
+    "subtitle": "Havi háztartási kiadások",
+    "spentThisMonth": "E havi kiadások",
+    "registerMovement": "Tranzakció rögzítése",
+    "emptyTitle": "Ebben a hónapban nincsenek kiadások",
+    "emptyText": "Adjon hozzá egy kiadást a statisztikák megtekintéséhez."
+  },
+  "mas": {
+    "title": "Több",
+    "subtitle": "Az összes otthoni eszköze",
+    "invoices": "Számlák",
+    "documents": "Dokumentumok",
+    "appliances": "Háztartási gépek",
+    "tasks": "Feladatok",
+    "shopping": "Vásárlás",
+    "guarantees": "Garanciák",
+    "repairs": "Javítások",
+    "statistics": "Statisztikák",
+    "search": "Keresés",
+    "homeAssistant": "Otthoni asszisztens",
+    "settings": "Beállítások"
+  },
+  "home": {
+    "greeting": "Szia",
+    "greetingWithName": "Szia, {{name}}",
+    "defaultHome": "Otthonom",
+    "actions": {
+      "invoice": "Számla",
+      "document": "Dokumentum",
+      "appliance": "Háztartási gép",
+      "task": "Feladat",
+      "expense": "Kiadás",
+      "reminder": "Emlékeztető"
+    },
+    "monthSummary": "Havi összefoglaló",
+    "registeredExpenses": "rögzített kiadás",
+    "pendingHeading": "Teendők",
+    "allUpToDate": "Minden rendben",
+    "noPending": "Nincs függőben lévő feladata vagy befizetése.",
+    "pending": "Függőben"
+  },
+  "assistant": {
+    "title": "Otthoni asszisztens",
+    "subtitle": "Miben segíthetek ma?",
+    "greeting": "Szia! Én vagyok az otthoni asszisztense. Miben segíthetek?",
+    "back": "Vissza",
+    "placeholder": "Írja meg üzenetét…",
+    "suggestionsTitle": "Javaslatok",
+    "loading": "Válasz előkészítése…",
+    "sendAccessibility": "Üzenet küldése",
+    "errors": {
+      "response": "Nem sikerült választ készíteni. Próbálja újra.",
+      "invalidResponse": "A kapott válasz érvénytelen. Próbálja újra.",
+      "connection": "Nem sikerült csatlakozni az asszisztenshez. Próbálja újra."
+    },
+    "suggestions": {
+      "cleaning": "Takarítási naptár",
+      "shopping": "Bevásárlólista",
+      "maintenance": "Karbantartási terv",
+      "energy": "Energiatakarékosság",
+      "oilStain": "Olajfolt",
+      "electricityBill": "Villanyszámla",
+      "pantry": "Kamra rendszerezése"
+    }
+  }
+}

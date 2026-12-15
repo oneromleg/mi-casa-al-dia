@@ -1,0 +1,95 @@
+{
+  "tabs": {
+    "inicio": "Hem",
+    "miHogar": "Mitt hem",
+    "calendario": "Kalender",
+    "gastos": "Utgifter",
+    "asistente": "Assistent",
+    "mas": "Mer"
+  },
+  "hogar": {
+    "title": "Mitt hem",
+    "subtitle": "Organisera ditt hem och sakerna där",
+    "rooms": "Rum",
+    "appliances": "Hushållsapparater",
+    "repairs": "Reparationer",
+    "itemsCount": "{{count}} saker",
+    "emptyTitle": "Lägg till ditt hem",
+    "emptyText": "Ange hemmets namn och adress."
+  },
+  "calendario": {
+    "title": "Kalender",
+    "subtitle": "Kommande förfallodatum och händelser",
+    "addEvent": "Lägg till händelse",
+    "emptyTitle": "Inga händelser",
+    "emptyText": "Planera betalningar, besiktningar, uppgifter eller möten.",
+    "noDate": "Inget datum",
+    "personal": "Personligt"
+  },
+  "gastos": {
+    "title": "Utgifter",
+    "subtitle": "Månatliga hushållsutgifter",
+    "spentThisMonth": "Utgifter den här månaden",
+    "registerMovement": "Registrera transaktion",
+    "emptyTitle": "Inga utgifter den här månaden",
+    "emptyText": "Lägg till en utgift för att börja se din statistik."
+  },
+  "mas": {
+    "title": "Mer",
+    "subtitle": "Alla dina verktyg för hemmet",
+    "invoices": "Fakturor",
+    "documents": "Dokument",
+    "appliances": "Hushållsapparater",
+    "tasks": "Uppgifter",
+    "shopping": "Inköp",
+    "guarantees": "Garantier",
+    "repairs": "Reparationer",
+    "statistics": "Statistik",
+    "search": "Sök",
+    "homeAssistant": "Hemassistent",
+    "settings": "Inställningar"
+  },
+  "home": {
+    "greeting": "Hej",
+    "greetingWithName": "Hej, {{name}}",
+    "defaultHome": "Mitt hem",
+    "actions": {
+      "invoice": "Faktura",
+      "document": "Dokument",
+      "appliance": "Hushållsapparat",
+      "task": "Uppgift",
+      "expense": "Utgift",
+      "reminder": "Påminnelse"
+    },
+    "monthSummary": "Månadssammanfattning",
+    "registeredExpenses": "registrerade utgifter",
+    "pendingHeading": "Att göra",
+    "allUpToDate": "Allt är klart",
+    "noPending": "Du har inga väntande uppgifter eller betalningar.",
+    "pending": "Väntar"
+  },
+  "assistant": {
+    "title": "Hemassistent",
+    "subtitle": "Hur kan jag hjälpa dig i dag?",
+    "greeting": "Hej! Jag är din hemassistent. Vad kan jag hjälpa dig med?",
+    "back": "Tillbaka",
+    "placeholder": "Skriv ditt meddelande…",
+    "suggestionsTitle": "Förslag",
+    "loading": "Förbereder ett svar…",
+    "sendAccessibility": "Skicka meddelande",
+    "errors": {
+      "response": "Det gick inte att skapa ett svar. Försök igen.",
+      "invalidResponse": "Det mottagna svaret är inte giltigt. Försök igen.",
+      "connection": "Det gick inte att ansluta till assistenten. Försök igen."
+    },
+    "suggestions": {
+      "cleaning": "Städschema",
+      "shopping": "Inköpslista",
+      "maintenance": "Underhållsplan",
+      "energy": "Spara energi",
+      "oilStain": "Oljefläck",
+      "electricityBill": "Elräkning",
+      "pantry": "Organisera skafferiet"
+    }
+  }
+}

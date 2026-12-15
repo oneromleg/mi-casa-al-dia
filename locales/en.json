@@ -4,6 +4,7 @@
     "miHogar": "My Home",
     "calendario": "Calendar",
     "gastos": "Expenses",
+    "asistente": "Assistant",
     "mas": "More"
   },
   "hogar": {
@@ -66,5 +67,29 @@
     "allUpToDate": "All caught up",
     "noPending": "You have no pending tasks or payments.",
     "pending": "Pending"
+  },
+  "assistant": {
+    "title": "Home Assistant",
+    "subtitle": "How can I help you today?",
+    "greeting": "Hello! I'm your home assistant. What can I help you with?",
+    "back": "Back",
+    "placeholder": "Write your message…",
+    "suggestionsTitle": "Suggestions",
+    "loading": "Preparing a response…",
+    "sendAccessibility": "Send message",
+    "errors": {
+      "response": "We couldn't generate a response. Please try again.",
+      "invalidResponse": "The response received isn't valid. Please try again.",
+      "connection": "Couldn't connect to the assistant. Please try again."
+    },
+    "suggestions": {
+      "cleaning": "Cleaning calendar",
+      "shopping": "Shopping list",
+      "maintenance": "Maintenance plan",
+      "energy": "Save energy",
+      "oilStain": "Oil stain",
+      "electricityBill": "Electricity bill",
+      "pantry": "Organize pantry"
+    }
   }
 }

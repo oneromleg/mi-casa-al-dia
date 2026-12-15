@@ -1,0 +1,95 @@
+{
+  "tabs": {
+    "inicio": "হোম",
+    "miHogar": "আমার বাড়ি",
+    "calendario": "ক্যালেন্ডার",
+    "gastos": "খরচ",
+    "asistente": "সহকারী",
+    "mas": "আরও"
+  },
+  "hogar": {
+    "title": "আমার বাড়ি",
+    "subtitle": "আপনার বাড়ি ও তার জিনিসপত্র গুছিয়ে রাখুন",
+    "rooms": "ঘর",
+    "appliances": "যন্ত্রপাতি",
+    "repairs": "মেরামত",
+    "itemsCount": "{{count}}টি জিনিস",
+    "emptyTitle": "আপনার বাড়ি যোগ করুন",
+    "emptyText": "বাড়ির নাম ও ঠিকানা সেট করুন।"
+  },
+  "calendario": {
+    "title": "ক্যালেন্ডার",
+    "subtitle": "আসন্ন নির্ধারিত তারিখ ও ইভেন্ট",
+    "addEvent": "ইভেন্ট যোগ করুন",
+    "emptyTitle": "কোনো ইভেন্ট নেই",
+    "emptyText": "পেমেন্ট, পরিদর্শন, কাজ বা অ্যাপয়েন্টমেন্টের সময় নির্ধারণ করুন।",
+    "noDate": "তারিখ নেই",
+    "personal": "ব্যক্তিগত"
+  },
+  "gastos": {
+    "title": "খরচ",
+    "subtitle": "মাসিক গৃহস্থালি খরচ",
+    "spentThisMonth": "এই মাসে খরচ",
+    "registerMovement": "লেনদেন নথিভুক্ত করুন",
+    "emptyTitle": "এই মাসে কোনো খরচ নেই",
+    "emptyText": "পরিসংখ্যান দেখতে একটি খরচ যোগ করুন।"
+  },
+  "mas": {
+    "title": "আরও",
+    "subtitle": "আপনার বাড়ির জন্য সব সরঞ্জাম",
+    "invoices": "বিল",
+    "documents": "নথি",
+    "appliances": "যন্ত্রপাতি",
+    "tasks": "কাজ",
+    "shopping": "কেনাকাটা",
+    "guarantees": "ওয়ারেন্টি",
+    "repairs": "মেরামত",
+    "statistics": "পরিসংখ্যান",
+    "search": "খুঁজুন",
+    "homeAssistant": "হোম অ্যাসিস্ট্যান্ট",
+    "settings": "সেটিংস"
+  },
+  "home": {
+    "greeting": "নমস্কার",
+    "greetingWithName": "নমস্কার, {{name}}",
+    "defaultHome": "আমার বাড়ি",
+    "actions": {
+      "invoice": "বিল",
+      "document": "নথি",
+      "appliance": "যন্ত্র",
+      "task": "কাজ",
+      "expense": "খরচ",
+      "reminder": "অনুস্মারক"
+    },
+    "monthSummary": "মাসিক সারাংশ",
+    "registeredExpenses": "নথিভুক্ত খরচ",
+    "pendingHeading": "বাকি কাজ",
+    "allUpToDate": "সবকিছু হালনাগাদ",
+    "noPending": "আপনার কোনো বাকি কাজ বা পেমেন্ট নেই।",
+    "pending": "বাকি"
+  },
+  "assistant": {
+    "title": "হোম অ্যাসিস্ট্যান্ট",
+    "subtitle": "আজ কীভাবে সাহায্য করতে পারি?",
+    "greeting": "নমস্কার! আমি আপনার হোম অ্যাসিস্ট্যান্ট। কীভাবে সাহায্য করতে পারি?",
+    "back": "ফিরে যান",
+    "placeholder": "আপনার বার্তা লিখুন…",
+    "suggestionsTitle": "পরামর্শ",
+    "loading": "উত্তর তৈরি হচ্ছে…",
+    "sendAccessibility": "বার্তা পাঠান",
+    "errors": {
+      "response": "উত্তর তৈরি করা যায়নি। আবার চেষ্টা করুন।",
+      "invalidResponse": "পাওয়া উত্তরটি সঠিক নয়। আবার চেষ্টা করুন।",
+      "connection": "অ্যাসিস্ট্যান্টের সঙ্গে সংযোগ করা যায়নি। আবার চেষ্টা করুন।"
+    },
+    "suggestions": {
+      "cleaning": "পরিষ্কারের ক্যালেন্ডার",
+      "shopping": "কেনাকাটার তালিকা",
+      "maintenance": "রক্ষণাবেক্ষণ পরিকল্পনা",
+      "energy": "শক্তি সাশ্রয়",
+      "oilStain": "তেলের দাগ",
+      "electricityBill": "বিদ্যুৎ বিল",
+      "pantry": "রান্নাঘরের ভাঁড়ার গুছিয়ে রাখুন"
+    }
+  }
+}

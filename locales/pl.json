@@ -1,0 +1,95 @@
+{
+  "tabs": {
+    "inicio": "Start",
+    "miHogar": "Mój dom",
+    "calendario": "Kalendarz",
+    "gastos": "Wydatki",
+    "asistente": "Asystent",
+    "mas": "Więcej"
+  },
+  "hogar": {
+    "title": "Mój dom",
+    "subtitle": "Organizuj swój dom i jego zawartość",
+    "rooms": "Pomieszczenia",
+    "appliances": "Urządzenia",
+    "repairs": "Naprawy",
+    "itemsCount": "{{count}} elementów",
+    "emptyTitle": "Dodaj swój dom",
+    "emptyText": "Ustaw nazwę i adres swojego domu."
+  },
+  "calendario": {
+    "title": "Kalendarz",
+    "subtitle": "Nadchodzące terminy i wydarzenia",
+    "addEvent": "Dodaj wydarzenie",
+    "emptyTitle": "Brak wydarzeń",
+    "emptyText": "Zaplanuj płatności, przeglądy, zadania lub spotkania.",
+    "noDate": "Brak daty",
+    "personal": "Osobiste"
+  },
+  "gastos": {
+    "title": "Wydatki",
+    "subtitle": "Miesięczne wydatki gospodarstwa domowego",
+    "spentThisMonth": "Wydatki w tym miesiącu",
+    "registerMovement": "Zarejestruj transakcję",
+    "emptyTitle": "W tym miesiącu nie ma wydatków",
+    "emptyText": "Dodaj wydatek, aby zacząć przeglądać statystyki."
+  },
+  "mas": {
+    "title": "Więcej",
+    "subtitle": "Wszystkie narzędzia do domu",
+    "invoices": "Faktury",
+    "documents": "Dokumenty",
+    "appliances": "Urządzenia",
+    "tasks": "Zadania",
+    "shopping": "Zakupy",
+    "guarantees": "Gwarancje",
+    "repairs": "Naprawy",
+    "statistics": "Statystyki",
+    "search": "Szukaj",
+    "homeAssistant": "Asystent domu",
+    "settings": "Ustawienia"
+  },
+  "home": {
+    "greeting": "Cześć",
+    "greetingWithName": "Cześć, {{name}}",
+    "defaultHome": "Mój dom",
+    "actions": {
+      "invoice": "Faktura",
+      "document": "Dokument",
+      "appliance": "Urządzenie",
+      "task": "Zadanie",
+      "expense": "Wydatek",
+      "reminder": "Przypomnienie"
+    },
+    "monthSummary": "Podsumowanie miesiąca",
+    "registeredExpenses": "zarejestrowane wydatki",
+    "pendingHeading": "Co jest do wykonania",
+    "allUpToDate": "Wszystko załatwione",
+    "noPending": "Nie masz oczekujących zadań ani płatności.",
+    "pending": "Oczekujące"
+  },
+  "assistant": {
+    "title": "Asystent domu",
+    "subtitle": "Jak mogę Ci dziś pomóc?",
+    "greeting": "Cześć! Jestem Twoim asystentem domowym. W czym mogę pomóc?",
+    "back": "Wstecz",
+    "placeholder": "Napisz wiadomość…",
+    "suggestionsTitle": "Sugestie",
+    "loading": "Przygotowywanie odpowiedzi…",
+    "sendAccessibility": "Wyślij wiadomość",
+    "errors": {
+      "response": "Nie udało się wygenerować odpowiedzi. Spróbuj ponownie.",
+      "invalidResponse": "Otrzymana odpowiedź jest nieprawidłowa. Spróbuj ponownie.",
+      "connection": "Nie udało się połączyć z asystentem. Spróbuj ponownie."
+    },
+    "suggestions": {
+      "cleaning": "Kalendarz sprzątania",
+      "shopping": "Lista zakupów",
+      "maintenance": "Plan konserwacji",
+      "energy": "Oszczędzaj energię",
+      "oilStain": "Plama po oleju",
+      "electricityBill": "Rachunek za prąd",
+      "pantry": "Organizuj spiżarnię"
+    }
+  }
+}

@@ -4,6 +4,7 @@
     "miHogar": "Mein Zuhause",
     "calendario": "Kalender",
     "gastos": "Ausgaben",
+    "asistente": "Assistent",
     "mas": "Mehr"
   },
   "hogar": {
@@ -66,5 +67,29 @@
     "allUpToDate": "Alles erledigt",
     "noPending": "Du hast keine offenen Aufgaben oder Zahlungen.",
     "pending": "Ausstehend"
+  },
+  "assistant": {
+    "title": "Haushaltsassistent",
+    "subtitle": "Wie kann ich dir heute helfen?",
+    "greeting": "Hallo! Ich bin dein Haushaltsassistent. Wobei kann ich dir helfen?",
+    "back": "Zurück",
+    "placeholder": "Nachricht schreiben…",
+    "suggestionsTitle": "Vorschläge",
+    "loading": "Antwort wird vorbereitet…",
+    "sendAccessibility": "Nachricht senden",
+    "errors": {
+      "response": "Wir konnten keine Antwort erstellen. Bitte versuche es erneut.",
+      "invalidResponse": "Die erhaltene Antwort ist ungültig. Bitte versuche es erneut.",
+      "connection": "Verbindung zum Assistenten nicht möglich. Bitte versuche es erneut."
+    },
+    "suggestions": {
+      "cleaning": "Putzplan",
+      "shopping": "Einkaufsliste",
+      "maintenance": "Wartungsplan",
+      "energy": "Energie sparen",
+      "oilStain": "Ölfleck",
+      "electricityBill": "Stromrechnung",
+      "pantry": "Vorratsschrank ordnen"
+    }
   }
 }

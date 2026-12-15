@@ -1,0 +1,95 @@
+{
+  "tabs": {
+    "inicio": "خانه",
+    "miHogar": "خانهٔ من",
+    "calendario": "تقویم",
+    "gastos": "هزینه‌ها",
+    "asistente": "دستیار",
+    "mas": "بیشتر"
+  },
+  "hogar": {
+    "title": "خانهٔ من",
+    "subtitle": "خانه و وسایل داخل آن را مرتب کنید",
+    "rooms": "اتاق‌ها",
+    "appliances": "لوازم خانگی",
+    "repairs": "تعمیرات",
+    "itemsCount": "{{count}} مورد",
+    "emptyTitle": "خانه‌تان را اضافه کنید",
+    "emptyText": "نام و نشانی خانه‌تان را تنظیم کنید."
+  },
+  "calendario": {
+    "title": "تقویم",
+    "subtitle": "موعدها و رویدادهای پیش رو",
+    "addEvent": "افزودن رویداد",
+    "emptyTitle": "رویدادی وجود ندارد",
+    "emptyText": "پرداخت‌ها، بازرسی‌ها، کارها یا قرارها را برنامه‌ریزی کنید.",
+    "noDate": "بدون تاریخ",
+    "personal": "شخصی"
+  },
+  "gastos": {
+    "title": "هزینه‌ها",
+    "subtitle": "هزینه‌های ماهانهٔ خانه",
+    "spentThisMonth": "هزینهٔ این ماه",
+    "registerMovement": "ثبت تراکنش",
+    "emptyTitle": "این ماه هزینه‌ای ندارید",
+    "emptyText": "برای مشاهدهٔ آمار، هزینه‌ای اضافه کنید."
+  },
+  "mas": {
+    "title": "بیشتر",
+    "subtitle": "همهٔ ابزارهای خانهٔ شما",
+    "invoices": "قبض‌ها",
+    "documents": "اسناد",
+    "appliances": "لوازم خانگی",
+    "tasks": "کارها",
+    "shopping": "خرید",
+    "guarantees": "ضمانت‌نامه‌ها",
+    "repairs": "تعمیرات",
+    "statistics": "آمار",
+    "search": "جستجو",
+    "homeAssistant": "دستیار خانه",
+    "settings": "تنظیمات"
+  },
+  "home": {
+    "greeting": "سلام",
+    "greetingWithName": "سلام، {{name}}",
+    "defaultHome": "خانهٔ من",
+    "actions": {
+      "invoice": "قبض",
+      "document": "سند",
+      "appliance": "وسیله",
+      "task": "کار",
+      "expense": "هزینه",
+      "reminder": "یادآوری"
+    },
+    "monthSummary": "خلاصهٔ ماهانه",
+    "registeredExpenses": "هزینهٔ ثبت‌شده",
+    "pendingHeading": "کارهای باقی‌مانده",
+    "allUpToDate": "همه‌چیز به‌روز است",
+    "noPending": "هیچ کار یا پرداخت معوقی ندارید.",
+    "pending": "در انتظار"
+  },
+  "assistant": {
+    "title": "دستیار خانه",
+    "subtitle": "امروز چطور می‌توانم کمک‌تان کنم؟",
+    "greeting": "سلام! من دستیار خانهٔ شما هستم. چه کمکی از دستم برمی‌آید؟",
+    "back": "بازگشت",
+    "placeholder": "پیامتان را بنویسید…",
+    "suggestionsTitle": "پیشنهادها",
+    "loading": "در حال آماده‌سازی پاسخ…",
+    "sendAccessibility": "ارسال پیام",
+    "errors": {
+      "response": "ساخت پاسخ ممکن نشد. لطفاً دوباره تلاش کنید.",
+      "invalidResponse": "پاسخ دریافت‌شده معتبر نیست. لطفاً دوباره تلاش کنید.",
+      "connection": "اتصال به دستیار ممکن نشد. لطفاً دوباره تلاش کنید."
+    },
+    "suggestions": {
+      "cleaning": "تقویم نظافت",
+      "shopping": "فهرست خرید",
+      "maintenance": "برنامهٔ نگهداری",
+      "energy": "صرفه‌جویی در انرژی",
+      "oilStain": "لکهٔ روغن",
+      "electricityBill": "قبض برق",
+      "pantry": "مرتب‌کردن انباری غذا"
+    }
+  }
+}

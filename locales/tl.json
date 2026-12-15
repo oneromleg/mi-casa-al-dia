@@ -1,0 +1,95 @@
+{
+  "tabs": {
+    "inicio": "Tahanan",
+    "miHogar": "Aking Bahay",
+    "calendario": "Kalendaryo",
+    "gastos": "Mga Gastos",
+    "asistente": "Katulong",
+    "mas": "Iba pa"
+  },
+  "hogar": {
+    "title": "Aking Bahay",
+    "subtitle": "Ayusin ang bahay at mga gamit nito",
+    "rooms": "Mga Kuwarto",
+    "appliances": "Mga Kasangkapan",
+    "repairs": "Mga Pagkukumpuni",
+    "itemsCount": "{{count}} bagay",
+    "emptyTitle": "Idagdag ang iyong bahay",
+    "emptyText": "Itakda ang pangalan at address ng iyong bahay."
+  },
+  "calendario": {
+    "title": "Kalendaryo",
+    "subtitle": "Mga nalalapit na takdang petsa at kaganapan",
+    "addEvent": "Magdagdag ng kaganapan",
+    "emptyTitle": "Walang kaganapan",
+    "emptyText": "Mag-iskedyul ng mga bayarin, inspeksyon, gawain, o appointment.",
+    "noDate": "Walang petsa",
+    "personal": "Personal"
+  },
+  "gastos": {
+    "title": "Mga Gastos",
+    "subtitle": "Buwanang gastos sa bahay",
+    "spentThisMonth": "Nagastos ngayong buwan",
+    "registerMovement": "Itala ang transaksyon",
+    "emptyTitle": "Walang gastos ngayong buwan",
+    "emptyText": "Magdagdag ng gastos para makita ang iyong mga istatistika."
+  },
+  "mas": {
+    "title": "Iba pa",
+    "subtitle": "Lahat ng kagamitan para sa bahay mo",
+    "invoices": "Mga Bill",
+    "documents": "Mga Dokumento",
+    "appliances": "Mga Kasangkapan",
+    "tasks": "Mga Gawain",
+    "shopping": "Pamimili",
+    "guarantees": "Mga Warranty",
+    "repairs": "Mga Pagkukumpuni",
+    "statistics": "Mga Istatistika",
+    "search": "Maghanap",
+    "homeAssistant": "Katulong sa Bahay",
+    "settings": "Mga Setting"
+  },
+  "home": {
+    "greeting": "Kumusta",
+    "greetingWithName": "Kumusta, {{name}}",
+    "defaultHome": "Aking bahay",
+    "actions": {
+      "invoice": "Bill",
+      "document": "Dokumento",
+      "appliance": "Kasangkapan",
+      "task": "Gawain",
+      "expense": "Gastos",
+      "reminder": "Paalala"
+    },
+    "monthSummary": "Buod ng buwan",
+    "registeredExpenses": "mga naitalang gastos",
+    "pendingHeading": "Mga dapat gawin",
+    "allUpToDate": "Maayos na ang lahat",
+    "noPending": "Wala kang nakabinbing gawain o bayarin.",
+    "pending": "Nakabinbin"
+  },
+  "assistant": {
+    "title": "Katulong sa Bahay",
+    "subtitle": "Paano ako makakatulong sa iyo ngayon?",
+    "greeting": "Kumusta! Ako ang katulong mo sa bahay. Ano ang maitutulong ko?",
+    "back": "Bumalik",
+    "placeholder": "Isulat ang iyong mensahe…",
+    "suggestionsTitle": "Mga mungkahi",
+    "loading": "Inihahanda ang sagot…",
+    "sendAccessibility": "Ipadala ang mensahe",
+    "errors": {
+      "response": "Hindi makagawa ng sagot. Pakisubukang muli.",
+      "invalidResponse": "Hindi wasto ang natanggap na sagot. Pakisubukang muli.",
+      "connection": "Hindi makakonekta sa katulong. Pakisubukang muli."
+    },
+    "suggestions": {
+      "cleaning": "Kalendaryo ng paglilinis",
+      "shopping": "Listahan ng bibilhin",
+      "maintenance": "Plano sa pagpapanatili",
+      "energy": "Magtipid ng enerhiya",
+      "oilStain": "Mantsa ng langis",
+      "electricityBill": "Bill sa kuryente",
+      "pantry": "Ayusin ang imbakan ng pagkain"
+    }
+  }
+}

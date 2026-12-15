@@ -1,0 +1,95 @@
+{
+  "tabs": {
+    "inicio": "Utama",
+    "miHogar": "Rumah Saya",
+    "calendario": "Kalendar",
+    "gastos": "Perbelanjaan",
+    "asistente": "Pembantu",
+    "mas": "Lagi"
+  },
+  "hogar": {
+    "title": "Rumah Saya",
+    "subtitle": "Susun rumah dan barang-barang di dalamnya",
+    "rooms": "Bilik",
+    "appliances": "Peralatan",
+    "repairs": "Pembaikan",
+    "itemsCount": "{{count}} item",
+    "emptyTitle": "Tambah rumah anda",
+    "emptyText": "Tetapkan nama dan alamat rumah anda."
+  },
+  "calendario": {
+    "title": "Kalendar",
+    "subtitle": "Tarikh akhir dan acara yang akan datang",
+    "addEvent": "Tambah acara",
+    "emptyTitle": "Tiada acara",
+    "emptyText": "Jadualkan pembayaran, pemeriksaan, tugasan atau janji temu.",
+    "noDate": "Tiada tarikh",
+    "personal": "Peribadi"
+  },
+  "gastos": {
+    "title": "Perbelanjaan",
+    "subtitle": "Perbelanjaan isi rumah bulanan",
+    "spentThisMonth": "Dibelanjakan bulan ini",
+    "registerMovement": "Rekod transaksi",
+    "emptyTitle": "Tiada perbelanjaan bulan ini",
+    "emptyText": "Tambah perbelanjaan untuk mula melihat statistik anda."
+  },
+  "mas": {
+    "title": "Lagi",
+    "subtitle": "Semua alatan untuk rumah anda",
+    "invoices": "Bil",
+    "documents": "Dokumen",
+    "appliances": "Peralatan",
+    "tasks": "Tugasan",
+    "shopping": "Membeli-belah",
+    "guarantees": "Waranti",
+    "repairs": "Pembaikan",
+    "statistics": "Statistik",
+    "search": "Cari",
+    "homeAssistant": "Pembantu Rumah",
+    "settings": "Tetapan"
+  },
+  "home": {
+    "greeting": "Helo",
+    "greetingWithName": "Helo, {{name}}",
+    "defaultHome": "Rumah saya",
+    "actions": {
+      "invoice": "Bil",
+      "document": "Dokumen",
+      "appliance": "Peralatan",
+      "task": "Tugasan",
+      "expense": "Perbelanjaan",
+      "reminder": "Peringatan"
+    },
+    "monthSummary": "Ringkasan bulanan",
+    "registeredExpenses": "perbelanjaan direkodkan",
+    "pendingHeading": "Perkara tertangguh",
+    "allUpToDate": "Semuanya sudah selesai",
+    "noPending": "Tiada tugasan atau pembayaran tertunggak.",
+    "pending": "Tertunggak"
+  },
+  "assistant": {
+    "title": "Pembantu Rumah",
+    "subtitle": "Bagaimanakah saya boleh membantu hari ini?",
+    "greeting": "Helo! Saya pembantu rumah anda. Apa yang boleh saya bantu?",
+    "back": "Kembali",
+    "placeholder": "Tulis mesej anda…",
+    "suggestionsTitle": "Cadangan",
+    "loading": "Menyediakan jawapan…",
+    "sendAccessibility": "Hantar mesej",
+    "errors": {
+      "response": "Jawapan tidak dapat dijana. Sila cuba lagi.",
+      "invalidResponse": "Jawapan yang diterima tidak sah. Sila cuba lagi.",
+      "connection": "Tidak dapat menyambung kepada pembantu. Sila cuba lagi."
+    },
+    "suggestions": {
+      "cleaning": "Kalendar pembersihan",
+      "shopping": "Senarai beli-belah",
+      "maintenance": "Pelan penyelenggaraan",
+      "energy": "Jimat tenaga",
+      "oilStain": "Kesan minyak",
+      "electricityBill": "Bil elektrik",
+      "pantry": "Susun pantri"
+    }
+  }
+}

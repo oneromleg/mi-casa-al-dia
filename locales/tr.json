@@ -1,0 +1,95 @@
+{
+  "tabs": {
+    "inicio": "Ana Sayfa",
+    "miHogar": "Evim",
+    "calendario": "Takvim",
+    "gastos": "Harcamalar",
+    "asistente": "Asistan",
+    "mas": "Diğer"
+  },
+  "hogar": {
+    "title": "Evim",
+    "subtitle": "Evinizi ve içindeki eşyaları düzenleyin",
+    "rooms": "Odalar",
+    "appliances": "Cihazlar",
+    "repairs": "Onarımlar",
+    "itemsCount": "{{count}} eşya",
+    "emptyTitle": "Evinizi ekleyin",
+    "emptyText": "Evinizin adını ve adresini belirleyin."
+  },
+  "calendario": {
+    "title": "Takvim",
+    "subtitle": "Yaklaşan son tarihler ve etkinlikler",
+    "addEvent": "Etkinlik ekle",
+    "emptyTitle": "Etkinlik yok",
+    "emptyText": "Ödemeleri, denetimleri, görevleri veya randevuları planlayın.",
+    "noDate": "Tarih yok",
+    "personal": "Kişisel"
+  },
+  "gastos": {
+    "title": "Harcamalar",
+    "subtitle": "Aylık hane giderleri",
+    "spentThisMonth": "Bu ay harcanan",
+    "registerMovement": "İşlem kaydet",
+    "emptyTitle": "Bu ay harcama yok",
+    "emptyText": "İstatistiklerinizi görmeye başlamak için bir harcama ekleyin."
+  },
+  "mas": {
+    "title": "Diğer",
+    "subtitle": "Eviniz için tüm araçlar",
+    "invoices": "Faturalar",
+    "documents": "Belgeler",
+    "appliances": "Cihazlar",
+    "tasks": "Görevler",
+    "shopping": "Alışveriş",
+    "guarantees": "Garantiler",
+    "repairs": "Onarımlar",
+    "statistics": "İstatistikler",
+    "search": "Ara",
+    "homeAssistant": "Ev Asistanı",
+    "settings": "Ayarlar"
+  },
+  "home": {
+    "greeting": "Merhaba",
+    "greetingWithName": "Merhaba, {{name}}",
+    "defaultHome": "Evim",
+    "actions": {
+      "invoice": "Fatura",
+      "document": "Belge",
+      "appliance": "Cihaz",
+      "task": "Görev",
+      "expense": "Harcama",
+      "reminder": "Hatırlatıcı"
+    },
+    "monthSummary": "Aylık özet",
+    "registeredExpenses": "kaydedilen harcama",
+    "pendingHeading": "Bekleyenler",
+    "allUpToDate": "Her şey yolunda",
+    "noPending": "Bekleyen göreviniz veya ödemeniz yok.",
+    "pending": "Bekliyor"
+  },
+  "assistant": {
+    "title": "Ev Asistanı",
+    "subtitle": "Bugün size nasıl yardımcı olabilirim?",
+    "greeting": "Merhaba! Ben ev asistanınızım. Size nasıl yardımcı olabilirim?",
+    "back": "Geri",
+    "placeholder": "Mesajınızı yazın…",
+    "suggestionsTitle": "Öneriler",
+    "loading": "Yanıt hazırlanıyor…",
+    "sendAccessibility": "Mesaj gönder",
+    "errors": {
+      "response": "Yanıt oluşturamadık. Lütfen tekrar deneyin.",
+      "invalidResponse": "Alınan yanıt geçerli değil. Lütfen tekrar deneyin.",
+      "connection": "Asistanla bağlantı kurulamadı. Lütfen tekrar deneyin."
+    },
+    "suggestions": {
+      "cleaning": "Temizlik takvimi",
+      "shopping": "Alışveriş listesi",
+      "maintenance": "Bakım planı",
+      "energy": "Enerji tasarrufu",
+      "oilStain": "Yağ lekesi",
+      "electricityBill": "Elektrik faturası",
+      "pantry": "Kileri düzenleme"
+    }
+  }
+}

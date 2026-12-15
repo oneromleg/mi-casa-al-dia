@@ -1,0 +1,2 @@
+[functions.generate-home-helper]
+verify_jwt = false

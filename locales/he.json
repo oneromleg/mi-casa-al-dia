@@ -1,0 +1,95 @@
+{
+  "tabs": {
+    "inicio": "בית",
+    "miHogar": "הבית שלי",
+    "calendario": "לוח שנה",
+    "gastos": "הוצאות",
+    "asistente": "עוזר",
+    "mas": "עוד"
+  },
+  "hogar": {
+    "title": "הבית שלי",
+    "subtitle": "ארגנו את הבית ואת החפצים שבו",
+    "rooms": "חדרים",
+    "appliances": "מכשירי חשמל",
+    "repairs": "תיקונים",
+    "itemsCount": "{{count}} פריטים",
+    "emptyTitle": "הוסיפו את הבית שלכם",
+    "emptyText": "הגדירו את שם הבית ואת כתובתו."
+  },
+  "calendario": {
+    "title": "לוח שנה",
+    "subtitle": "מועדי תשלום ואירועים קרובים",
+    "addEvent": "הוספת אירוע",
+    "emptyTitle": "אין אירועים",
+    "emptyText": "תזמנו תשלומים, בדיקות, משימות או פגישות.",
+    "noDate": "אין תאריך",
+    "personal": "אישי"
+  },
+  "gastos": {
+    "title": "הוצאות",
+    "subtitle": "הוצאות משק הבית החודשיות",
+    "spentThisMonth": "הוצאות החודש",
+    "registerMovement": "רישום עסקה",
+    "emptyTitle": "אין הוצאות החודש",
+    "emptyText": "הוסיפו הוצאה כדי להתחיל לראות את הנתונים הסטטיסטיים."
+  },
+  "mas": {
+    "title": "עוד",
+    "subtitle": "כל הכלים לבית שלכם",
+    "invoices": "חשבונות",
+    "documents": "מסמכים",
+    "appliances": "מכשירי חשמל",
+    "tasks": "משימות",
+    "shopping": "קניות",
+    "guarantees": "אחריות",
+    "repairs": "תיקונים",
+    "statistics": "נתונים סטטיסטיים",
+    "search": "חיפוש",
+    "homeAssistant": "עוזר הבית",
+    "settings": "הגדרות"
+  },
+  "home": {
+    "greeting": "שלום",
+    "greetingWithName": "שלום, {{name}}",
+    "defaultHome": "הבית שלי",
+    "actions": {
+      "invoice": "חשבון",
+      "document": "מסמך",
+      "appliance": "מכשיר חשמלי",
+      "task": "משימה",
+      "expense": "הוצאה",
+      "reminder": "תזכורת"
+    },
+    "monthSummary": "סיכום חודשי",
+    "registeredExpenses": "הוצאות שנרשמו",
+    "pendingHeading": "מה נשאר לעשות",
+    "allUpToDate": "הכול מעודכן",
+    "noPending": "אין לכם משימות או תשלומים ממתינים.",
+    "pending": "ממתין"
+  },
+  "assistant": {
+    "title": "עוזר הבית",
+    "subtitle": "איך אפשר לעזור לכם היום?",
+    "greeting": "שלום! אני עוזר הבית שלכם. במה אוכל לעזור?",
+    "back": "חזרה",
+    "placeholder": "כתבו הודעה…",
+    "suggestionsTitle": "הצעות",
+    "loading": "מכין תשובה…",
+    "sendAccessibility": "שליחת הודעה",
+    "errors": {
+      "response": "לא הצלחנו ליצור תשובה. נסו שוב.",
+      "invalidResponse": "התשובה שהתקבלה אינה תקינה. נסו שוב.",
+      "connection": "לא הצלחנו להתחבר לעוזר. נסו שוב."
+    },
+    "suggestions": {
+      "cleaning": "לוח זמנים לניקיון",
+      "shopping": "רשימת קניות",
+      "maintenance": "תוכנית תחזוקה",
+      "energy": "חיסכון באנרגיה",
+      "oilStain": "כתם שמן",
+      "electricityBill": "חשבון חשמל",
+      "pantry": "ארגון המזווה"
+    }
+  }
+}

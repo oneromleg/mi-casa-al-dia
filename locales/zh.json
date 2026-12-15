@@ -4,6 +4,7 @@
     "miHogar": "我的家",
     "calendario": "日历",
     "gastos": "支出",
+    "asistente": "助手",
     "mas": "更多"
   },
   "hogar": {
@@ -66,5 +67,29 @@
     "allUpToDate": "一切已处理完毕",
     "noPending": "没有待处理的任务或付款。",
     "pending": "待处理"
+  },
+  "assistant": {
+    "title": "家庭助手",
+    "subtitle": "今天有什么可以帮你？",
+    "greeting": "你好！我是你的家庭助手。有什么可以帮你？",
+    "back": "返回",
+    "placeholder": "输入消息…",
+    "suggestionsTitle": "建议",
+    "loading": "正在准备回复…",
+    "sendAccessibility": "发送消息",
+    "errors": {
+      "response": "无法生成回复，请重试。",
+      "invalidResponse": "收到的回复无效，请重试。",
+      "connection": "无法连接到助手，请重试。"
+    },
+    "suggestions": {
+      "cleaning": "清洁日程",
+      "shopping": "购物清单",
+      "maintenance": "维护计划",
+      "energy": "节约能源",
+      "oilStain": "油渍",
+      "electricityBill": "电费账单",
+      "pantry": "整理储物间"
+    }
   }
 }

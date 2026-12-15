@@ -4,6 +4,7 @@
     "miHogar": "わが家",
     "calendario": "カレンダー",
     "gastos": "支出",
+    "asistente": "アシスタント",
     "mas": "その他"
   },
   "hogar": {
@@ -66,5 +67,29 @@
     "allUpToDate": "すべて完了しています",
     "noPending": "未完了のタスクや支払いはありません。",
     "pending": "未完了"
+  },
+  "assistant": {
+    "title": "ホームアシスタント",
+    "subtitle": "今日はどのようなお手伝いができますか？",
+    "greeting": "こんにちは！住まいのアシスタントです。どのようなお手伝いができますか？",
+    "back": "戻る",
+    "placeholder": "メッセージを入力…",
+    "suggestionsTitle": "提案",
+    "loading": "回答を準備しています…",
+    "sendAccessibility": "メッセージを送信",
+    "errors": {
+      "response": "回答を生成できませんでした。もう一度お試しください。",
+      "invalidResponse": "受信した回答が無効です。もう一度お試しください。",
+      "connection": "アシスタントに接続できませんでした。もう一度お試しください。"
+    },
+    "suggestions": {
+      "cleaning": "掃除カレンダー",
+      "shopping": "買い物リスト",
+      "maintenance": "メンテナンス計画",
+      "energy": "節電",
+      "oilStain": "油汚れ",
+      "electricityBill": "電気料金",
+      "pantry": "パントリーを整理"
+    }
   }
 }

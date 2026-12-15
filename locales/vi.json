@@ -1,0 +1,95 @@
+{
+  "tabs": {
+    "inicio": "Trang chủ",
+    "miHogar": "Nhà của tôi",
+    "calendario": "Lịch",
+    "gastos": "Chi tiêu",
+    "asistente": "Trợ lý",
+    "mas": "Thêm"
+  },
+  "hogar": {
+    "title": "Nhà của tôi",
+    "subtitle": "Sắp xếp ngôi nhà và đồ đạc bên trong",
+    "rooms": "Phòng",
+    "appliances": "Thiết bị",
+    "repairs": "Sửa chữa",
+    "itemsCount": "{{count}} món đồ",
+    "emptyTitle": "Thêm ngôi nhà của bạn",
+    "emptyText": "Thiết lập tên và địa chỉ nhà."
+  },
+  "calendario": {
+    "title": "Lịch",
+    "subtitle": "Các hạn đến và sự kiện sắp tới",
+    "addEvent": "Thêm sự kiện",
+    "emptyTitle": "Chưa có sự kiện",
+    "emptyText": "Lên lịch thanh toán, kiểm tra, công việc hoặc cuộc hẹn.",
+    "noDate": "Không có ngày",
+    "personal": "Cá nhân"
+  },
+  "gastos": {
+    "title": "Chi tiêu",
+    "subtitle": "Chi tiêu gia đình hằng tháng",
+    "spentThisMonth": "Đã chi tháng này",
+    "registerMovement": "Ghi giao dịch",
+    "emptyTitle": "Tháng này chưa có khoản chi",
+    "emptyText": "Thêm khoản chi để bắt đầu xem thống kê."
+  },
+  "mas": {
+    "title": "Thêm",
+    "subtitle": "Tất cả công cụ cho ngôi nhà",
+    "invoices": "Hóa đơn",
+    "documents": "Tài liệu",
+    "appliances": "Thiết bị",
+    "tasks": "Công việc",
+    "shopping": "Mua sắm",
+    "guarantees": "Bảo hành",
+    "repairs": "Sửa chữa",
+    "statistics": "Thống kê",
+    "search": "Tìm kiếm",
+    "homeAssistant": "Trợ lý gia đình",
+    "settings": "Cài đặt"
+  },
+  "home": {
+    "greeting": "Xin chào",
+    "greetingWithName": "Xin chào, {{name}}",
+    "defaultHome": "Nhà của tôi",
+    "actions": {
+      "invoice": "Hóa đơn",
+      "document": "Tài liệu",
+      "appliance": "Thiết bị",
+      "task": "Công việc",
+      "expense": "Chi tiêu",
+      "reminder": "Lời nhắc"
+    },
+    "monthSummary": "Tổng kết tháng",
+    "registeredExpenses": "khoản chi đã ghi",
+    "pendingHeading": "Việc cần làm",
+    "allUpToDate": "Mọi thứ đã hoàn tất",
+    "noPending": "Bạn không có công việc hay khoản thanh toán nào đang chờ.",
+    "pending": "Đang chờ"
+  },
+  "assistant": {
+    "title": "Trợ lý gia đình",
+    "subtitle": "Hôm nay tôi có thể giúp gì cho bạn?",
+    "greeting": "Xin chào! Tôi là trợ lý gia đình của bạn. Tôi có thể giúp gì?",
+    "back": "Quay lại",
+    "placeholder": "Nhập tin nhắn…",
+    "suggestionsTitle": "Gợi ý",
+    "loading": "Đang chuẩn bị câu trả lời…",
+    "sendAccessibility": "Gửi tin nhắn",
+    "errors": {
+      "response": "Không thể tạo câu trả lời. Vui lòng thử lại.",
+      "invalidResponse": "Câu trả lời nhận được không hợp lệ. Vui lòng thử lại.",
+      "connection": "Không thể kết nối với trợ lý. Vui lòng thử lại."
+    },
+    "suggestions": {
+      "cleaning": "Lịch dọn dẹp",
+      "shopping": "Danh sách mua sắm",
+      "maintenance": "Kế hoạch bảo trì",
+      "energy": "Tiết kiệm năng lượng",
+      "oilStain": "Vết dầu",
+      "electricityBill": "Hóa đơn tiền điện",
+      "pantry": "Sắp xếp tủ đựng thức ăn"
+    }
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "tabs": {
+    "inicio": "Acasă",
+    "miHogar": "Casa mea",
+    "calendario": "Calendar",
+    "gastos": "Cheltuieli",
+    "asistente": "Asistent",
+    "mas": "Mai multe"
+  },
+  "hogar": {
+    "title": "Casa mea",
+    "subtitle": "Organizează-ți locuința și lucrurile din ea",
+    "rooms": "Camere",
+    "appliances": "Electrocasnice",
+    "repairs": "Reparații",
+    "itemsCount": "{{count}} articole",
+    "emptyTitle": "Adaugă-ți locuința",
+    "emptyText": "Setează numele și adresa locuinței."
+  },
+  "calendario": {
+    "title": "Calendar",
+    "subtitle": "Scadențe și evenimente viitoare",
+    "addEvent": "Adaugă eveniment",
+    "emptyTitle": "Niciun eveniment",
+    "emptyText": "Programează plăți, inspecții, sarcini sau întâlniri.",
+    "noDate": "Fără dată",
+    "personal": "Personal"
+  },
+  "gastos": {
+    "title": "Cheltuieli",
+    "subtitle": "Cheltuieli lunare ale gospodăriei",
+    "spentThisMonth": "Cheltuit luna aceasta",
+    "registerMovement": "Înregistrează tranzacția",
+    "emptyTitle": "Nicio cheltuială luna aceasta",
+    "emptyText": "Adaugă o cheltuială pentru a începe să vezi statisticile."
+  },
+  "mas": {
+    "title": "Mai multe",
+    "subtitle": "Toate instrumentele pentru locuința ta",
+    "invoices": "Facturi",
+    "documents": "Documente",
+    "appliances": "Electrocasnice",
+    "tasks": "Sarcini",
+    "shopping": "Cumpărături",
+    "guarantees": "Garanții",
+    "repairs": "Reparații",
+    "statistics": "Statistici",
+    "search": "Caută",
+    "homeAssistant": "Asistent pentru locuință",
+    "settings": "Setări"
+  },
+  "home": {
+    "greeting": "Salut",
+    "greetingWithName": "Salut, {{name}}",
+    "defaultHome": "Casa mea",
+    "actions": {
+      "invoice": "Factură",
+      "document": "Document",
+      "appliance": "Electrocasnic",
+      "task": "Sarcină",
+      "expense": "Cheltuială",
+      "reminder": "Memento"
+    },
+    "monthSummary": "Rezumatul lunii",
+    "registeredExpenses": "cheltuieli înregistrate",
+    "pendingHeading": "Ce a rămas de făcut",
+    "allUpToDate": "Totul este la zi",
+    "noPending": "Nu ai sarcini sau plăți restante.",
+    "pending": "În așteptare"
+  },
+  "assistant": {
+    "title": "Asistent pentru locuință",
+    "subtitle": "Cu ce te pot ajuta astăzi?",
+    "greeting": "Salut! Sunt asistentul tău pentru locuință. Cu ce te pot ajuta?",
+    "back": "Înapoi",
+    "placeholder": "Scrie mesajul…",
+    "suggestionsTitle": "Sugestii",
+    "loading": "Se pregătește un răspuns…",
+    "sendAccessibility": "Trimite mesajul",
+    "errors": {
+      "response": "Nu am putut genera un răspuns. Încearcă din nou.",
+      "invalidResponse": "Răspunsul primit nu este valid. Încearcă din nou.",
+      "connection": "Conectarea la asistent a eșuat. Încearcă din nou."
+    },
+    "suggestions": {
+      "cleaning": "Calendar de curățenie",
+      "shopping": "Listă de cumpărături",
+      "maintenance": "Plan de întreținere",
+      "energy": "Economisește energie",
+      "oilStain": "Pată de ulei",
+      "electricityBill": "Factură de electricitate",
+      "pantry": "Organizează cămara"
+    }
+  }
+}

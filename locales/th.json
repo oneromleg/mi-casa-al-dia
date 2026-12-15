@@ -1,0 +1,95 @@
+{
+  "tabs": {
+    "inicio": "หน้าหลัก",
+    "miHogar": "บ้านของฉัน",
+    "calendario": "ปฏิทิน",
+    "gastos": "ค่าใช้จ่าย",
+    "asistente": "ผู้ช่วย",
+    "mas": "เพิ่มเติม"
+  },
+  "hogar": {
+    "title": "บ้านของฉัน",
+    "subtitle": "จัดระเบียบบ้านและสิ่งของภายใน",
+    "rooms": "ห้อง",
+    "appliances": "เครื่องใช้ไฟฟ้า",
+    "repairs": "การซ่อมแซม",
+    "itemsCount": "{{count}} รายการ",
+    "emptyTitle": "เพิ่มบ้านของคุณ",
+    "emptyText": "ตั้งชื่อและที่อยู่ของบ้าน"
+  },
+  "calendario": {
+    "title": "ปฏิทิน",
+    "subtitle": "กำหนดชำระและกิจกรรมที่ใกล้ถึง",
+    "addEvent": "เพิ่มกิจกรรม",
+    "emptyTitle": "ไม่มีกิจกรรม",
+    "emptyText": "กำหนดการชำระเงิน การตรวจสอบ งาน หรือการนัดหมาย",
+    "noDate": "ไม่มีวันที่",
+    "personal": "ส่วนตัว"
+  },
+  "gastos": {
+    "title": "ค่าใช้จ่าย",
+    "subtitle": "ค่าใช้จ่ายในบ้านรายเดือน",
+    "spentThisMonth": "ใช้จ่ายเดือนนี้",
+    "registerMovement": "บันทึกรายการ",
+    "emptyTitle": "เดือนนี้ไม่มีค่าใช้จ่าย",
+    "emptyText": "เพิ่มค่าใช้จ่ายเพื่อเริ่มดูสถิติ"
+  },
+  "mas": {
+    "title": "เพิ่มเติม",
+    "subtitle": "เครื่องมือทั้งหมดสำหรับบ้านของคุณ",
+    "invoices": "ใบแจ้งหนี้",
+    "documents": "เอกสาร",
+    "appliances": "เครื่องใช้ไฟฟ้า",
+    "tasks": "งาน",
+    "shopping": "ซื้อของ",
+    "guarantees": "การรับประกัน",
+    "repairs": "การซ่อมแซม",
+    "statistics": "สถิติ",
+    "search": "ค้นหา",
+    "homeAssistant": "ผู้ช่วยดูแลบ้าน",
+    "settings": "การตั้งค่า"
+  },
+  "home": {
+    "greeting": "สวัสดี",
+    "greetingWithName": "สวัสดี {{name}}",
+    "defaultHome": "บ้านของฉัน",
+    "actions": {
+      "invoice": "ใบแจ้งหนี้",
+      "document": "เอกสาร",
+      "appliance": "เครื่องใช้ไฟฟ้า",
+      "task": "งาน",
+      "expense": "ค่าใช้จ่าย",
+      "reminder": "การเตือนความจำ"
+    },
+    "monthSummary": "สรุปรายเดือน",
+    "registeredExpenses": "ค่าใช้จ่ายที่บันทึกไว้",
+    "pendingHeading": "สิ่งที่ต้องทำ",
+    "allUpToDate": "เรียบร้อยทุกอย่าง",
+    "noPending": "ไม่มีงานหรือการชำระเงินที่ค้างอยู่",
+    "pending": "ค้างอยู่"
+  },
+  "assistant": {
+    "title": "ผู้ช่วยดูแลบ้าน",
+    "subtitle": "วันนี้มีอะไรให้ช่วยไหม",
+    "greeting": "สวัสดี! ฉันเป็นผู้ช่วยดูแลบ้านของคุณ มีอะไรให้ช่วยไหม",
+    "back": "กลับ",
+    "placeholder": "เขียนข้อความ…",
+    "suggestionsTitle": "คำแนะนำ",
+    "loading": "กำลังเตรียมคำตอบ…",
+    "sendAccessibility": "ส่งข้อความ",
+    "errors": {
+      "response": "สร้างคำตอบไม่สำเร็จ โปรดลองอีกครั้ง",
+      "invalidResponse": "คำตอบที่ได้รับไม่ถูกต้อง โปรดลองอีกครั้ง",
+      "connection": "เชื่อมต่อกับผู้ช่วยไม่ได้ โปรดลองอีกครั้ง"
+    },
+    "suggestions": {
+      "cleaning": "ปฏิทินทำความสะอาด",
+      "shopping": "รายการซื้อของ",
+      "maintenance": "แผนบำรุงรักษา",
+      "energy": "ประหยัดพลังงาน",
+      "oilStain": "คราบน้ำมัน",
+      "electricityBill": "บิลค่าไฟ",
+      "pantry": "จัดระเบียบตู้เก็บอาหาร"
+    }
+  }
+}

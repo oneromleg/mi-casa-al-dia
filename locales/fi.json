@@ -1,0 +1,95 @@
+{
+  "tabs": {
+    "inicio": "Etusivu",
+    "miHogar": "Kotini",
+    "calendario": "Kalenteri",
+    "gastos": "Menot",
+    "asistente": "Avustaja",
+    "mas": "Lisää"
+  },
+  "hogar": {
+    "title": "Kotini",
+    "subtitle": "Järjestä kotisi ja sen tavarat",
+    "rooms": "Huoneet",
+    "appliances": "Kodinkoneet",
+    "repairs": "Korjaukset",
+    "itemsCount": "{{count}} esinettä",
+    "emptyTitle": "Lisää kotisi",
+    "emptyText": "Aseta kotisi nimi ja osoite."
+  },
+  "calendario": {
+    "title": "Kalenteri",
+    "subtitle": "Tulevat eräpäivät ja tapahtumat",
+    "addEvent": "Lisää tapahtuma",
+    "emptyTitle": "Ei tapahtumia",
+    "emptyText": "Aikatauluta maksut, tarkastukset, tehtävät tai tapaamiset.",
+    "noDate": "Ei päivämäärää",
+    "personal": "Henkilökohtainen"
+  },
+  "gastos": {
+    "title": "Menot",
+    "subtitle": "Kotitalouden kuukausittaiset menot",
+    "spentThisMonth": "Tämän kuun menot",
+    "registerMovement": "Kirjaa tapahtuma",
+    "emptyTitle": "Ei menoja tässä kuussa",
+    "emptyText": "Lisää meno, niin näet tilastosi."
+  },
+  "mas": {
+    "title": "Lisää",
+    "subtitle": "Kaikki kotisi työkalut",
+    "invoices": "Laskut",
+    "documents": "Asiakirjat",
+    "appliances": "Kodinkoneet",
+    "tasks": "Tehtävät",
+    "shopping": "Ostokset",
+    "guarantees": "Takuut",
+    "repairs": "Korjaukset",
+    "statistics": "Tilastot",
+    "search": "Haku",
+    "homeAssistant": "Kotiavustaja",
+    "settings": "Asetukset"
+  },
+  "home": {
+    "greeting": "Hei",
+    "greetingWithName": "Hei, {{name}}",
+    "defaultHome": "Kotini",
+    "actions": {
+      "invoice": "Lasku",
+      "document": "Asiakirja",
+      "appliance": "Kodinkone",
+      "task": "Tehtävä",
+      "expense": "Meno",
+      "reminder": "Muistutus"
+    },
+    "monthSummary": "Kuukauden yhteenveto",
+    "registeredExpenses": "kirjatut menot",
+    "pendingHeading": "Tehtävää",
+    "allUpToDate": "Kaikki on ajan tasalla",
+    "noPending": "Sinulla ei ole odottavia tehtäviä tai maksuja.",
+    "pending": "Odottaa"
+  },
+  "assistant": {
+    "title": "Kotiavustaja",
+    "subtitle": "Miten voin auttaa tänään?",
+    "greeting": "Hei! Olen kotiavustajasi. Miten voin auttaa?",
+    "back": "Takaisin",
+    "placeholder": "Kirjoita viestisi…",
+    "suggestionsTitle": "Ehdotuksia",
+    "loading": "Valmistellaan vastausta…",
+    "sendAccessibility": "Lähetä viesti",
+    "errors": {
+      "response": "Vastauksen luominen epäonnistui. Yritä uudelleen.",
+      "invalidResponse": "Vastaanotettu vastaus ei kelpaa. Yritä uudelleen.",
+      "connection": "Yhteyden muodostaminen avustajaan epäonnistui. Yritä uudelleen."
+    },
+    "suggestions": {
+      "cleaning": "Siivouskalenteri",
+      "shopping": "Ostoslista",
+      "maintenance": "Huoltosuunnitelma",
+      "energy": "Säästä energiaa",
+      "oilStain": "Öljytahra",
+      "electricityBill": "Sähkölasku",
+      "pantry": "Järjestä ruokakomero"
+    }
+  }
+}

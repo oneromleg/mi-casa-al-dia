@@ -1,0 +1,95 @@
+{
+  "tabs": {
+    "inicio": "Start",
+    "miHogar": "Mijn woning",
+    "calendario": "Kalender",
+    "gastos": "Uitgaven",
+    "asistente": "Assistent",
+    "mas": "Meer"
+  },
+  "hogar": {
+    "title": "Mijn woning",
+    "subtitle": "Organiseer je woning en de spullen erin",
+    "rooms": "Ruimtes",
+    "appliances": "Apparaten",
+    "repairs": "Reparaties",
+    "itemsCount": "{{count}} spullen",
+    "emptyTitle": "Je woning toevoegen",
+    "emptyText": "Stel de naam en het adres van je woning in."
+  },
+  "calendario": {
+    "title": "Kalender",
+    "subtitle": "Je komende vervaldata en evenementen",
+    "addEvent": "Gebeurtenis toevoegen",
+    "emptyTitle": "Geen evenementen",
+    "emptyText": "Plan betalingen, keuringen, taken of afspraken.",
+    "noDate": "Geen datum",
+    "personal": "Persoonlijk"
+  },
+  "gastos": {
+    "title": "Uitgaven",
+    "subtitle": "Maandelijkse huishoudelijke uitgaven",
+    "spentThisMonth": "Deze maand uitgegeven",
+    "registerMovement": "Transactie registreren",
+    "emptyTitle": "Geen uitgaven deze maand",
+    "emptyText": "Voeg een uitgave toe om je statistieken te zien."
+  },
+  "mas": {
+    "title": "Meer",
+    "subtitle": "Al je hulpmiddelen voor het huis",
+    "invoices": "Facturen",
+    "documents": "Documenten",
+    "appliances": "Apparaten",
+    "tasks": "Taken",
+    "shopping": "Boodschappen",
+    "guarantees": "Garanties",
+    "repairs": "Reparaties",
+    "statistics": "Statistieken",
+    "search": "Zoeken",
+    "homeAssistant": "Huisassistent",
+    "settings": "Instellingen"
+  },
+  "home": {
+    "greeting": "Hallo",
+    "greetingWithName": "Hallo, {{name}}",
+    "defaultHome": "Mijn woning",
+    "actions": {
+      "invoice": "Factuur",
+      "document": "Document",
+      "appliance": "Apparaat",
+      "task": "Taak",
+      "expense": "Uitgave",
+      "reminder": "Herinnering"
+    },
+    "monthSummary": "Maandelijks overzicht",
+    "registeredExpenses": "geregistreerde uitgaven",
+    "pendingHeading": "Wat staat nog open",
+    "allUpToDate": "Alles is bijgewerkt",
+    "noPending": "Je hebt geen openstaande taken of betalingen.",
+    "pending": "Openstaand"
+  },
+  "assistant": {
+    "title": "Huisassistent",
+    "subtitle": "Hoe kan ik je vandaag helpen?",
+    "greeting": "Hallo! Ik ben je huisassistent. Waarmee kan ik je helpen?",
+    "back": "Terug",
+    "placeholder": "Typ je bericht…",
+    "suggestionsTitle": "Suggesties",
+    "loading": "Een antwoord voorbereiden…",
+    "sendAccessibility": "Bericht verzenden",
+    "errors": {
+      "response": "We konden geen antwoord genereren. Probeer het opnieuw.",
+      "invalidResponse": "Het ontvangen antwoord is ongeldig. Probeer het opnieuw.",
+      "connection": "Kon geen verbinding maken met de assistent. Probeer het opnieuw."
+    },
+    "suggestions": {
+      "cleaning": "Schoonmaakkalender",
+      "shopping": "Boodschappenlijst",
+      "maintenance": "Onderhoudsplan",
+      "energy": "Energie besparen",
+      "oilStain": "Olievlek",
+      "electricityBill": "Elektriciteitsrekening",
+      "pantry": "Voorraadkast organiseren"
+    }
+  }
+}

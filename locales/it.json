@@ -4,6 +4,7 @@
     "miHogar": "La mia casa",
     "calendario": "Calendario",
     "gastos": "Spese",
+    "asistente": "Assistente",
     "mas": "Altro"
   },
   "hogar": {
@@ -66,5 +67,29 @@
     "allUpToDate": "Tutto aggiornato",
     "noPending": "Non hai attività o pagamenti in sospeso.",
     "pending": "In sospeso"
+  },
+  "assistant": {
+    "title": "Assistente per la casa",
+    "subtitle": "Come posso aiutarti oggi?",
+    "greeting": "Ciao! Sono il tuo assistente per la casa. Come posso aiutarti?",
+    "back": "Indietro",
+    "placeholder": "Scrivi un messaggio…",
+    "suggestionsTitle": "Suggerimenti",
+    "loading": "Preparazione della risposta…",
+    "sendAccessibility": "Invia messaggio",
+    "errors": {
+      "response": "Non è stato possibile generare una risposta. Riprova.",
+      "invalidResponse": "La risposta ricevuta non è valida. Riprova.",
+      "connection": "Impossibile connettersi all'assistente. Riprova."
+    },
+    "suggestions": {
+      "cleaning": "Calendario pulizie",
+      "shopping": "Lista della spesa",
+      "maintenance": "Piano manutenzione",
+      "energy": "Risparmiare energia",
+      "oilStain": "Macchia d'olio",
+      "electricityBill": "Bolletta elettrica",
+      "pantry": "Organizzare la dispensa"
+    }
   }
 }

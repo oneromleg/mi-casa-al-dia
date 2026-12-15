@@ -1,0 +1,95 @@
+{
+  "tabs": {
+    "inicio": "Mwanzo",
+    "miHogar": "Nyumba Yangu",
+    "calendario": "Kalenda",
+    "gastos": "Gharama",
+    "asistente": "Msaidizi",
+    "mas": "Zaidi"
+  },
+  "hogar": {
+    "title": "Nyumba Yangu",
+    "subtitle": "Panga nyumba yako na vitu vilivyomo",
+    "rooms": "Vyumba",
+    "appliances": "Vifaa vya nyumbani",
+    "repairs": "Matengenezo",
+    "itemsCount": "Vitu {{count}}",
+    "emptyTitle": "Ongeza nyumba yako",
+    "emptyText": "Weka jina na anwani ya nyumba yako."
+  },
+  "calendario": {
+    "title": "Kalenda",
+    "subtitle": "Tarehe za mwisho na matukio yajayo",
+    "addEvent": "Ongeza tukio",
+    "emptyTitle": "Hakuna matukio",
+    "emptyText": "Panga malipo, ukaguzi, kazi au miadi.",
+    "noDate": "Hakuna tarehe",
+    "personal": "Binafsi"
+  },
+  "gastos": {
+    "title": "Gharama",
+    "subtitle": "Gharama za kila mwezi za nyumbani",
+    "spentThisMonth": "Iliyotumika mwezi huu",
+    "registerMovement": "Rekodi muamala",
+    "emptyTitle": "Hakuna gharama mwezi huu",
+    "emptyText": "Ongeza gharama ili uanze kuona takwimu zako."
+  },
+  "mas": {
+    "title": "Zaidi",
+    "subtitle": "Zana zote za nyumba yako",
+    "invoices": "Bili",
+    "documents": "Nyaraka",
+    "appliances": "Vifaa vya nyumbani",
+    "tasks": "Kazi",
+    "shopping": "Ununuzi",
+    "guarantees": "Dhamana",
+    "repairs": "Matengenezo",
+    "statistics": "Takwimu",
+    "search": "Tafuta",
+    "homeAssistant": "Msaidizi wa Nyumbani",
+    "settings": "Mipangilio"
+  },
+  "home": {
+    "greeting": "Hujambo",
+    "greetingWithName": "Hujambo, {{name}}",
+    "defaultHome": "Nyumba yangu",
+    "actions": {
+      "invoice": "Bili",
+      "document": "Waraka",
+      "appliance": "Kifaa",
+      "task": "Kazi",
+      "expense": "Gharama",
+      "reminder": "Kikumbusho"
+    },
+    "monthSummary": "Muhtasari wa mwezi",
+    "registeredExpenses": "gharama zilizorekodiwa",
+    "pendingHeading": "Yanayosubiri",
+    "allUpToDate": "Kila kitu kiko sawa",
+    "noPending": "Huna kazi au malipo yanayosubiri.",
+    "pending": "Inasubiri"
+  },
+  "assistant": {
+    "title": "Msaidizi wa Nyumbani",
+    "subtitle": "Ninawezaje kukusaidia leo?",
+    "greeting": "Hujambo! Mimi ni msaidizi wako wa nyumbani. Ninaweza kukusaidiaje?",
+    "back": "Rudi",
+    "placeholder": "Andika ujumbe wako…",
+    "suggestionsTitle": "Mapendekezo",
+    "loading": "Tunatayarisha jibu…",
+    "sendAccessibility": "Tuma ujumbe",
+    "errors": {
+      "response": "Hatukuweza kuandaa jibu. Tafadhali jaribu tena.",
+      "invalidResponse": "Jibu lililopokelewa si sahihi. Tafadhali jaribu tena.",
+      "connection": "Imeshindikana kuunganishwa na msaidizi. Tafadhali jaribu tena."
+    },
+    "suggestions": {
+      "cleaning": "Kalenda ya usafi",
+      "shopping": "Orodha ya ununuzi",
+      "maintenance": "Mpango wa matengenezo",
+      "energy": "Okoa nishati",
+      "oilStain": "Doa la mafuta",
+      "electricityBill": "Bili ya umeme",
+      "pantry": "Panga stoo ya chakula"
+    }
+  }
+}

@@ -4,6 +4,7 @@
     "miHogar": "A minha casa",
     "calendario": "Calendário",
     "gastos": "Despesas",
+    "asistente": "Assistente",
     "mas": "Mais"
   },
   "hogar": {
@@ -66,5 +67,29 @@
     "allUpToDate": "Tudo em dia",
     "noPending": "Não tem tarefas ou pagamentos pendentes.",
     "pending": "Pendente"
+  },
+  "assistant": {
+    "title": "Assistente doméstico",
+    "subtitle": "Como posso ajudar hoje?",
+    "greeting": "Olá! Sou o seu assistente doméstico. Em que posso ajudar?",
+    "back": "Voltar",
+    "placeholder": "Escreva a sua mensagem…",
+    "suggestionsTitle": "Sugestões",
+    "loading": "A preparar resposta…",
+    "sendAccessibility": "Enviar mensagem",
+    "errors": {
+      "response": "Não foi possível gerar uma resposta. Tente novamente.",
+      "invalidResponse": "A resposta recebida não é válida. Tente novamente.",
+      "connection": "Não foi possível ligar ao assistente. Tente novamente."
+    },
+    "suggestions": {
+      "cleaning": "Calendário de limpeza",
+      "shopping": "Lista de compras",
+      "maintenance": "Plano de manutenção",
+      "energy": "Poupar energia",
+      "oilStain": "Mancha de óleo",
+      "electricityBill": "Fatura da luz",
+      "pantry": "Organizar a despensa"
+    }
   }
 }

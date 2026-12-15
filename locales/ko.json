@@ -1,0 +1,95 @@
+{
+  "tabs": {
+    "inicio": "홈",
+    "miHogar": "우리 집",
+    "calendario": "캘린더",
+    "gastos": "지출",
+    "asistente": "도우미",
+    "mas": "더보기"
+  },
+  "hogar": {
+    "title": "우리 집",
+    "subtitle": "집과 집 안의 물건을 정리하세요",
+    "rooms": "방",
+    "appliances": "가전제품",
+    "repairs": "수리",
+    "itemsCount": "항목 {{count}}개",
+    "emptyTitle": "집 추가하기",
+    "emptyText": "집 이름과 주소를 설정하세요."
+  },
+  "calendario": {
+    "title": "캘린더",
+    "subtitle": "다가오는 납부일과 일정",
+    "addEvent": "일정 추가",
+    "emptyTitle": "일정이 없습니다",
+    "emptyText": "납부, 점검, 작업 또는 약속을 예약하세요.",
+    "noDate": "날짜 없음",
+    "personal": "개인"
+  },
+  "gastos": {
+    "title": "지출",
+    "subtitle": "월간 가계 지출",
+    "spentThisMonth": "이번 달 지출",
+    "registerMovement": "거래 기록",
+    "emptyTitle": "이번 달 지출이 없습니다",
+    "emptyText": "지출을 추가하면 통계를 확인할 수 있습니다."
+  },
+  "mas": {
+    "title": "더보기",
+    "subtitle": "집을 위한 모든 도구",
+    "invoices": "청구서",
+    "documents": "문서",
+    "appliances": "가전제품",
+    "tasks": "할 일",
+    "shopping": "쇼핑",
+    "guarantees": "보증",
+    "repairs": "수리",
+    "statistics": "통계",
+    "search": "검색",
+    "homeAssistant": "홈 어시스턴트",
+    "settings": "설정"
+  },
+  "home": {
+    "greeting": "안녕하세요",
+    "greetingWithName": "안녕하세요, {{name}}",
+    "defaultHome": "우리 집",
+    "actions": {
+      "invoice": "청구서",
+      "document": "문서",
+      "appliance": "가전제품",
+      "task": "할 일",
+      "expense": "지출",
+      "reminder": "알림"
+    },
+    "monthSummary": "월간 요약",
+    "registeredExpenses": "기록된 지출",
+    "pendingHeading": "할 일",
+    "allUpToDate": "모두 완료되었습니다",
+    "noPending": "대기 중인 할 일이나 납부가 없습니다.",
+    "pending": "대기 중"
+  },
+  "assistant": {
+    "title": "홈 어시스턴트",
+    "subtitle": "오늘 무엇을 도와드릴까요?",
+    "greeting": "안녕하세요! 저는 홈 어시스턴트입니다. 무엇을 도와드릴까요?",
+    "back": "뒤로",
+    "placeholder": "메시지를 입력하세요…",
+    "suggestionsTitle": "추천",
+    "loading": "답변 준비 중…",
+    "sendAccessibility": "메시지 보내기",
+    "errors": {
+      "response": "답변을 생성하지 못했습니다. 다시 시도해 주세요.",
+      "invalidResponse": "받은 답변이 올바르지 않습니다. 다시 시도해 주세요.",
+      "connection": "어시스턴트에 연결할 수 없습니다. 다시 시도해 주세요."
+    },
+    "suggestions": {
+      "cleaning": "청소 일정",
+      "shopping": "쇼핑 목록",
+      "maintenance": "관리 계획",
+      "energy": "에너지 절약",
+      "oilStain": "기름 얼룩",
+      "electricityBill": "전기 요금 고지서",
+      "pantry": "식료품 저장실 정리"
+    }
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "tabs": {
+    "inicio": "Hjem",
+    "miHogar": "Hjemmet mitt",
+    "calendario": "Kalender",
+    "gastos": "Utgifter",
+    "asistente": "Assistent",
+    "mas": "Mer"
+  },
+  "hogar": {
+    "title": "Hjemmet mitt",
+    "subtitle": "Organiser hjemmet og tingene der",
+    "rooms": "Rom",
+    "appliances": "Hvitevarer",
+    "repairs": "Reparasjoner",
+    "itemsCount": "{{count}} ting",
+    "emptyTitle": "Legg til hjemmet ditt",
+    "emptyText": "Angi navnet og adressen til hjemmet ditt."
+  },
+  "calendario": {
+    "title": "Kalender",
+    "subtitle": "Kommende forfallsdatoer og hendelser",
+    "addEvent": "Legg til hendelse",
+    "emptyTitle": "Ingen hendelser",
+    "emptyText": "Planlegg betalinger, inspeksjoner, oppgaver eller avtaler.",
+    "noDate": "Ingen dato",
+    "personal": "Personlig"
+  },
+  "gastos": {
+    "title": "Utgifter",
+    "subtitle": "Månedlige husholdningsutgifter",
+    "spentThisMonth": "Brukt denne måneden",
+    "registerMovement": "Registrer transaksjon",
+    "emptyTitle": "Ingen utgifter denne måneden",
+    "emptyText": "Legg til en utgift for å begynne å se statistikken din."
+  },
+  "mas": {
+    "title": "Mer",
+    "subtitle": "Alle verktøyene dine for hjemmet",
+    "invoices": "Fakturaer",
+    "documents": "Dokumenter",
+    "appliances": "Hvitevarer",
+    "tasks": "Oppgaver",
+    "shopping": "Innkjøp",
+    "guarantees": "Garantier",
+    "repairs": "Reparasjoner",
+    "statistics": "Statistikk",
+    "search": "Søk",
+    "homeAssistant": "Hjemmeassistent",
+    "settings": "Innstillinger"
+  },
+  "home": {
+    "greeting": "Hei",
+    "greetingWithName": "Hei, {{name}}",
+    "defaultHome": "Hjemmet mitt",
+    "actions": {
+      "invoice": "Faktura",
+      "document": "Dokument",
+      "appliance": "Hvitevare",
+      "task": "Oppgave",
+      "expense": "Utgift",
+      "reminder": "Påminnelse"
+    },
+    "monthSummary": "Månedsoversikt",
+    "registeredExpenses": "registrerte utgifter",
+    "pendingHeading": "Dette gjenstår",
+    "allUpToDate": "Alt er i orden",
+    "noPending": "Du har ingen ventende oppgaver eller betalinger.",
+    "pending": "Venter"
+  },
+  "assistant": {
+    "title": "Hjemmeassistent",
+    "subtitle": "Hvordan kan jeg hjelpe deg i dag?",
+    "greeting": "Hei! Jeg er hjemmeassistenten din. Hva kan jeg hjelpe deg med?",
+    "back": "Tilbake",
+    "placeholder": "Skriv meldingen din…",
+    "suggestionsTitle": "Forslag",
+    "loading": "Forbereder et svar…",
+    "sendAccessibility": "Send melding",
+    "errors": {
+      "response": "Kunne ikke lage et svar. Prøv igjen.",
+      "invalidResponse": "Svaret som ble mottatt, er ugyldig. Prøv igjen.",
+      "connection": "Kunne ikke koble til assistenten. Prøv igjen."
+    },
+    "suggestions": {
+      "cleaning": "Rengjøringskalender",
+      "shopping": "Handleliste",
+      "maintenance": "Vedlikeholdsplan",
+      "energy": "Spar energi",
+      "oilStain": "Oljeflekk",
+      "electricityBill": "Strømregning",
+      "pantry": "Organiser matskapet"
+    }
+  }
+}

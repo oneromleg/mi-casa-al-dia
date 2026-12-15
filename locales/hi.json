@@ -1,0 +1,95 @@
+{
+  "tabs": {
+    "inicio": "होम",
+    "miHogar": "मेरा घर",
+    "calendario": "कैलेंडर",
+    "gastos": "खर्च",
+    "asistente": "सहायक",
+    "mas": "और"
+  },
+  "hogar": {
+    "title": "मेरा घर",
+    "subtitle": "अपने घर और उसमें मौजूद चीज़ों को व्यवस्थित करें",
+    "rooms": "कमरे",
+    "appliances": "उपकरण",
+    "repairs": "मरम्मत",
+    "itemsCount": "{{count}} चीज़ें",
+    "emptyTitle": "अपना घर जोड़ें",
+    "emptyText": "अपने घर का नाम और पता सेट करें।"
+  },
+  "calendario": {
+    "title": "कैलेंडर",
+    "subtitle": "आने वाली देय तिथियाँ और कार्यक्रम",
+    "addEvent": "कार्यक्रम जोड़ें",
+    "emptyTitle": "कोई कार्यक्रम नहीं",
+    "emptyText": "भुगतान, निरीक्षण, काम या मुलाक़ातें तय करें।",
+    "noDate": "कोई तारीख नहीं",
+    "personal": "निजी"
+  },
+  "gastos": {
+    "title": "खर्च",
+    "subtitle": "मासिक घरेलू खर्च",
+    "spentThisMonth": "इस महीने खर्च",
+    "registerMovement": "लेन-देन दर्ज करें",
+    "emptyTitle": "इस महीने कोई खर्च नहीं",
+    "emptyText": "आँकड़े देखने के लिए खर्च जोड़ें।"
+  },
+  "mas": {
+    "title": "और",
+    "subtitle": "घर के लिए आपके सभी टूल",
+    "invoices": "बिल",
+    "documents": "दस्तावेज़",
+    "appliances": "उपकरण",
+    "tasks": "काम",
+    "shopping": "खरीदारी",
+    "guarantees": "वारंटी",
+    "repairs": "मरम्मत",
+    "statistics": "आँकड़े",
+    "search": "खोजें",
+    "homeAssistant": "होम असिस्टेंट",
+    "settings": "सेटिंग"
+  },
+  "home": {
+    "greeting": "नमस्ते",
+    "greetingWithName": "नमस्ते, {{name}}",
+    "defaultHome": "मेरा घर",
+    "actions": {
+      "invoice": "बिल",
+      "document": "दस्तावेज़",
+      "appliance": "उपकरण",
+      "task": "काम",
+      "expense": "खर्च",
+      "reminder": "रिमाइंडर"
+    },
+    "monthSummary": "मासिक सारांश",
+    "registeredExpenses": "दर्ज किए गए खर्च",
+    "pendingHeading": "बाक़ी काम",
+    "allUpToDate": "सब कुछ पूरा है",
+    "noPending": "आपका कोई काम या भुगतान बाक़ी नहीं है।",
+    "pending": "बाक़ी"
+  },
+  "assistant": {
+    "title": "होम असिस्टेंट",
+    "subtitle": "आज मैं आपकी कैसे मदद कर सकता हूँ?",
+    "greeting": "नमस्ते! मैं आपका होम असिस्टेंट हूँ। मैं आपकी क्या मदद कर सकता हूँ?",
+    "back": "वापस",
+    "placeholder": "अपना संदेश लिखें…",
+    "suggestionsTitle": "सुझाव",
+    "loading": "जवाब तैयार हो रहा है…",
+    "sendAccessibility": "संदेश भेजें",
+    "errors": {
+      "response": "जवाब तैयार नहीं हो सका। कृपया फिर कोशिश करें।",
+      "invalidResponse": "मिला हुआ जवाब मान्य नहीं है। कृपया फिर कोशिश करें।",
+      "connection": "असिस्टेंट से कनेक्ट नहीं हो सका। कृपया फिर कोशिश करें।"
+    },
+    "suggestions": {
+      "cleaning": "सफ़ाई कैलेंडर",
+      "shopping": "खरीदारी की सूची",
+      "maintenance": "रखरखाव योजना",
+      "energy": "ऊर्जा बचाएँ",
+      "oilStain": "तेल का दाग",
+      "electricityBill": "बिजली का बिल",
+      "pantry": "रसोई का सामान व्यवस्थित करें"
+    }
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "tabs": {
+    "inicio": "Domů",
+    "miHogar": "Můj domov",
+    "calendario": "Kalendář",
+    "gastos": "Výdaje",
+    "asistente": "Asistent",
+    "mas": "Více"
+  },
+  "hogar": {
+    "title": "Můj domov",
+    "subtitle": "Uspořádejte svůj domov a věci v něm",
+    "rooms": "Místnosti",
+    "appliances": "Spotřebiče",
+    "repairs": "Opravy",
+    "itemsCount": "{{count}} položek",
+    "emptyTitle": "Přidejte svůj domov",
+    "emptyText": "Nastavte název a adresu svého domova."
+  },
+  "calendario": {
+    "title": "Kalendář",
+    "subtitle": "Nadcházející termíny a události",
+    "addEvent": "Přidat událost",
+    "emptyTitle": "Žádné události",
+    "emptyText": "Naplánujte platby, kontroly, úkoly nebo schůzky.",
+    "noDate": "Bez data",
+    "personal": "Osobní"
+  },
+  "gastos": {
+    "title": "Výdaje",
+    "subtitle": "Měsíční výdaje domácnosti",
+    "spentThisMonth": "Utraceno tento měsíc",
+    "registerMovement": "Zaznamenat transakci",
+    "emptyTitle": "Tento měsíc nemáte žádné výdaje",
+    "emptyText": "Přidejte výdaj a začněte sledovat statistiky."
+  },
+  "mas": {
+    "title": "Více",
+    "subtitle": "Všechny nástroje pro váš domov",
+    "invoices": "Faktury",
+    "documents": "Dokumenty",
+    "appliances": "Spotřebiče",
+    "tasks": "Úkoly",
+    "shopping": "Nákupy",
+    "guarantees": "Záruky",
+    "repairs": "Opravy",
+    "statistics": "Statistiky",
+    "search": "Hledat",
+    "homeAssistant": "Domácí asistent",
+    "settings": "Nastavení"
+  },
+  "home": {
+    "greeting": "Dobrý den",
+    "greetingWithName": "Dobrý den, {{name}}",
+    "defaultHome": "Můj domov",
+    "actions": {
+      "invoice": "Faktura",
+      "document": "Dokument",
+      "appliance": "Spotřebič",
+      "task": "Úkol",
+      "expense": "Výdaj",
+      "reminder": "Připomenutí"
+    },
+    "monthSummary": "Měsíční přehled",
+    "registeredExpenses": "zaznamenané výdaje",
+    "pendingHeading": "Co zbývá",
+    "allUpToDate": "Vše je hotovo",
+    "noPending": "Nemáte žádné čekající úkoly ani platby.",
+    "pending": "Čeká"
+  },
+  "assistant": {
+    "title": "Domácí asistent",
+    "subtitle": "Jak vám dnes mohu pomoci?",
+    "greeting": "Dobrý den! Jsem váš domácí asistent. S čím vám mohu pomoci?",
+    "back": "Zpět",
+    "placeholder": "Napište zprávu…",
+    "suggestionsTitle": "Návrhy",
+    "loading": "Připravuji odpověď…",
+    "sendAccessibility": "Odeslat zprávu",
+    "errors": {
+      "response": "Odpověď se nepodařilo vytvořit. Zkuste to znovu.",
+      "invalidResponse": "Přijatá odpověď není platná. Zkuste to znovu.",
+      "connection": "K asistentovi se nepodařilo připojit. Zkuste to znovu."
+    },
+    "suggestions": {
+      "cleaning": "Kalendář úklidu",
+      "shopping": "Nákupní seznam",
+      "maintenance": "Plán údržby",
+      "energy": "Šetřete energií",
+      "oilStain": "Olejová skvrna",
+      "electricityBill": "Účet za elektřinu",
+      "pantry": "Uspořádat spíž"
+    }
+  }
+}
