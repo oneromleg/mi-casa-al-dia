@@ -34,6 +34,24 @@
     "emptyTitle": "이번 달 지출이 없습니다",
     "emptyText": "지출을 추가하면 통계를 확인할 수 있습니다."
   },
+  "facturas": {
+    "openFile": "파일 열기",
+    "attachmentUnavailable": "파일을 열 수 없습니다. 더 이상 사용할 수 없는 파일일 수 있습니다.",
+    "scanQr": "QR 스캔",
+    "uploadFile": "파일 업로드",
+    "qrContent": "QR 내용",
+    "openLink": "링크 열기",
+    "attachment": "첨부 파일",
+    "chooseFile": "파일 형식 선택",
+    "pdf": "PDF 파일",
+    "photo": "사진",
+    "cancel": "취소",
+    "cameraPermissionTitle": "카메라 권한이 필요합니다",
+    "cameraPermissionMessage": "QR 코드를 스캔하려면 카메라 접근을 허용하세요.",
+    "cameraError": "카메라를 열 수 없습니다.",
+    "fileError": "파일을 선택할 수 없습니다.",
+    "linkError": "링크를 열 수 없습니다."
+  },
   "mas": {
     "title": "더보기",
     "subtitle": "집을 위한 모든 도구",

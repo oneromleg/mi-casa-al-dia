@@ -34,6 +34,24 @@
     "emptyTitle": "इस महीने कोई खर्च नहीं",
     "emptyText": "आँकड़े देखने के लिए खर्च जोड़ें।"
   },
+  "facturas": {
+    "openFile": "फ़ाइल खोलें",
+    "attachmentUnavailable": "यह फ़ाइल नहीं खुल सकी। हो सकता है कि यह अब उपलब्ध न हो।",
+    "scanQr": "QR स्कैन करें",
+    "uploadFile": "फ़ाइल अपलोड करें",
+    "qrContent": "QR की सामग्री",
+    "openLink": "लिंक खोलें",
+    "attachment": "अटैचमेंट",
+    "chooseFile": "फ़ाइल का प्रकार चुनें",
+    "pdf": "PDF फ़ाइल",
+    "photo": "फ़ोटो",
+    "cancel": "रद्द करें",
+    "cameraPermissionTitle": "कैमरे की अनुमति आवश्यक है",
+    "cameraPermissionMessage": "QR कोड स्कैन करने के लिए कैमरे का उपयोग करने की अनुमति दें।",
+    "cameraError": "कैमरा नहीं खुल सका।",
+    "fileError": "फ़ाइल नहीं चुनी जा सकी।",
+    "linkError": "लिंक नहीं खुल सका।"
+  },
   "mas": {
     "title": "और",
     "subtitle": "घर के लिए आपके सभी टूल",

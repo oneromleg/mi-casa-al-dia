@@ -34,6 +34,24 @@
     "emptyTitle": "W tym miesiącu nie ma wydatków",
     "emptyText": "Dodaj wydatek, aby zacząć przeglądać statystyki."
   },
+  "facturas": {
+    "openFile": "Otwórz plik",
+    "attachmentUnavailable": "Nie można otworzyć tego pliku. Być może nie jest już dostępny.",
+    "scanQr": "Skanuj kod QR",
+    "uploadFile": "Prześlij plik",
+    "qrContent": "Zawartość kodu QR",
+    "openLink": "Otwórz link",
+    "attachment": "Załącznik",
+    "chooseFile": "Wybierz typ pliku",
+    "pdf": "Plik PDF",
+    "photo": "Zdjęcie",
+    "cancel": "Anuluj",
+    "cameraPermissionTitle": "Wymagany dostęp do aparatu",
+    "cameraPermissionMessage": "Zezwól na dostęp do aparatu, aby zeskanować kod QR.",
+    "cameraError": "Nie udało się otworzyć aparatu.",
+    "fileError": "Nie udało się wybrać pliku.",
+    "linkError": "Nie udało się otworzyć linku."
+  },
   "mas": {
     "title": "Więcej",
     "subtitle": "Wszystkie narzędzia do domu",

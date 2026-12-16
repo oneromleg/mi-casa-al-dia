@@ -34,6 +34,24 @@
     "emptyTitle": "本月暂无支出",
     "emptyText": "添加支出即可查看统计数据。"
   },
+  "facturas": {
+    "openFile": "打开文件",
+    "attachmentUnavailable": "无法打开此文件。它可能已不可用。",
+    "scanQr": "扫描二维码",
+    "uploadFile": "上传文件",
+    "qrContent": "二维码内容",
+    "openLink": "打开链接",
+    "attachment": "附件",
+    "chooseFile": "选择文件类型",
+    "pdf": "PDF 文件",
+    "photo": "照片",
+    "cancel": "取消",
+    "cameraPermissionTitle": "需要相机权限",
+    "cameraPermissionMessage": "请允许使用相机以扫描二维码。",
+    "cameraError": "无法打开相机。",
+    "fileError": "无法选择文件。",
+    "linkError": "无法打开链接。"
+  },
   "mas": {
     "title": "更多",
     "subtitle": "所有家庭管理工具",

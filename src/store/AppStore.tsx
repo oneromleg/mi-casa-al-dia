@@ -1,5 +1,7 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import React, { createContext, useContext, useEffect, useMemo, useState } from 'react';
+import { Alert } from 'react-native';
+import { normalizeDate } from '../utils/date';
 
 export type CollectionName =
   | 'homes' | 'rooms' | 'appliances' | 'invoices' | 'documents'
@@ -17,6 +19,10 @@ export type Item = {
   priority?: string;
   completed?: boolean;
   photoUri?: string;
+  qrContent?: string;
+  attachmentUri?: string;
+  attachmentName?: string;
+  attachmentMimeType?: string;
 };
 
 type AppState = Record<CollectionName, Item[]>;
@@ -44,6 +50,13 @@ const emptyState: AppState = {
 
 const StoreContext = createContext<StoreContextValue | null>(null);
 
+function normalizeItemDate<T extends { date?: string }>(item: T): T {
+  if (!item.date) return { ...item, date: undefined };
+  const date = normalizeDate(item.date);
+  if (!date) throw new Error('La fecha debe ser válida y tener el formato AAAA-MM-DD.');
+  return { ...item, date };
+}
+
 export function AppStoreProvider({ children }: { children: React.ReactNode }) {
   const [state, setState] = useState<AppState>(emptyState);
   const [ready, setReady] = useState(false);
@@ -56,7 +69,30 @@ export function AppStoreProvider({ children }: { children: React.ReactNode }) {
     (async () => {
       try {
         const raw = await AsyncStorage.getItem('@micasaaldia/data');
-        if (raw) setState({ ...emptyState, ...JSON.parse(raw).state });
+        if (raw) {
+          const restoredState: AppState = { ...emptyState, ...JSON.parse(raw).state };
+          let changed = false;
+          let invalidDates = 0;
+          for (const collection of Object.keys(emptyState) as CollectionName[]) {
+            restoredState[collection] = restoredState[collection].map((item) => {
+              if (!item.date) return item;
+              const date = normalizeDate(item.date);
+              if (!date) {
+                changed = true;
+                invalidDates += 1;
+                return { ...item, date: undefined };
+              }
+              if (date === item.date) return item;
+              changed = true;
+              return { ...item, date };
+            });
+          }
+          setState(restoredState);
+          if (changed) await AsyncStorage.setItem('@micasaaldia/data', JSON.stringify({ state: restoredState }));
+          if (invalidDates > 0) {
+            Alert.alert('Fechas antiguas no válidas', `${invalidDates} fecha(s) no se pudieron corregir con seguridad. Vuelve a introducirlas en los registros correspondientes.`);
+          }
+        }
         const saved = await AsyncStorage.getItem('@micasaaldia/preferences');
         if (saved) {
           const preferences = JSON.parse(saved);
@@ -81,11 +117,11 @@ export function AppStoreProvider({ children }: { children: React.ReactNode }) {
   };
 
   const add = async (collection: CollectionName, item: Omit<Item, 'id'>) => {
-    const next = { ...state, [collection]: [{ ...item, id: `${Date.now()}-${Math.random().toString(36).slice(2)}` }, ...state[collection]] };
+    const next = { ...state, [collection]: [{ ...normalizeItemDate(item), id: `${Date.now()}-${Math.random().toString(36).slice(2)}` }, ...state[collection]] };
     await persist(next);
   };
   const update = async (collection: CollectionName, id: string, patch: Partial<Item>) => {
-    const next = { ...state, [collection]: state[collection].map((item) => item.id === id ? { ...item, ...patch } : item) };
+    const next = { ...state, [collection]: state[collection].map((item) => item.id === id ? normalizeItemDate({ ...item, ...patch }) : item) };
     await persist(next);
   };
   const remove = async (collection: CollectionName, id: string) => {

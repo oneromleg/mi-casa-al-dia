@@ -34,6 +34,24 @@
     "emptyTitle": "این ماه هزینه‌ای ندارید",
     "emptyText": "برای مشاهدهٔ آمار، هزینه‌ای اضافه کنید."
   },
+  "facturas": {
+    "openFile": "باز کردن فایل",
+    "attachmentUnavailable": "باز کردن این فایل ممکن نیست. شاید دیگر در دسترس نباشد.",
+    "scanQr": "اسکن QR",
+    "uploadFile": "بارگذاری فایل",
+    "qrContent": "محتوای QR",
+    "openLink": "باز کردن پیوند",
+    "attachment": "پیوست",
+    "chooseFile": "نوع فایل را انتخاب کنید",
+    "pdf": "فایل PDF",
+    "photo": "عکس",
+    "cancel": "لغو",
+    "cameraPermissionTitle": "اجازه دسترسی به دوربین لازم است",
+    "cameraPermissionMessage": "برای اسکن کد QR، اجازه دسترسی به دوربین را بدهید.",
+    "cameraError": "باز کردن دوربین ممکن نبود.",
+    "fileError": "انتخاب فایل ممکن نبود.",
+    "linkError": "باز کردن پیوند ممکن نبود."
+  },
   "mas": {
     "title": "بیشتر",
     "subtitle": "همهٔ ابزارهای خانهٔ شما",

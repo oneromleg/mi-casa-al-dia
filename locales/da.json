@@ -34,6 +34,24 @@
     "emptyTitle": "Ingen udgifter denne måned",
     "emptyText": "Tilføj en udgift for at begynde at se din statistik."
   },
+  "facturas": {
+    "openFile": "Åbn fil",
+    "attachmentUnavailable": "Filen kan ikke åbnes. Den er muligvis ikke længere tilgængelig.",
+    "scanQr": "Scan QR",
+    "uploadFile": "Upload fil",
+    "qrContent": "QR-kodeindhold",
+    "openLink": "Åbn link",
+    "attachment": "Vedhæftning",
+    "chooseFile": "Vælg filtype",
+    "pdf": "PDF-fil",
+    "photo": "Foto",
+    "cancel": "Annuller",
+    "cameraPermissionTitle": "Kameratilladelse kræves",
+    "cameraPermissionMessage": "Giv adgang til kameraet for at scanne en QR-kode.",
+    "cameraError": "Kameraet kunne ikke åbnes.",
+    "fileError": "Filen kunne ikke vælges.",
+    "linkError": "Linket kunne ikke åbnes."
+  },
   "mas": {
     "title": "Mere",
     "subtitle": "Alle dine værktøjer til hjemmet",

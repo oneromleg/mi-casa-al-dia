@@ -34,6 +34,24 @@
     "emptyTitle": "এই মাসে কোনো খরচ নেই",
     "emptyText": "পরিসংখ্যান দেখতে একটি খরচ যোগ করুন।"
   },
+  "facturas": {
+    "openFile": "ফাইল খুলুন",
+    "attachmentUnavailable": "এই ফাইলটি খোলা যাচ্ছে না। এটি হয়তো আর উপলভ্য নেই।",
+    "scanQr": "QR স্ক্যান করুন",
+    "uploadFile": "ফাইল আপলোড করুন",
+    "qrContent": "QR কোডের বিষয়বস্তু",
+    "openLink": "লিঙ্ক খুলুন",
+    "attachment": "সংযুক্তি",
+    "chooseFile": "ফাইলের ধরন বেছে নিন",
+    "pdf": "PDF ফাইল",
+    "photo": "ছবি",
+    "cancel": "বাতিল",
+    "cameraPermissionTitle": "ক্যামেরার অনুমতি প্রয়োজন",
+    "cameraPermissionMessage": "QR কোড স্ক্যান করতে ক্যামেরা ব্যবহারের অনুমতি দিন।",
+    "cameraError": "ক্যামেরা খোলা যায়নি।",
+    "fileError": "ফাইল নির্বাচন করা যায়নি।",
+    "linkError": "লিঙ্ক খোলা যায়নি।"
+  },
   "mas": {
     "title": "আরও",
     "subtitle": "আপনার বাড়ির জন্য সব সরঞ্জাম",

@@ -34,6 +34,24 @@
     "emptyTitle": "Bu ay harcama yok",
     "emptyText": "İstatistiklerinizi görmeye başlamak için bir harcama ekleyin."
   },
+  "facturas": {
+    "openFile": "Dosyayı aç",
+    "attachmentUnavailable": "Bu dosya açılamıyor. Artık kullanılamıyor olabilir.",
+    "scanQr": "QR kodunu tara",
+    "uploadFile": "Dosya yükle",
+    "qrContent": "QR içeriği",
+    "openLink": "Bağlantıyı aç",
+    "attachment": "Ek",
+    "chooseFile": "Dosya türünü seçin",
+    "pdf": "PDF dosyası",
+    "photo": "Fotoğraf",
+    "cancel": "İptal",
+    "cameraPermissionTitle": "Kamera izni gerekli",
+    "cameraPermissionMessage": "QR kodunu taramak için kamera erişimine izin verin.",
+    "cameraError": "Kamera açılamadı.",
+    "fileError": "Dosya seçilemedi.",
+    "linkError": "Bağlantı açılamadı."
+  },
   "mas": {
     "title": "Diğer",
     "subtitle": "Eviniz için tüm araçlar",

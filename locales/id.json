@@ -34,6 +34,24 @@
     "emptyTitle": "Tidak ada pengeluaran bulan ini",
     "emptyText": "Tambahkan pengeluaran untuk mulai melihat statistik."
   },
+  "facturas": {
+    "openFile": "Buka file",
+    "attachmentUnavailable": "File ini tidak dapat dibuka. Mungkin file sudah tidak tersedia.",
+    "scanQr": "Pindai QR",
+    "uploadFile": "Unggah file",
+    "qrContent": "Konten QR",
+    "openLink": "Buka tautan",
+    "attachment": "Lampiran",
+    "chooseFile": "Pilih jenis file",
+    "pdf": "File PDF",
+    "photo": "Foto",
+    "cancel": "Batal",
+    "cameraPermissionTitle": "Izin kamera diperlukan",
+    "cameraPermissionMessage": "Izinkan akses kamera untuk memindai kode QR.",
+    "cameraError": "Kamera tidak dapat dibuka.",
+    "fileError": "File tidak dapat dipilih.",
+    "linkError": "Tautan tidak dapat dibuka."
+  },
   "mas": {
     "title": "Lainnya",
     "subtitle": "Semua alat untuk rumah Anda",

@@ -34,6 +34,24 @@
     "emptyTitle": "Ebben a hónapban nincsenek kiadások",
     "emptyText": "Adjon hozzá egy kiadást a statisztikák megtekintéséhez."
   },
+  "facturas": {
+    "openFile": "Fájl megnyitása",
+    "attachmentUnavailable": "A fájl nem nyitható meg. Lehet, hogy már nem érhető el.",
+    "scanQr": "QR-kód beolvasása",
+    "uploadFile": "Fájl feltöltése",
+    "qrContent": "A QR-kód tartalma",
+    "openLink": "Hivatkozás megnyitása",
+    "attachment": "Melléklet",
+    "chooseFile": "Válasszon fájltípust",
+    "pdf": "PDF-fájl",
+    "photo": "Fénykép",
+    "cancel": "Mégse",
+    "cameraPermissionTitle": "Kamerahozzáférés szükséges",
+    "cameraPermissionMessage": "Engedélyezze a kamera használatát a QR-kód beolvasásához.",
+    "cameraError": "A kamera nem nyitható meg.",
+    "fileError": "A fájl nem választható ki.",
+    "linkError": "A hivatkozás nem nyitható meg."
+  },
   "mas": {
     "title": "Több",
     "subtitle": "Az összes otthoni eszköze",

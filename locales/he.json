@@ -34,6 +34,24 @@
     "emptyTitle": "אין הוצאות החודש",
     "emptyText": "הוסיפו הוצאה כדי להתחיל לראות את הנתונים הסטטיסטיים."
   },
+  "facturas": {
+    "openFile": "פתיחת קובץ",
+    "attachmentUnavailable": "לא ניתן לפתוח את הקובץ. ייתכן שהוא כבר לא זמין.",
+    "scanQr": "סריקת QR",
+    "uploadFile": "העלאת קובץ",
+    "qrContent": "תוכן קוד QR",
+    "openLink": "פתיחת קישור",
+    "attachment": "קובץ מצורף",
+    "chooseFile": "בחירת סוג קובץ",
+    "pdf": "קובץ PDF",
+    "photo": "תמונה",
+    "cancel": "ביטול",
+    "cameraPermissionTitle": "נדרשת הרשאה למצלמה",
+    "cameraPermissionMessage": "יש לאפשר גישה למצלמה כדי לסרוק קוד QR.",
+    "cameraError": "לא ניתן לפתוח את המצלמה.",
+    "fileError": "לא ניתן לבחור את הקובץ.",
+    "linkError": "לא ניתן לפתוח את הקישור."
+  },
   "mas": {
     "title": "עוד",
     "subtitle": "כל הכלים לבית שלכם",

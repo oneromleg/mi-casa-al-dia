@@ -34,6 +34,24 @@
     "emptyTitle": "Keine Ausgaben in diesem Monat",
     "emptyText": "Füge eine Ausgabe hinzu, um deine Statistiken zu sehen."
   },
+  "facturas": {
+    "openFile": "Datei öffnen",
+    "attachmentUnavailable": "Diese Datei kann nicht geöffnet werden. Möglicherweise ist sie nicht mehr verfügbar.",
+    "scanQr": "QR-Code scannen",
+    "uploadFile": "Datei hochladen",
+    "qrContent": "Inhalt des QR-Codes",
+    "openLink": "Link öffnen",
+    "attachment": "Anhang",
+    "chooseFile": "Dateityp auswählen",
+    "pdf": "PDF-Datei",
+    "photo": "Foto",
+    "cancel": "Abbrechen",
+    "cameraPermissionTitle": "Kamerazugriff erforderlich",
+    "cameraPermissionMessage": "Erlaube den Kamerazugriff, um einen QR-Code zu scannen.",
+    "cameraError": "Die Kamera konnte nicht geöffnet werden.",
+    "fileError": "Die Datei konnte nicht ausgewählt werden.",
+    "linkError": "Der Link konnte nicht geöffnet werden."
+  },
   "mas": {
     "title": "Mehr",
     "subtitle": "Alle Haushaltswerkzeuge",

@@ -34,6 +34,24 @@
     "emptyTitle": "Inga utgifter den här månaden",
     "emptyText": "Lägg till en utgift för att börja se din statistik."
   },
+  "facturas": {
+    "openFile": "Öppna fil",
+    "attachmentUnavailable": "Det går inte att öppna filen. Den kanske inte längre är tillgänglig.",
+    "scanQr": "Skanna QR",
+    "uploadFile": "Ladda upp fil",
+    "qrContent": "QR-innehåll",
+    "openLink": "Öppna länk",
+    "attachment": "Bilaga",
+    "chooseFile": "Välj filtyp",
+    "pdf": "PDF-fil",
+    "photo": "Foto",
+    "cancel": "Avbryt",
+    "cameraPermissionTitle": "Kamerabehörighet krävs",
+    "cameraPermissionMessage": "Tillåt kameraåtkomst för att skanna en QR-kod.",
+    "cameraError": "Det gick inte att öppna kameran.",
+    "fileError": "Det gick inte att välja filen.",
+    "linkError": "Det gick inte att öppna länken."
+  },
   "mas": {
     "title": "Mer",
     "subtitle": "Alla dina verktyg för hemmet",

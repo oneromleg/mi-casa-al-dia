@@ -34,6 +34,24 @@
     "emptyTitle": "Sin gastos este mes",
     "emptyText": "Añade un gasto para comenzar a ver tus estadísticas."
   },
+  "facturas": {
+    "openFile": "Abrir archivo",
+    "attachmentUnavailable": "No se puede abrir este archivo. Puede que ya no esté disponible.",
+    "scanQr": "Escanear QR",
+    "uploadFile": "Subir archivo",
+    "qrContent": "Contenido del QR",
+    "openLink": "Abrir enlace",
+    "attachment": "Archivo adjunto",
+    "chooseFile": "Elige el tipo de archivo",
+    "pdf": "Archivo PDF",
+    "photo": "Foto",
+    "cancel": "Cancelar",
+    "cameraPermissionTitle": "Se necesita permiso de cámara",
+    "cameraPermissionMessage": "Permite el acceso a la cámara para escanear un código QR.",
+    "cameraError": "No se pudo abrir la cámara.",
+    "fileError": "No se pudo seleccionar el archivo.",
+    "linkError": "No se pudo abrir el enlace."
+  },
   "mas": {
     "title": "Más",
     "subtitle": "Todas las herramientas del hogar",

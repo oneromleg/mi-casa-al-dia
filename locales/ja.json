@@ -34,6 +34,24 @@
     "emptyTitle": "今月の支出はありません",
     "emptyText": "支出を追加すると統計を確認できます。"
   },
+  "facturas": {
+    "openFile": "ファイルを開く",
+    "attachmentUnavailable": "このファイルを開けません。すでに利用できない可能性があります。",
+    "scanQr": "QRをスキャン",
+    "uploadFile": "ファイルをアップロード",
+    "qrContent": "QRコードの内容",
+    "openLink": "リンクを開く",
+    "attachment": "添付ファイル",
+    "chooseFile": "ファイル形式を選択",
+    "pdf": "PDFファイル",
+    "photo": "写真",
+    "cancel": "キャンセル",
+    "cameraPermissionTitle": "カメラの許可が必要です",
+    "cameraPermissionMessage": "QRコードをスキャンするにはカメラへのアクセスを許可してください。",
+    "cameraError": "カメラを開けませんでした。",
+    "fileError": "ファイルを選択できませんでした。",
+    "linkError": "リンクを開けませんでした。"
+  },
   "mas": {
     "title": "その他",
     "subtitle": "住まいのすべてのツール",

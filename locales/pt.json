@@ -34,6 +34,24 @@
     "emptyTitle": "Sem despesas este mês",
     "emptyText": "Adicione uma despesa para começar a ver as suas estatísticas."
   },
+  "facturas": {
+    "openFile": "Abrir ficheiro",
+    "attachmentUnavailable": "Não é possível abrir este ficheiro. Talvez já não esteja disponível.",
+    "scanQr": "Ler QR",
+    "uploadFile": "Carregar ficheiro",
+    "qrContent": "Conteúdo do QR",
+    "openLink": "Abrir ligação",
+    "attachment": "Anexo",
+    "chooseFile": "Escolha o tipo de ficheiro",
+    "pdf": "Ficheiro PDF",
+    "photo": "Fotografia",
+    "cancel": "Cancelar",
+    "cameraPermissionTitle": "É necessária permissão para a câmara",
+    "cameraPermissionMessage": "Permita o acesso à câmara para ler um código QR.",
+    "cameraError": "Não foi possível abrir a câmara.",
+    "fileError": "Não foi possível selecionar o ficheiro.",
+    "linkError": "Não foi possível abrir a ligação."
+  },
   "mas": {
     "title": "Mais",
     "subtitle": "Todas as ferramentas da casa",

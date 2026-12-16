@@ -34,6 +34,24 @@
     "emptyTitle": "Nessuna spesa questo mese",
     "emptyText": "Aggiungi una spesa per iniziare a vedere le statistiche."
   },
+  "facturas": {
+    "openFile": "Apri file",
+    "attachmentUnavailable": "Impossibile aprire questo file. Potrebbe non essere più disponibile.",
+    "scanQr": "Scansiona QR",
+    "uploadFile": "Carica file",
+    "qrContent": "Contenuto del QR",
+    "openLink": "Apri link",
+    "attachment": "Allegato",
+    "chooseFile": "Scegli il tipo di file",
+    "pdf": "File PDF",
+    "photo": "Foto",
+    "cancel": "Annulla",
+    "cameraPermissionTitle": "È necessario autorizzare la fotocamera",
+    "cameraPermissionMessage": "Consenti l’accesso alla fotocamera per scansionare un codice QR.",
+    "cameraError": "Impossibile aprire la fotocamera.",
+    "fileError": "Impossibile selezionare il file.",
+    "linkError": "Impossibile aprire il link."
+  },
   "mas": {
     "title": "Altro",
     "subtitle": "Tutti gli strumenti per la casa",

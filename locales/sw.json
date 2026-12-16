@@ -34,6 +34,24 @@
     "emptyTitle": "Hakuna gharama mwezi huu",
     "emptyText": "Ongeza gharama ili uanze kuona takwimu zako."
   },
+  "facturas": {
+    "openFile": "Fungua faili",
+    "attachmentUnavailable": "Faili hii haiwezi kufunguliwa. Huenda haipatikani tena.",
+    "scanQr": "Changanua QR",
+    "uploadFile": "Pakia faili",
+    "qrContent": "Maudhui ya QR",
+    "openLink": "Fungua kiungo",
+    "attachment": "Kiambatisho",
+    "chooseFile": "Chagua aina ya faili",
+    "pdf": "Faili ya PDF",
+    "photo": "Picha",
+    "cancel": "Ghairi",
+    "cameraPermissionTitle": "Ruhusa ya kamera inahitajika",
+    "cameraPermissionMessage": "Ruhusu kamera itumike kuchanganua msimbo wa QR.",
+    "cameraError": "Kamera haikuweza kufunguliwa.",
+    "fileError": "Faili haikuweza kuchaguliwa.",
+    "linkError": "Kiungo hakikuweza kufunguliwa."
+  },
   "mas": {
     "title": "Zaidi",
     "subtitle": "Zana zote za nyumba yako",

@@ -34,6 +34,24 @@
     "emptyTitle": "เดือนนี้ไม่มีค่าใช้จ่าย",
     "emptyText": "เพิ่มค่าใช้จ่ายเพื่อเริ่มดูสถิติ"
   },
+  "facturas": {
+    "openFile": "เปิดไฟล์",
+    "attachmentUnavailable": "ไม่สามารถเปิดไฟล์นี้ได้ ไฟล์อาจไม่พร้อมใช้งานแล้ว",
+    "scanQr": "สแกน QR",
+    "uploadFile": "อัปโหลดไฟล์",
+    "qrContent": "เนื้อหา QR",
+    "openLink": "เปิดลิงก์",
+    "attachment": "ไฟล์แนบ",
+    "chooseFile": "เลือกประเภทไฟล์",
+    "pdf": "ไฟล์ PDF",
+    "photo": "รูปภาพ",
+    "cancel": "ยกเลิก",
+    "cameraPermissionTitle": "ต้องได้รับอนุญาตให้ใช้กล้อง",
+    "cameraPermissionMessage": "อนุญาตให้ใช้กล้องเพื่อสแกนรหัส QR",
+    "cameraError": "ไม่สามารถเปิดกล้องได้",
+    "fileError": "ไม่สามารถเลือกไฟล์ได้",
+    "linkError": "ไม่สามารถเปิดลิงก์ได้"
+  },
   "mas": {
     "title": "เพิ่มเติม",
     "subtitle": "เครื่องมือทั้งหมดสำหรับบ้านของคุณ",

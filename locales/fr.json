@@ -34,6 +34,24 @@
     "emptyTitle": "Aucune dépense ce mois-ci",
     "emptyText": "Ajoutez une dépense pour commencer à consulter vos statistiques."
   },
+  "facturas": {
+    "openFile": "Ouvrir le fichier",
+    "attachmentUnavailable": "Impossible d’ouvrir ce fichier. Il n’est peut-être plus disponible.",
+    "scanQr": "Scanner le QR code",
+    "uploadFile": "Importer un fichier",
+    "qrContent": "Contenu du QR code",
+    "openLink": "Ouvrir le lien",
+    "attachment": "Pièce jointe",
+    "chooseFile": "Choisissez le type de fichier",
+    "pdf": "Fichier PDF",
+    "photo": "Photo",
+    "cancel": "Annuler",
+    "cameraPermissionTitle": "Autorisation de la caméra requise",
+    "cameraPermissionMessage": "Autorisez l’accès à la caméra pour scanner un QR code.",
+    "cameraError": "Impossible d’ouvrir la caméra.",
+    "fileError": "Impossible de sélectionner le fichier.",
+    "linkError": "Impossible d’ouvrir le lien."
+  },
   "mas": {
     "title": "Plus",
     "subtitle": "Tous les outils du foyer",

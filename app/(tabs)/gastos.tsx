@@ -12,13 +12,8 @@ export default function ExpensesScreen() {
   const locale = i18n.resolvedLanguage ?? i18n.language;
   const month = new Date().toISOString().slice(0, 7);
   const expenses = state.expenses.filter((item) => item.date?.startsWith(month));
-  const total = expenses.reduce((sum, item) => sum + (item.amount || 0), 0);
   return (
     <Screen title={t('gastos.title')} subtitle={t('gastos.subtitle')}>
-      <Card>
-        <Text style={{ color: colors.muted }}>{t('gastos.spentThisMonth')}</Text>
-        <Text style={{ color: colors.primary, fontSize: 30, fontWeight: '900' }}>{total.toLocaleString(locale, { style: 'currency', currency: 'EUR' })}</Text>
-      </Card>
       <TouchableOpacity onPress={() => router.push('/expenses')} style={{ backgroundColor: colors.primary, borderRadius: 14, padding: 14, alignItems: 'center' }}>
         <Text style={{ color: '#fff', fontWeight: '800' }}>{t('gastos.registerMovement')}</Text>
       </TouchableOpacity>

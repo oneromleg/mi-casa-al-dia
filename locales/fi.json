@@ -34,6 +34,24 @@
     "emptyTitle": "Ei menoja tässä kuussa",
     "emptyText": "Lisää meno, niin näet tilastosi."
   },
+  "facturas": {
+    "openFile": "Avaa tiedosto",
+    "attachmentUnavailable": "Tätä tiedostoa ei voi avata. Se ei ehkä ole enää saatavilla.",
+    "scanQr": "Skannaa QR-koodi",
+    "uploadFile": "Lataa tiedosto",
+    "qrContent": "QR-koodin sisältö",
+    "openLink": "Avaa linkki",
+    "attachment": "Liite",
+    "chooseFile": "Valitse tiedostotyyppi",
+    "pdf": "PDF-tiedosto",
+    "photo": "Valokuva",
+    "cancel": "Peruuta",
+    "cameraPermissionTitle": "Kameran käyttöoikeus vaaditaan",
+    "cameraPermissionMessage": "Salli kameran käyttö QR-koodin skannaamiseksi.",
+    "cameraError": "Kameraa ei voitu avata.",
+    "fileError": "Tiedostoa ei voitu valita.",
+    "linkError": "Linkkiä ei voitu avata."
+  },
   "mas": {
     "title": "Lisää",
     "subtitle": "Kaikki kotisi työkalut",

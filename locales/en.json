@@ -34,6 +34,24 @@
     "emptyTitle": "No expenses this month",
     "emptyText": "Add an expense to start seeing your statistics."
   },
+  "facturas": {
+    "openFile": "Open file",
+    "attachmentUnavailable": "This file can't be opened. It may no longer be available.",
+    "scanQr": "Scan QR",
+    "uploadFile": "Upload file",
+    "qrContent": "QR content",
+    "openLink": "Open link",
+    "attachment": "Attachment",
+    "chooseFile": "Choose file type",
+    "pdf": "PDF file",
+    "photo": "Photo",
+    "cancel": "Cancel",
+    "cameraPermissionTitle": "Camera permission required",
+    "cameraPermissionMessage": "Allow camera access to scan a QR code.",
+    "cameraError": "Could not open the camera.",
+    "fileError": "Could not select the file.",
+    "linkError": "Could not open the link."
+  },
   "mas": {
     "title": "More",
     "subtitle": "All your home tools",

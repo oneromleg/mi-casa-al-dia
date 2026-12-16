@@ -34,6 +34,24 @@
     "emptyTitle": "Tháng này chưa có khoản chi",
     "emptyText": "Thêm khoản chi để bắt đầu xem thống kê."
   },
+  "facturas": {
+    "openFile": "Mở tệp",
+    "attachmentUnavailable": "Không thể mở tệp này. Có thể tệp không còn khả dụng.",
+    "scanQr": "Quét QR",
+    "uploadFile": "Tải tệp lên",
+    "qrContent": "Nội dung QR",
+    "openLink": "Mở liên kết",
+    "attachment": "Tệp đính kèm",
+    "chooseFile": "Chọn loại tệp",
+    "pdf": "Tệp PDF",
+    "photo": "Ảnh",
+    "cancel": "Hủy",
+    "cameraPermissionTitle": "Cần quyền truy cập máy ảnh",
+    "cameraPermissionMessage": "Cho phép truy cập máy ảnh để quét mã QR.",
+    "cameraError": "Không thể mở máy ảnh.",
+    "fileError": "Không thể chọn tệp.",
+    "linkError": "Không thể mở liên kết."
+  },
   "mas": {
     "title": "Thêm",
     "subtitle": "Tất cả công cụ cho ngôi nhà",

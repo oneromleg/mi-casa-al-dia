@@ -34,6 +34,24 @@
     "emptyTitle": "Tiada perbelanjaan bulan ini",
     "emptyText": "Tambah perbelanjaan untuk mula melihat statistik anda."
   },
+  "facturas": {
+    "openFile": "Buka fail",
+    "attachmentUnavailable": "Fail ini tidak dapat dibuka. Fail ini mungkin sudah tidak tersedia.",
+    "scanQr": "Imbas QR",
+    "uploadFile": "Muat naik fail",
+    "qrContent": "Kandungan QR",
+    "openLink": "Buka pautan",
+    "attachment": "Lampiran",
+    "chooseFile": "Pilih jenis fail",
+    "pdf": "Fail PDF",
+    "photo": "Foto",
+    "cancel": "Batal",
+    "cameraPermissionTitle": "Kebenaran kamera diperlukan",
+    "cameraPermissionMessage": "Benarkan akses kamera untuk mengimbas kod QR.",
+    "cameraError": "Kamera tidak dapat dibuka.",
+    "fileError": "Fail tidak dapat dipilih.",
+    "linkError": "Pautan tidak dapat dibuka."
+  },
   "mas": {
     "title": "Lagi",
     "subtitle": "Semua alatan untuk rumah anda",

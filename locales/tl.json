@@ -34,6 +34,24 @@
     "emptyTitle": "Walang gastos ngayong buwan",
     "emptyText": "Magdagdag ng gastos para makita ang iyong mga istatistika."
   },
+  "facturas": {
+    "openFile": "Buksan ang file",
+    "attachmentUnavailable": "Hindi mabuksan ang file na ito. Maaaring hindi na ito available.",
+    "scanQr": "I-scan ang QR",
+    "uploadFile": "Mag-upload ng file",
+    "qrContent": "Nilalaman ng QR",
+    "openLink": "Buksan ang link",
+    "attachment": "Kalakip",
+    "chooseFile": "Pumili ng uri ng file",
+    "pdf": "PDF file",
+    "photo": "Larawan",
+    "cancel": "Kanselahin",
+    "cameraPermissionTitle": "Kailangan ng pahintulot sa camera",
+    "cameraPermissionMessage": "Payagan ang paggamit ng camera para i-scan ang QR code.",
+    "cameraError": "Hindi mabuksan ang camera.",
+    "fileError": "Hindi mapili ang file.",
+    "linkError": "Hindi mabuksan ang link."
+  },
   "mas": {
     "title": "Iba pa",
     "subtitle": "Lahat ng kagamitan para sa bahay mo",

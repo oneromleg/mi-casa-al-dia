@@ -34,6 +34,24 @@
     "emptyTitle": "لا توجد مصروفات هذا الشهر",
     "emptyText": "أضف مصروفًا لبدء عرض الإحصاءات."
   },
+  "facturas": {
+    "openFile": "فتح الملف",
+    "attachmentUnavailable": "تعذر فتح هذا الملف. ربما لم يعد متاحًا.",
+    "scanQr": "مسح رمز QR",
+    "uploadFile": "رفع ملف",
+    "qrContent": "محتوى رمز QR",
+    "openLink": "فتح الرابط",
+    "attachment": "مرفق",
+    "chooseFile": "اختر نوع الملف",
+    "pdf": "ملف PDF",
+    "photo": "صورة",
+    "cancel": "إلغاء",
+    "cameraPermissionTitle": "إذن الكاميرا مطلوب",
+    "cameraPermissionMessage": "اسمح باستخدام الكاميرا لمسح رمز QR.",
+    "cameraError": "تعذر فتح الكاميرا.",
+    "fileError": "تعذر اختيار الملف.",
+    "linkError": "تعذر فتح الرابط."
+  },
   "mas": {
     "title": "المزيد",
     "subtitle": "جميع أدوات المنزل",

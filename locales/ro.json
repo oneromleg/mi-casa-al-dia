@@ -34,6 +34,24 @@
     "emptyTitle": "Nicio cheltuială luna aceasta",
     "emptyText": "Adaugă o cheltuială pentru a începe să vezi statisticile."
   },
+  "facturas": {
+    "openFile": "Deschide fișierul",
+    "attachmentUnavailable": "Acest fișier nu poate fi deschis. Este posibil să nu mai fie disponibil.",
+    "scanQr": "Scanează QR",
+    "uploadFile": "Încarcă fișier",
+    "qrContent": "Conținut QR",
+    "openLink": "Deschide linkul",
+    "attachment": "Atașament",
+    "chooseFile": "Alege tipul fișierului",
+    "pdf": "Fișier PDF",
+    "photo": "Fotografie",
+    "cancel": "Anulează",
+    "cameraPermissionTitle": "Este necesar accesul la cameră",
+    "cameraPermissionMessage": "Permite accesul la cameră pentru a scana un cod QR.",
+    "cameraError": "Camera nu a putut fi deschisă.",
+    "fileError": "Fișierul nu a putut fi selectat.",
+    "linkError": "Linkul nu a putut fi deschis."
+  },
   "mas": {
     "title": "Mai multe",
     "subtitle": "Toate instrumentele pentru locuința ta",

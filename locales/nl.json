@@ -34,6 +34,24 @@
     "emptyTitle": "Geen uitgaven deze maand",
     "emptyText": "Voeg een uitgave toe om je statistieken te zien."
   },
+  "facturas": {
+    "openFile": "Bestand openen",
+    "attachmentUnavailable": "Dit bestand kan niet worden geopend. Het is mogelijk niet meer beschikbaar.",
+    "scanQr": "QR-code scannen",
+    "uploadFile": "Bestand uploaden",
+    "qrContent": "QR-code-inhoud",
+    "openLink": "Link openen",
+    "attachment": "Bijlage",
+    "chooseFile": "Kies een bestandstype",
+    "pdf": "PDF-bestand",
+    "photo": "Foto",
+    "cancel": "Annuleren",
+    "cameraPermissionTitle": "Cameratoestemming vereist",
+    "cameraPermissionMessage": "Geef toegang tot de camera om een QR-code te scannen.",
+    "cameraError": "De camera kon niet worden geopend.",
+    "fileError": "Het bestand kon niet worden geselecteerd.",
+    "linkError": "De link kon niet worden geopend."
+  },
   "mas": {
     "title": "Meer",
     "subtitle": "Al je hulpmiddelen voor het huis",

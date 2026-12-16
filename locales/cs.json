@@ -34,6 +34,24 @@
     "emptyTitle": "Tento měsíc nemáte žádné výdaje",
     "emptyText": "Přidejte výdaj a začněte sledovat statistiky."
   },
+  "facturas": {
+    "openFile": "Otevřít soubor",
+    "attachmentUnavailable": "Tento soubor nelze otevřít. Možná už není k dispozici.",
+    "scanQr": "Naskenovat QR",
+    "uploadFile": "Nahrát soubor",
+    "qrContent": "Obsah QR kódu",
+    "openLink": "Otevřít odkaz",
+    "attachment": "Příloha",
+    "chooseFile": "Vyberte typ souboru",
+    "pdf": "Soubor PDF",
+    "photo": "Fotografie",
+    "cancel": "Zrušit",
+    "cameraPermissionTitle": "Je vyžadováno oprávnění ke kameře",
+    "cameraPermissionMessage": "Povolte přístup ke kameře pro naskenování QR kódu.",
+    "cameraError": "Kameru se nepodařilo otevřít.",
+    "fileError": "Soubor se nepodařilo vybrat.",
+    "linkError": "Odkaz se nepodařilo otevřít."
+  },
   "mas": {
     "title": "Více",
     "subtitle": "Všechny nástroje pro váš domov",

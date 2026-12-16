@@ -12,8 +12,8 @@ export default function HomeScreen() {
   const colors = useTheme();
   const pending = [...state.tasks.filter((x) => x.status !== 'Completada'), ...state.invoices.filter((x) => x.status !== 'Pagada')];
   pending.sort((a, b) => (a.priority === 'Alta' ? -1 : 1));
-  const monthExpenses = state.expenses.filter((item) => item.date?.startsWith(new Date().toISOString().slice(0, 7)));
-  const total = monthExpenses.reduce((sum, item) => sum + (item.amount || 0), 0);
+  const total = [...state.expenses, ...state.invoices, ...state.repairs]
+    .reduce((sum, item) => sum + (item.amount || 0), 0);
   const actions = [
     ['home.actions.invoice', 'receipt-outline', '/invoices'],
     ['home.actions.document', 'document-text-outline', '/documents'],
