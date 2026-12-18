@@ -253,30 +253,20 @@ export default function CollectionScreen() {
           mimeType: asset.mimeType || undefined,
         });
             } else {
-        const result = await DocumentPicker.getDocumentAsync({
-          type: ['application/pdf'],
-          copyToCacheDirectory: false,
-        });
-        if (result.canceled) return;
-        const asset = result.assets[0];
-        const fileName = asset.name || 'document.pdf';
+              const result = await DocumentPicker.getDocumentAsync({
+                type: ['application/pdf'],
+                copyToCacheDirectory: false,
+              });
+              if (result.canceled) return;
+              const asset = result.assets[0];
+              const assetName = asset.name || 'document.pdf';
         
-        const base64 = await FileSystem.readAsStringAsync(asset.uri, { encoding: 'base64' });
-        const dest = `${FileSystem.documentDirectory}attachments/${Date.now()}_${fileName}`;
-        
-        const dirInfo = await FileSystem.getInfoAsync(`${FileSystem.documentDirectory}attachments/`);
-        if (!dirInfo.exists) {
-          await FileSystem.makeDirectoryAsync(`${FileSystem.documentDirectory}attachments/`, { intermediates: true });
-        }
-        
-        await FileSystem.writeAsStringAsync(dest, base64, { encoding: 'base64' });
-        
-        setAttachment({
-          uri: dest,
-          name: fileName,
-          mimeType: 'application/pdf',
-        });
-      }
+              setAttachment({
+                uri: asset.uri,
+                name: assetName,
+                mimeType: 'application/pdf',
+              });
+            }
     } catch {
       Alert.alert(t('facturas.fileError'));
     }
@@ -323,20 +313,24 @@ export default function CollectionScreen() {
       Alert.alert(t('facturas.linkError'));
     }
   };
-          const openAttachment = async (uri?: string, mimeType?: string) => {
+            const openAttachment = async (uri?: string, mimeType?: string) => {
     if (!uri) {
       Alert.alert(t('facturas.attachment'), t('facturas.attachmentUnavailable'));
       return;
     }
     try {
       if (/^(file|content):\/\//i.test(uri)) {
-        const info = await FileSystem.getInfoAsync(uri);
-        if (!info.exists) {
-          Alert.alert(t('facturas.attachment'), t('facturas.attachmentUnavailable'));
-          return;
+        if (uri.startsWith('file://')) {
+          const info = await FileSystem.getInfoAsync(uri);
+          if (!info.exists) {
+            Alert.alert(t('facturas.attachment'), t('facturas.attachmentUnavailable'));
+            return;
+          }
         }
         if (Platform.OS === 'android') {
-          const contentUri = await FileSystem.getContentUriAsync(uri);
+          const dataUri = uri.startsWith('file://')
+            ? await FileSystem.getContentUriAsync(uri)
+            : uri;
           const type =
             mimeType ||
             (uri.toLowerCase().endsWith('.pdf')
@@ -345,7 +339,7 @@ export default function CollectionScreen() {
                 ? 'image/png'
                 : 'image/jpeg');
           await IntentLauncher.startActivityAsync('android.intent.action.VIEW', {
-            data: contentUri,
+            data: dataUri,
             flags: 1,
             type,
           });
