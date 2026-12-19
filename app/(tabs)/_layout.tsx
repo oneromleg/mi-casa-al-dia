@@ -31,6 +31,7 @@ export default function TabsLayout() {
       <Tabs.Screen name="hogar" options={{ title: t('tabs.miHogar'), tabBarIcon: ({ size, focused }) => <Ionicons name="business-outline" size={size} color={focused ? colors.primary : colors.muted} /> }} />
       <Tabs.Screen name="calendario" options={{ title: t('tabs.calendario'), tabBarIcon: ({ size, focused }) => <Ionicons name="calendar-outline" size={size} color={focused ? colors.primary : colors.muted} /> }} />
       <Tabs.Screen name="gastos" options={{ title: t('tabs.gastos'), tabBarIcon: ({ size, focused }) => <Ionicons name="wallet-outline" size={size} color={focused ? colors.primary : colors.muted} /> }} />
+      <Tabs.Screen name="statistics" options={{ title: t('tabs.estadisticas'), tabBarIcon: ({ size, focused }) => <Ionicons name="bar-chart-outline" size={size} color={focused ? colors.primary : colors.muted} /> }} />
       <Tabs.Screen name="assistant" options={{ title: t('tabs.asistente'), tabBarHideOnKeyboard: true, tabBarIcon: ({ size, focused }) => <Ionicons name="chatbubbles-outline" size={size} color={focused ? colors.primary : colors.muted} /> }} />
       <Tabs.Screen name="mas" options={{ title: t('tabs.mas'), tabBarIcon: ({ size, focused }) => <Ionicons name="ellipsis-horizontal-outline" size={size} color={focused ? colors.primary : colors.muted} /> }} />
     </Tabs>
