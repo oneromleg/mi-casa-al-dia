@@ -23,3 +23,34 @@ export function correctDateInput(value: string): string {
   if (!match || !match[1].startsWith('20') || match[1][2] !== '0') return value;
   return `${match[1].slice(0, 2)}${match[1].slice(3)}-${match[2]}-${match[3]}`;
 }
+
+export function toInternalDate(value: string): string | null {
+  const trimmed = value.trim();
+  // 1. DD-MM-AAAA or DD/MM/AAAA
+  const dmyMatch = /^(\d{1,2})[-/](\d{1,2})[-/](\d{4})$/.exec(trimmed);
+  if (dmyMatch) {
+    const day = dmyMatch[1].padStart(2, '0');
+    const month = dmyMatch[2].padStart(2, '0');
+    const year = dmyMatch[3];
+    const normalized = normalizeDate(`${year}-${month}-${day}`);
+    return normalized;
+  }
+
+  // 2. YYYY-MM-DD (with flexible regex)
+  const ymdMatch = /^(\d{4,})[-/](\d{1,2})[-/](\d{1,2})$/.exec(trimmed);
+  if (ymdMatch) {
+    const year = ymdMatch[1];
+    const month = ymdMatch[2].padStart(2, '0');
+    const day = ymdMatch[3].padStart(2, '0');
+    return normalizeDate(`${year}-${month}-${day}`);
+  }
+
+  return null;
+}
+
+export function toDisplayDate(value: string): string {
+  const trimmed = value.trim();
+  const match = /^(\d{4})-(\d{2})-(\d{2})$/.exec(trimmed);
+  if (!match) return trimmed;
+  return `${match[3]}-${match[2]}-${match[1]}`;
+}

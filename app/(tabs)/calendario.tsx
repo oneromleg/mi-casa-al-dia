@@ -2,8 +2,9 @@ import { router } from 'expo-router';
 import React from 'react';
 import { useTranslation } from 'react-i18next';
 import { Text, TouchableOpacity } from 'react-native';
-import { Card, EmptyState, Screen, useTheme } from '../../src/components/UI';
+import { toDisplayDate } from '../../src/utils/date';
 import { useAppStore } from '../../src/store/AppStore';
+import { Card, EmptyState, Screen, useTheme } from '../../src/components/UI';
 
 export default function CalendarScreen() {
   const { t } = useTranslation();

@@ -16,7 +16,7 @@ import { useTranslation } from 'react-i18next';
 import { pedirPermisosNotificaciones, programarNotificacion } from '../src/notificaciones';
 import { Card, EmptyState, Field, PrimaryButton, confirmDelete, Screen, useTheme } from '../src/components/UI';
 import { CollectionName, Item, useAppStore } from '../src/store/AppStore';
-import { correctDateInput, normalizeDate } from '../src/utils/date';
+import { toDisplayDate, toInternalDate } from '../src/utils/date';
 
 const names: Record<string, { title: string; collection: CollectionName; categories: string[]; amount?: boolean }> = {
   homes: { title: 'Viviendas', collection: 'homes', categories: ['Casa', 'Piso', 'Local'] },
@@ -96,7 +96,7 @@ export default function CollectionScreen() {
   const [title, setTitle] = useState('');
   const [category, setCategory] = useState(config.categories[0]);
   const [description, setDescription] = useState('');
-  const [date, setDate] = useState('');
+  const [dateInput, setDateInput] = useState('');
   const [amount, setAmount] = useState('');
   const [status, setStatus] = useState(config.collection === 'tasks' ? 'Pendiente' : 'Pagada');
   const [priority, setPriority] = useState('Media');
@@ -110,13 +110,13 @@ export default function CollectionScreen() {
   } | null>(null);
 
   const reset = () => {
-    setTitle(''); setCategory(config.categories[0]); setDescription(''); setDate('');
+    setTitle(''); setCategory(config.categories[0]); setDescription(''); setDateInput('');
     setAmount(''); setStatus(config.collection === 'tasks' ? 'Pendiente' : 'Pagada'); setPriority('Media'); setEditing(null); setShowForm(false);
     setQrContent(''); setAttachment(null);
   };
   const openEdit = (item: Item) => {
     setEditing(item); setTitle(item.title); setCategory(item.category || config.categories[0]);
-    setDescription(item.description || ''); setDate(item.date || ''); setAmount(item.amount?.toString() || '');
+    setDescription(item.description || ''); setDateInput(item.date ? toDisplayDate(item.date) : ''); setAmount(item.amount?.toString() || '');
     setStatus(item.status || 'Pendiente'); setPriority(item.priority || 'Media'); setShowForm(true);
     setQrContent(item.qrContent || '');
     setAttachment(item.attachmentUri ? {
@@ -131,10 +131,10 @@ export default function CollectionScreen() {
       Alert.alert('Dato necesario', 'Introduce un nombre.');
       return;
     }
-    const enteredDate = date.trim();
-    const normalizedDate = enteredDate ? normalizeDate(enteredDate) ?? undefined : undefined;
+    const enteredDate = dateInput.trim();
+    const normalizedDate = enteredDate ? toInternalDate(enteredDate) ?? undefined : undefined;
     if (enteredDate && !normalizedDate) {
-      Alert.alert('Fecha inválida', 'Introduce una fecha real en formato AAAA-MM-DD, con un año de 4 dígitos.');
+      Alert.alert('Fecha inválida', 'Introduce una fecha válida.');
       return;
     }
     const eventDate = config.collection === 'events' && normalizedDate ? parseDateOnly(normalizedDate) : undefined;
@@ -145,13 +145,13 @@ export default function CollectionScreen() {
     }
     const expenseDate = shouldRemindForExpense && normalizedDate ? parseDateOnly(normalizedDate) : undefined;
     if (shouldRemindForExpense && enteredDate && !expenseDate) {
-      Alert.alert('Fecha inválida', 'Introduce una fecha válida en formato AAAA-MM-DD.');
+      Alert.alert('Fecha inválida', 'Introduce una fecha válida.');
       return;
     }
     const shouldRemindForCollection = ['appliances', 'rooms', 'repairs', 'homes'].includes(config.collection);
     const collectionDate = shouldRemindForCollection && normalizedDate ? parseDateOnly(normalizedDate) : undefined;
     if (shouldRemindForCollection && enteredDate && !collectionDate) {
-      Alert.alert('Fecha inválida', 'Introduce una fecha válida en formato AAAA-MM-DD.');
+      Alert.alert('Fecha inválida', 'Introduce una fecha válida.');
       return;
     }
     if (config.amount && amount && Number.isNaN(Number(amount))) {
@@ -274,7 +274,7 @@ export default function CollectionScreen() {
 
   const handleInvoiceQr = (data: string) => {
     setQrContent(data);
-    setDate(new Date().toISOString().split('T')[0]);
+    setDateInput(toDisplayDate(new Date().toISOString().split('T')[0]));
     let url: URL;
     try {
       url = new URL(data);
@@ -372,7 +372,7 @@ export default function CollectionScreen() {
             ))}
           </View>
           {config.amount ? <Field label="Importe (€)" value={amount} onChange={setAmount} keyboardType="decimal-pad" placeholder="0.00" /> : null}
-          <Field label="Fecha (AAAA-MM-DD)" value={date} onChange={(value) => setDate(correctDateInput(value))} placeholder="2026-12-31" />
+          <Field label="Fecha" value={dateInput} onChange={setDateInput} placeholder="Fecha" />
           <Field label="Notas" value={description} onChange={setDescription} multiline placeholder="Información adicional" />
           {config.collection === 'invoices' ? (
             <>
@@ -427,7 +427,7 @@ export default function CollectionScreen() {
             <View style={{ flexDirection: 'row', justifyContent: 'space-between', gap: 12 }}>
               <View style={{ flex: 1 }}>
                 <Text style={{ color: colors.text, fontSize: 16, fontWeight: '800' }}>{item.title}</Text>
-                <Text style={{ color: colors.muted, marginTop: 4 }}>{item.category || 'Sin categoría'}{item.date ? ` · ${item.date}` : ''}</Text>
+                <Text style={{ color: colors.muted, marginTop: 4 }}>{item.category || 'Sin categoría'}{item.date ? ` · ${toDisplayDate(item.date)}` : ''}</Text>
                 {item.description ? <Text numberOfLines={2} style={{ color: colors.muted, marginTop: 5 }}>{item.description}</Text> : null}
                 {item.qrContent ? (
                   <Text
