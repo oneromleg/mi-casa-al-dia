@@ -97,6 +97,7 @@ export default function CollectionScreen() {
   const [category, setCategory] = useState(config.categories[0]);
   const [description, setDescription] = useState('');
   const [dateInput, setDateInput] = useState('');
+  const [dueDateInput, setDueDateInput] = useState('');
   const [amount, setAmount] = useState('');
   const [status, setStatus] = useState(config.collection === 'tasks' ? 'Pendiente' : 'Pagada');
   const [priority, setPriority] = useState('Media');
@@ -110,13 +111,14 @@ export default function CollectionScreen() {
   } | null>(null);
 
   const reset = () => {
-    setTitle(''); setCategory(config.categories[0]); setDescription(''); setDateInput('');
+    setTitle(''); setCategory(config.categories[0]); setDescription(''); setDateInput(''); setDueDateInput('');
     setAmount(''); setStatus(config.collection === 'tasks' ? 'Pendiente' : 'Pagada'); setPriority('Media'); setEditing(null); setShowForm(false);
     setQrContent(''); setAttachment(null);
   };
   const openEdit = (item: Item) => {
     setEditing(item); setTitle(item.title); setCategory(item.category || config.categories[0]);
-    setDescription(item.description || ''); setDateInput(item.date ? toDisplayDate(item.date) : ''); setAmount(item.amount?.toString() || '');
+    setDescription(item.description || ''); setDateInput(item.date ? toDisplayDate(item.date) : '');
+    setDueDateInput(item.dueDate ? toDisplayDate(item.dueDate) : ''); setAmount(item.amount?.toString() || '');
     setStatus(item.status || 'Pendiente'); setPriority(item.priority || 'Media'); setShowForm(true);
     setQrContent(item.qrContent || '');
     setAttachment(item.attachmentUri ? {
@@ -135,6 +137,12 @@ export default function CollectionScreen() {
     const normalizedDate = enteredDate ? toInternalDate(enteredDate) ?? undefined : undefined;
     if (enteredDate && !normalizedDate) {
       Alert.alert('Fecha inválida', 'Introduce una fecha válida.');
+      return;
+    }
+    const enteredDueDate = dueDateInput.trim();
+    const normalizedDueDate = enteredDueDate ? toInternalDate(enteredDueDate) ?? undefined : undefined;
+    if (enteredDueDate && !normalizedDueDate) {
+      Alert.alert('Fecha de vencimiento inválida', 'Introduce una fecha de vencimiento válida.');
       return;
     }
     const eventDate = config.collection === 'events' && normalizedDate ? parseDateOnly(normalizedDate) : undefined;
@@ -160,6 +168,7 @@ export default function CollectionScreen() {
     }
     const patch = {
       title: cleanTitle, category, description: description.trim(), date: normalizedDate,
+      dueDate: normalizedDueDate,
       amount: config.amount && amount ? Number(amount) : undefined, status, priority,
       qrContent: qrContent.trim() || undefined,
       attachmentUri: attachment?.uri,
@@ -372,7 +381,8 @@ export default function CollectionScreen() {
             ))}
           </View>
           {config.amount ? <Field label="Importe (€)" value={amount} onChange={setAmount} keyboardType="decimal-pad" placeholder="0.00" /> : null}
-          <Field label="Fecha" value={dateInput} onChange={setDateInput} placeholder="Fecha" />
+          <Field label="Fecha (DD-MM-AAAA)" value={dateInput} onChange={setDateInput} placeholder="Fecha" />
+          <Field label="Vencimiento (DD-MM-AAAA)" value={dueDateInput} onChange={setDueDateInput} placeholder="Opcional" />
           <Field label="Notas" value={description} onChange={setDescription} multiline placeholder="Información adicional" />
           {config.collection === 'invoices' ? (
             <>

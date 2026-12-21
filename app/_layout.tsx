@@ -21,13 +21,14 @@ function NavigationRoot() {
 
         const { data, error } = await supabase
           .from('invoices')
-          .select('id, title, date, amount, status');
+          .select('id, title, date, due_date, amount, status');
 
         if (!error && data && active) {
           const dueItems: DueItem[] = data.map((item: any) => ({
             id: item.id,
             title: item.title,
-            dueDate: item.date,
+            dueDate: item.due_date || item.date,
+            fallbackDate: item.date,
             amount: item.amount,
             isPaid: item.status === 'Pagada' || item.status === 'paid',
           }));

@@ -14,6 +14,7 @@ export type Item = {
   category?: string;
   amount?: number;
   date?: string;
+  dueDate?: string | null;
   description?: string;
   status?: string;
   priority?: string;

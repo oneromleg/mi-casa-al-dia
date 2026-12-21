@@ -16,6 +16,7 @@
       "versionCode": 42,
       "permissions": [
         "NOTIFICATIONS",
+        "POST_NOTIFICATIONS",
         "com.google.android.gms.permission.AD_ID"
       ],
       "adaptiveIcon": {
@@ -39,6 +40,12 @@
           "cameraPermission": "Mi Casa al Día necesita acceso a la cámara para escanear códigos QR.",
           "microphonePermission": false,
           "recordAudioAndroid": false
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "color": "#2563EB"
         }
       ],
       "./plugins/withAndroidReleaseSigning"

@@ -4,7 +4,8 @@ import { Platform } from 'react-native';
 export type DueItem = {
   id: string;
   title: string;
-  dueDate: string; // YYYY-MM-DD
+  dueDate?: string | null; // YYYY-MM-DD
+  fallbackDate?: string | null; // YYYY-MM-DD
   amount?: number | null;
   isPaid?: boolean;
 };
@@ -64,10 +65,11 @@ export async function syncDueDateNotifications(items: DueItem[]): Promise<void> 
 
   for (const item of items) {
     if (item.isPaid) continue;
-    if (!item.dueDate) continue;
+    const targetDateStr = item.dueDate?.trim() || item.fallbackDate?.trim();
+    if (!targetDateStr) continue;
 
     // Parse YYYY-MM-DD
-    const match = /^(\d{4})-(\d{2})-(\d{2})$/.exec(item.dueDate.trim());
+    const match = /^(\d{4})-(\d{2})-(\d{2})$/.exec(targetDateStr);
     if (!match) continue;
 
     const year = Number(match[1]);
