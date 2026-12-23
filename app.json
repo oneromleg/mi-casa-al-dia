@@ -48,7 +48,15 @@
           "color": "#2563EB"
         }
       ],
-      "./plugins/withAndroidReleaseSigning"
+      "./plugins/withAndroidReleaseSigning",
+      [
+        "react-native-google-mobile-ads",
+        {
+          "androidAppId": "ca-app-pub-2522338035811371~6452959051"
+        }
+      ],
+      "expo-sharing",
+      "expo-status-bar"
     ],
     "extra": {
       "router": {

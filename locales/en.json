@@ -98,8 +98,11 @@
     "errors": {
       "response": "We couldn't generate a response. Please try again.",
       "invalidResponse": "The response received isn't valid. Please try again.",
-      "connection": "Couldn't connect to the assistant. Please try again."
+      "connection": "Couldn't connect to the assistant. Please try again.",
+      "adNotReady": "The rewarded ad is not ready yet. Please try again in a few seconds."
     },
+    "watchAdButton": "Watch ad for extra query",
+    "rewardEarnedMessage": "You completed the ad! You have 1 extra query available.",
     "suggestions": {
       "cleaning": "Cleaning calendar",
       "shopping": "Shopping list",

@@ -6,6 +6,7 @@ import { useTranslation } from 'react-i18next';
 import { Card, EmptyState, Screen, useTheme } from '../../src/components/UI';
 import { useAppStore } from '../../src/store/AppStore';
 
+import { AdBanner } from '../../src/components/AdBanner';
 export default function HomeScreen() {
   const { t, i18n } = useTranslation();
   const { state, profileName, homeName } = useAppStore();
@@ -57,6 +58,8 @@ export default function HomeScreen() {
             </View>
           </Card>
         ))}
+
+      <AdBanner />
     </Screen>
   );
 }

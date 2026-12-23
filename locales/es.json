@@ -98,8 +98,11 @@
     "errors": {
       "response": "No pudimos generar una respuesta. Inténtalo de nuevo.",
       "invalidResponse": "La respuesta recibida no es válida. Inténtalo de nuevo.",
-      "connection": "No se pudo conectar con el asistente. Inténtalo de nuevo."
+      "connection": "No se pudo conectar con el asistente. Inténtalo de nuevo.",
+      "adNotReady": "El anuncio recompensado aún no está listo. Inténtalo en unos segundos."
     },
+    "watchAdButton": "Ver anuncio para consulta extra",
+    "rewardEarnedMessage": "¡Has completado el anuncio! Tienes 1 consulta extra disponible.",
     "suggestions": {
       "cleaning": "Calendario de limpieza",
       "shopping": "Lista de compra",

@@ -17,6 +17,12 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 import { useTranslation } from 'react-i18next';
 import { useTheme } from '../../src/components/UI';
 import { supabase } from '../../src/src/lib/supabase';
+import { RewardedAd, RewardedAdEventType, TestIds } from 'react-native-google-mobile-ads';
+
+const REWARDED_AD_UNIT_ID = __DEV__
+  ? TestIds.REWARDED
+  : 'ca-app-pub-2522338035811371/6069815670';
+
 
 type ChatMessage = {
   id: number;
@@ -31,6 +37,54 @@ export default function AssistantScreen() {
   const [input, setInput] = React.useState('');
   const [errorMessage, setErrorMessage] = React.useState<string | null>(null);
   const [messages, setMessages] = React.useState<ChatMessage[]>([]);
+  const [extraQueries, setExtraQueries] = React.useState(0);
+  const [isRewardedLoaded, setIsRewardedLoaded] = React.useState(false);
+  const rewardedAdRef = React.useRef<RewardedAd | null>(null);
+
+  React.useEffect(() => {
+    const rewarded = RewardedAd.createForAdRequest(REWARDED_AD_UNIT_ID, {
+      requestNonPersonalizedAdsOnly: true,
+    });
+    rewardedAdRef.current = rewarded;
+
+    const unsubscribeLoaded = rewarded.addAdEventListener(RewardedAdEventType.LOADED, () => {
+      setIsRewardedLoaded(true);
+    });
+
+    const unsubscribeEarned = rewarded.addAdEventListener(
+      RewardedAdEventType.EARNED_REWARD,
+      (reward) => {
+        console.log('User earned reward of ', reward);
+        setExtraQueries((prev) => prev + 1);
+        setMessages((current) => [
+          ...current,
+          {
+            id: Date.now(),
+            role: 'assistant',
+            text: t('assistant.rewardEarnedMessage'),
+          },
+        ]);
+      },
+    );
+
+    rewarded.load();
+
+    return () => {
+      unsubscribeLoaded();
+      unsubscribeEarned();
+    };
+  }, [t]);
+
+  const showRewardedAd = () => {
+    if (rewardedAdRef.current && isRewardedLoaded) {
+      rewardedAdRef.current.show();
+      setIsRewardedLoaded(false);
+      rewardedAdRef.current.load();
+    } else {
+      setErrorMessage(t('assistant.errors.adNotReady'));
+    }
+  };
+
   const nextMessageId = React.useRef(1);
   const scrollViewRef = React.useRef<React.ElementRef<typeof ScrollView> | null>(null);
   const options = [
@@ -100,10 +154,22 @@ export default function AssistantScreen() {
         keyboardVerticalOffset={0}
       >
         <View style={styles.content}>
-          <TouchableOpacity onPress={() => router.back()} style={styles.backButton}>
-            <Ionicons name="arrow-back" size={18} color={colors.primary} />
-            <Text style={{ color: colors.primary, fontWeight: '700' }}>{t('assistant.back')}</Text>
-          </TouchableOpacity>
+          <View style={styles.headerRow}>
+            <TouchableOpacity onPress={() => router.back()} style={styles.backButton}>
+              <Ionicons name="arrow-back" size={18} color={colors.primary} />
+              <Text style={{ color: colors.primary, fontWeight: '700' }}>{t('assistant.back')}</Text>
+            </TouchableOpacity>
+
+            <TouchableOpacity
+              onPress={showRewardedAd}
+              style={[styles.rewardButton, { backgroundColor: colors.primarySoft, borderColor: colors.border }]}
+            >
+              <Ionicons name="gift-outline" size={16} color={colors.primary} />
+              <Text style={{ color: colors.primary, fontWeight: '700', fontSize: 12 }}>
+                {t('assistant.watchAdButton')} {extraQueries > 0 ? `(+${extraQueries})` : ''}
+              </Text>
+            </TouchableOpacity>
+          </View>
           <Text style={[styles.title, { color: colors.text }]}>{t('assistant.title')}</Text>
           <Text style={[styles.subtitle, { color: colors.muted }]}>{t('assistant.subtitle')}</Text>
 
@@ -159,8 +225,11 @@ export default function AssistantScreen() {
             ) : null}
           </ScrollView>
 
+
           <View style={styles.suggestions}>
+
             <Text style={[styles.suggestionsTitle, { color: colors.muted }]}>{t('assistant.suggestionsTitle')}</Text>
+
             <ScrollView
               horizontal
               showsHorizontalScrollIndicator={false}
@@ -221,7 +290,9 @@ export default function AssistantScreen() {
 const styles = StyleSheet.create({
   root: { flex: 1 },
   content: { flex: 1, paddingHorizontal: 20, paddingTop: 8, paddingBottom: 0 },
+  headerRow: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', marginBottom: 4 },
   backButton: { alignSelf: 'flex-start', paddingVertical: 6, marginBottom: 8 },
+  rewardButton: { flexDirection: 'row', alignItems: 'center', gap: 6, borderWidth: 1, borderRadius: 16, paddingHorizontal: 12, paddingVertical: 6 },
   title: { fontSize: 26, fontWeight: '800' },
   subtitle: { fontSize: 14, marginTop: 3, marginBottom: 8 },
   chat: { flex: 1, minHeight: 0 },
