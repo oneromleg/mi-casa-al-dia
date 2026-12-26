@@ -40,6 +40,19 @@ export default function AssistantScreen() {
   const [extraQueries, setExtraQueries] = React.useState(0);
   const [isRewardedLoaded, setIsRewardedLoaded] = React.useState(false);
   const rewardedAdRef = React.useRef<RewardedAd | null>(null);
+  const [pendingRequest, setPendingRequest] = React.useState<{ prompt: string; reward: boolean } | null>(null);
+  const [freeQueryUsed, setFreeQueryUsed] = React.useState(false);
+  const nextMessageId = React.useRef(1);
+  const scrollViewRef = React.useRef<React.ElementRef<typeof ScrollView> | null>(null);
+  const options = [
+    { label: t('assistant.suggestions.cleaning'), prompt: 'Crea un calendario semanal de limpieza para un piso de 2 habitaciones.' },
+    { label: t('assistant.suggestions.shopping'), prompt: 'Genera una lista de compra semanal para una familia de 4 personas.' },
+    { label: t('assistant.suggestions.maintenance'), prompt: 'Propón un plan de mantenimiento mensual para una casa.' },
+    { label: t('assistant.suggestions.energy'), prompt: 'Dame 5 consejos prácticos para ahorrar energía en casa.' },
+    { label: t('assistant.suggestions.oilStain'), prompt: '¿Cómo limpiar una mancha de aceite?' },
+    { label: t('assistant.suggestions.electricityBill'), prompt: 'Dame ideas para ahorrar en la factura de la luz.' },
+    { label: t('assistant.suggestions.pantry'), prompt: '¿Cómo puedo organizar mejor la despensa?' },
+  ];
 
   React.useEffect(() => {
     const rewarded = RewardedAd.createForAdRequest(REWARDED_AD_UNIT_ID, {
@@ -64,6 +77,8 @@ export default function AssistantScreen() {
             text: t('assistant.rewardEarnedMessage'),
           },
         ]);
+
+        setPendingRequest((current) => (current ? { ...current, reward: true } : current));
       },
     );
 
@@ -85,21 +100,34 @@ export default function AssistantScreen() {
     }
   };
 
-  const nextMessageId = React.useRef(1);
-  const scrollViewRef = React.useRef<React.ElementRef<typeof ScrollView> | null>(null);
-  const options = [
-    { label: t('assistant.suggestions.cleaning'), prompt: 'Crea un calendario semanal de limpieza para un piso de 2 habitaciones.' },
-    { label: t('assistant.suggestions.shopping'), prompt: 'Genera una lista de compra semanal para una familia de 4 personas.' },
-    { label: t('assistant.suggestions.maintenance'), prompt: 'Propón un plan de mantenimiento mensual para una casa.' },
-    { label: t('assistant.suggestions.energy'), prompt: 'Dame 5 consejos prácticos para ahorrar energía en casa.' },
-    { label: t('assistant.suggestions.oilStain'), prompt: '¿Cómo limpiar una mancha de aceite?' },
-    { label: t('assistant.suggestions.electricityBill'), prompt: 'Dame ideas para ahorrar en la factura de la luz.' },
-    { label: t('assistant.suggestions.pantry'), prompt: '¿Cómo puedo organizar mejor la despensa?' },
-  ];
-
-  const handleAskAI = async (userPrompt: string) => {
+  const handleAskAI = React.useCallback(async (userPrompt: string, bypassLimit = false) => {
     const prompt = userPrompt.trim();
     if (isLoading || !prompt) return;
+
+    if (!bypassLimit) {
+      const userMessagesCount = messages.filter((m) => m.role === 'user').length;
+      const hasFreeQueryAvailable = userMessagesCount === 0 && !freeQueryUsed;
+      const hasExtraAvailable = extraQueries > 0;
+
+      if (!hasFreeQueryAvailable && !hasExtraAvailable) {
+        setPendingRequest({ prompt, reward: false });
+        if (rewardedAdRef.current && isRewardedLoaded) {
+          rewardedAdRef.current.show();
+          setIsRewardedLoaded(false);
+          rewardedAdRef.current.load();
+        } else {
+          setErrorMessage(t('assistant.errors.adNotReady') || 'Ad not ready yet. Please try again.');
+          rewardedAdRef.current?.load();
+        }
+        return;
+      }
+    }
+
+    if (messages.filter((m) => m.role === 'user').length === 0) {
+      setFreeQueryUsed(true);
+    } else if (extraQueries > 0 && bypassLimit) {
+      setExtraQueries((prev) => Math.max(0, prev - 1));
+    }
 
     const userMessage: ChatMessage = {
       id: nextMessageId.current++,
@@ -144,7 +172,20 @@ export default function AssistantScreen() {
     } finally {
       setIsLoading(false);
     }
-  };
+  }, [isLoading, messages, freeQueryUsed, extraQueries, t, i18n.language, isRewardedLoaded]);
+
+  const processedRequestRef = React.useRef<{ prompt: string; reward: boolean } | null>(null);
+
+  React.useEffect(() => {
+    if (!pendingRequest || !pendingRequest.reward) return;
+    if (processedRequestRef.current === pendingRequest) return;
+    processedRequestRef.current = pendingRequest;
+    handleAskAI(pendingRequest.prompt, true);
+  }, [pendingRequest, handleAskAI]);
+
+
+
+
 
   return (
     <SafeAreaView edges={['top', 'left', 'right']} style={[styles.root, { backgroundColor: colors.background }]}>

@@ -1,49 +1,66 @@
 
-import React, { useMemo } from 'react';
-
-import { View, Text, ScrollView, StyleSheet, Dimensions, TouchableOpacity } from 'react-native';
-
-
+import React, { useMemo, useState } from 'react';
+import { View, Text, StyleSheet, Dimensions, TouchableOpacity, Alert } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
 import { router } from 'expo-router';
-import { Card, EmptyState, Screen, useTheme } from '../../src/components/UI';
+import { useTranslation } from 'react-i18next';
+import { EmptyState, Screen, useTheme } from '../../src/components/UI';
 import { useAppStore } from '../../src/store/AppStore';
+import { AdBanner } from '../../src/components/AdBanner';
+import { BANNER_STATS, REWARDED_ADVANCED_STATS } from '../../src/config/ads';
+import { RewardedAd, RewardedAdEventType, TestIds } from 'react-native-google-mobile-ads';
 
-// Tipos sugeridos para tus datos (ajusta según tu store real)
-interface Expense {
-  amount: number;
-  category: string;
-  date: string; 
-}
-
-interface Invoice {
-  amount: number;
-  category: string;
-  date: string;
-}
-
-interface Repair {
-  cost: number;
-  category: string;
-  date: string;
-}
-
-interface AppData {
-  expenses: Expense[];
-  invoices: Invoice[];
-  repairs: Repair[];
-}
-
-// Obtenemos el ancho de la pantalla para calcular los anchos de las barras en píxeles
+const REWARDED_UNIT_ID = __DEV__ ? TestIds.REWARDED : REWARDED_ADVANCED_STATS;
 const SCREEN_WIDTH = Dimensions.get('window').width;
 
 export default function StatisticsScreen() {
   const theme = useTheme();
+  const { t } = useTranslation();
   const { state } = useAppStore();
   const { expenses, invoices, repairs } = state;
+  const [advancedUnlocked, setAdvancedUnlocked] = useState(false);
+  const [isRewardedLoaded, setIsRewardedLoaded] = useState(false);
+  const rewardedAdRef = React.useRef<RewardedAd | null>(null);
+
+  React.useEffect(() => {
+    const rewarded = RewardedAd.createForAdRequest(REWARDED_UNIT_ID, {
+      requestNonPersonalizedAdsOnly: true,
+    });
+    rewardedAdRef.current = rewarded;
+
+    const unsubscribeLoaded = rewarded.addAdEventListener(RewardedAdEventType.LOADED, () => {
+      setIsRewardedLoaded(true);
+    });
+
+    const unsubscribeEarned = rewarded.addAdEventListener(
+      RewardedAdEventType.EARNED_REWARD,
+      () => {
+        setAdvancedUnlocked(true);
+      },
+    );
+
+    rewarded.load();
+
+    return () => {
+      unsubscribeLoaded();
+      unsubscribeEarned();
+    };
+  }, []);
+
+  const showAdvancedStatsAd = () => {
+    if (rewardedAdRef.current && isRewardedLoaded) {
+      rewardedAdRef.current.show();
+      setIsRewardedLoaded(false);
+      rewardedAdRef.current.load();
+    } else {
+      Alert.alert(t('assistant.errors.adNotReady') || 'Ad not ready yet. Please try again.');
+      rewardedAdRef.current?.load();
+    }
+  };
+
 
   // 1. Procesamiento de datos: Filtrar por mes actual y mes pasado
-  const { comparativeData, top3 } = useMemo(() => {
+  const { comparativeData, top3, historicalData } = useMemo(() => {
     const now = new Date();
     const currentMonth = now.getMonth();
     const currentYear = now.getFullYear();
@@ -115,7 +132,33 @@ export default function StatisticsScreen() {
       .sort((a, b) => b.amount - a.amount)
       .slice(0, 3);
 
-    return { comparativeData: comparative, top3, maxAmount };
+    const historicalMap: Record<string, number> = {};
+    for (let i = 14; i >= 0; i--) {
+      const d = new Date(currentYear, currentMonth - i, 1);
+      const mKey = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}`;
+      historicalMap[mKey] = 0;
+    }
+
+    const processHistorical = (items: any[], amountKey: string) => {
+      items.forEach(item => {
+        if (!item.date) return;
+        const mKey = item.date.slice(0, 7);
+        if (historicalMap[mKey] !== undefined) {
+          historicalMap[mKey] += Number((item as any)[amountKey] ?? 0);
+        }
+      });
+    };
+
+    processHistorical(expenses, 'amount');
+    processHistorical(invoices, 'amount');
+    processHistorical(repairs, 'cost');
+
+    const historicalData = Object.entries(historicalMap).map(([month, total]) => ({
+      month,
+      total,
+    })).sort((a, b) => a.month.localeCompare(b.month));
+
+    return { comparativeData: comparative, top3, maxAmount, historicalData };
   }, [expenses, invoices, repairs]);
 
   // Ancho máximo disponible para la barra (restamos padding y espacio del texto)
@@ -225,7 +268,26 @@ export default function StatisticsScreen() {
       textAlign: 'center',
       marginTop: 20,
       marginBottom: 10,
-    }
+    },
+    unlockButton: {
+      backgroundColor: theme.primary,
+      borderRadius: 14,
+      padding: 14,
+      alignItems: 'center',
+      marginBottom: 24,
+    },
+    unlockButtonText: {
+      color: '#fff',
+      fontWeight: '800',
+      fontSize: 16,
+    },
+    historicalItem: {
+      flexDirection: 'row',
+      justifyContent: 'space-between',
+      paddingVertical: 10,
+      borderBottomWidth: 1,
+      borderBottomColor: theme.border || '#eee',
+    },
   });
 
 
@@ -376,6 +438,25 @@ export default function StatisticsScreen() {
           <Text style={styles.emptyText}>Aún no has registrado gastos este mes.</Text>
         )}
       </View>
+
+      {/* Botón y Sección de Estadísticas Avanzadas */}
+      {!advancedUnlocked ? (
+        <TouchableOpacity style={styles.unlockButton} onPress={showAdvancedStatsAd}>
+          <Text style={styles.unlockButtonText}>Ver estadísticas avanzadas (ver anuncio)</Text>
+        </TouchableOpacity>
+      ) : (
+        <View style={styles.card}>
+          <Text style={styles.chartTitle}>Estadísticas Avanzadas (Histórico &gt; 12 Meses)</Text>
+          {historicalData.map((item, index) => (
+            <View key={index} style={styles.historicalItem}>
+              <Text style={{ color: theme.text, fontWeight: '500' }}>{item.month}</Text>
+              <Text style={{ color: '#1B873F', fontWeight: 'bold' }}>{item.total.toFixed(2)} €</Text>
+            </View>
+          ))}
+        </View>
+      )}
+
+      <AdBanner unitId={BANNER_STATS} />
     </Screen>
   );
 }

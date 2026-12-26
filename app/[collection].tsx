@@ -10,6 +10,7 @@ import * as IntentLauncher from 'expo-intent-launcher';
 import * as ImagePicker from 'expo-image-picker';
 import * as Sharing from 'expo-sharing';
 import { router, useLocalSearchParams } from 'expo-router';
+import { maybeShowSaveInterstitial, preloadSaveInterstitial } from '../src/services/interstitialAd';
 import React, { useState } from 'react';
 import { Alert, Linking, Modal, Platform, Text, TouchableOpacity, View } from 'react-native';
 import { useTranslation } from 'react-i18next';
@@ -177,6 +178,7 @@ export default function CollectionScreen() {
     };
     if (editing) await update(config.collection, editing.id, patch);
     else await add(config.collection, patch);
+    maybeShowSaveInterstitial();
     reset();
     if (expenseDate) expenseDate.setDate(expenseDate.getDate() - 3);
     let notification = eventDate
@@ -363,6 +365,10 @@ export default function CollectionScreen() {
     }
   };
 
+
+  React.useEffect(() => {
+    preloadSaveInterstitial();
+  }, []);
 
   return (
     <Screen title={config.title} subtitle="Datos privados guardados automáticamente en este dispositivo">

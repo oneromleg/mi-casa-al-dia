@@ -2,9 +2,10 @@ import { router } from 'expo-router';
 import React from 'react';
 import { useTranslation } from 'react-i18next';
 import { Text, TouchableOpacity } from 'react-native';
-import { toDisplayDate } from '../../src/utils/date';
 import { useAppStore } from '../../src/store/AppStore';
 import { Card, EmptyState, Screen, useTheme } from '../../src/components/UI';
+import { AdBanner } from '../../src/components/AdBanner';
+import { BANNER_CALENDAR } from '../../src/config/ads';
 
 export default function CalendarScreen() {
   const { t } = useTranslation();
@@ -23,6 +24,8 @@ export default function CalendarScreen() {
             <Text style={{ color: colors.muted, marginTop: 4 }}>{event.date || t('calendario.noDate')} · {event.category || t('calendario.personal')}</Text>
           </Card>
         ))}
+      <AdBanner unitId={BANNER_CALENDAR} />
     </Screen>
   );
 }
+

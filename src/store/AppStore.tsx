@@ -108,28 +108,28 @@ export function AppStoreProvider({ children }: { children: React.ReactNode }) {
     })();
   }, []);
 
-  const persist = async (next: AppState) => {
+  const persist = React.useCallback(async (next: AppState) => {
     setState(next);
     await AsyncStorage.setItem('@micasaaldia/data', JSON.stringify({ state: next }));
-  };
+  }, []);
 
-  const persistPreferences = async (preferences: Record<string, string | boolean>) => {
+  const persistPreferences = React.useCallback(async (preferences: Record<string, string | boolean>) => {
     await AsyncStorage.setItem('@micasaaldia/preferences', JSON.stringify(preferences));
-  };
+  }, []);
 
-  const add = async (collection: CollectionName, item: Omit<Item, 'id'>) => {
+  const add = React.useCallback(async (collection: CollectionName, item: Omit<Item, 'id'>) => {
     const next = { ...state, [collection]: [{ ...normalizeItemDate(item), id: `${Date.now()}-${Math.random().toString(36).slice(2)}` }, ...state[collection]] };
     await persist(next);
-  };
-  const update = async (collection: CollectionName, id: string, patch: Partial<Item>) => {
+  }, [state, persist]);
+  const update = React.useCallback(async (collection: CollectionName, id: string, patch: Partial<Item>) => {
     const next = { ...state, [collection]: state[collection].map((item) => item.id === id ? normalizeItemDate({ ...item, ...patch }) : item) };
     await persist(next);
-  };
-  const remove = async (collection: CollectionName, id: string) => {
+  }, [state, persist]);
+  const remove = React.useCallback(async (collection: CollectionName, id: string) => {
     const next = { ...state, [collection]: state[collection].filter((item) => item.id !== id) };
     await persist(next);
-  };
-  const clearAll = async () => {
+  }, [state, persist]);
+  const clearAll = React.useCallback(async () => {
     await AsyncStorage.removeItem('@micasaaldia/data');
     await AsyncStorage.removeItem('@micasaaldia/preferences');
     setState(emptyState);
@@ -137,28 +137,28 @@ export function AppStoreProvider({ children }: { children: React.ReactNode }) {
     setNotificacionesActivasState(true);
     setProfileNameState('');
     setHomeNameState('');
-  };
-  const setTheme = (value: 'light' | 'dark') => {
+  }, [setState, setThemeState, setNotificacionesActivasState, setProfileNameState, setHomeNameState]);
+  const setTheme = React.useCallback((value: 'light' | 'dark') => {
     setThemeState(value);
     void persistPreferences({ theme: value, notificacionesActivas, profileName, homeName });
-  };
-  const setProfileName = (value: string) => {
+  }, [notificacionesActivas, profileName, homeName, persistPreferences]);
+  const setProfileName = React.useCallback((value: string) => {
     setProfileNameState(value);
     void persistPreferences({ theme, notificacionesActivas, profileName: value, homeName });
-  };
-  const setHomeName = (value: string) => {
+  }, [theme, notificacionesActivas, homeName, persistPreferences]);
+  const setHomeName = React.useCallback((value: string) => {
     setHomeNameState(value);
     void persistPreferences({ theme, notificacionesActivas, profileName, homeName: value });
-  };
-  const setNotificacionesActivas = async (value: boolean) => {
+  }, [theme, notificacionesActivas, profileName, persistPreferences]);
+  const setNotificacionesActivas = React.useCallback(async (value: boolean) => {
     await persistPreferences({ theme, notificacionesActivas: value, profileName, homeName });
     setNotificacionesActivasState(value);
-  };
+  }, [theme, profileName, homeName, persistPreferences]);
 
   const value = useMemo(() => ({
     state, ready, theme, setTheme, notificacionesActivas, setNotificacionesActivas,
     profileName, setProfileName, homeName, setHomeName, add, update, remove, clearAll,
-  }), [state, ready, theme, notificacionesActivas, profileName, homeName]);
+  }), [state, ready, theme, notificacionesActivas, profileName, homeName, add, remove, setHomeName, setNotificacionesActivas, setProfileName, setTheme, update, clearAll]);
 
   return <StoreContext.Provider value={value}>{children}</StoreContext.Provider>;
 }

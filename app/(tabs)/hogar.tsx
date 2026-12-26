@@ -5,6 +5,8 @@ import { useTranslation } from 'react-i18next';
 import { Text, View } from 'react-native';
 import { Card, EmptyState, Screen, useTheme } from '../../src/components/UI';
 import { useAppStore } from '../../src/store/AppStore';
+import { AdBanner } from '../../src/components/AdBanner';
+import { BANNER_HOME_TAB } from '../../src/config/ads';
 
 export default function HogarScreen() {
   const { t } = useTranslation();
@@ -32,6 +34,8 @@ export default function HogarScreen() {
       {state.homes.length === 0
         ? <EmptyState title={t('hogar.emptyTitle')} text={t('hogar.emptyText')} icon="home-outline" />
         : state.homes.map((home) => <Card key={home.id}><Text style={{ color: colors.text, fontWeight: '800' }}>{home.title}</Text><Text style={{ color: colors.muted }}>{home.description}</Text></Card>)}
+      <AdBanner unitId={BANNER_HOME_TAB} />
     </Screen>
   );
 }
+

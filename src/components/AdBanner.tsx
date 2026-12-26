@@ -1,16 +1,22 @@
 import React from 'react';
-import { View, StyleSheet, Platform } from 'react-native';
+import { View, StyleSheet } from 'react-native';
 import { BannerAd, BannerAdSize, TestIds } from 'react-native-google-mobile-ads';
+import { BANNER_HOME } from '../config/ads';
 
 const BANNER_AD_UNIT_ID = __DEV__
   ? TestIds.BANNER
-  : 'ca-app-pub-2522338035811371/2960949952';
+  : BANNER_HOME;
 
-export function AdBanner() {
+interface AdBannerProps {
+  unitId?: string;
+}
+
+export function AdBanner({ unitId = BANNER_AD_UNIT_ID }: AdBannerProps) {
+  const finalUnitId = __DEV__ ? TestIds.BANNER : unitId;
   return (
     <View style={styles.container}>
       <BannerAd
-        unitId={BANNER_AD_UNIT_ID}
+        unitId={finalUnitId}
         size={BannerAdSize.ANCHORED_ADAPTIVE_BANNER}
         requestOptions={{
           requestNonPersonalizedAdsOnly: true,
@@ -28,3 +34,4 @@ const styles = StyleSheet.create({
     marginVertical: 12,
   },
 });
+

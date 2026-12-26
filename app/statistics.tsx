@@ -1,32 +1,9 @@
 import React, { useMemo } from 'react';
 import { View, Text, ScrollView, StyleSheet, Dimensions } from 'react-native';
-import { Card, EmptyState, Screen, useTheme } from '../src/components/UI';
+import { useTheme } from '../src/components/UI';
 import { useAppStore } from '../src/store/AppStore';
 
 // Tipos sugeridos para tus datos (ajusta según tu store real)
-interface Expense {
-  amount: number;
-  category: string;
-  date: string; 
-}
-
-interface Invoice {
-  amount: number;
-  category: string;
-  date: string;
-}
-
-interface Repair {
-  cost: number;
-  category: string;
-  date: string;
-}
-
-interface AppData {
-  expenses: Expense[];
-  invoices: Invoice[];
-  repairs: Repair[];
-}
 
 // Obtenemos el ancho de la pantalla para calcular los anchos de las barras en píxeles
 const SCREEN_WIDTH = Dimensions.get('window').width;
