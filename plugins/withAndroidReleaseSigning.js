@@ -7,6 +7,8 @@ const RELEASE_SIGNING_CONFIG = [
   '          storePassword System.getenv("KEYSTORE_PASSWORD")',
   '          keyAlias System.getenv("KEY_ALIAS")',
   '          keyPassword System.getenv("KEY_PASSWORD")',
+  '          minifyEnabled false',
+  '          shrinkResources false',
   '        }',
   '        // @generated end withAndroidReleaseSigning',
 ].join('\n');
