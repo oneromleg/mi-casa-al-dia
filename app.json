@@ -2,7 +2,7 @@
   "expo": {
     "name": "Mi Casa al Día",
     "slug": "mi-casa-al-dia",
-    "version": "1.2.1",
+    "version": "1.2.2",
     "orientation": "portrait",
     "scheme": "micasaaldia",
     "icon": "./assets/icon.png",
@@ -13,7 +13,7 @@
     },
     "android": {
       "package": "com.micasaaldia.app",
-      "versionCode": 43,
+      "versionCode": 44,
       "permissions": [
         "NOTIFICATIONS",
         "POST_NOTIFICATIONS",
